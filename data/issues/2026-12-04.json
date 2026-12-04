@@ -1,0 +1,2587 @@
+{
+ "date": "2026-12-04",
+ "paper": "LEVEL UP",
+ "tagline": "Mỗi ngày lên một cấp. Đọc hết là xong, hẹn mai nhé!",
+ "generated_at": "2026-12-04T07:30:04+07:00",
+ "sections": [
+  {
+   "id": "the-gioi-dong-vat",
+   "name": "Thế giới động vật",
+   "emoji": "🦈"
+  },
+  {
+   "id": "sang-tao-kien-truc",
+   "name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨"
+  },
+  {
+   "id": "guong-sang",
+   "name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟"
+  },
+  {
+   "id": "nguoi-va-viec",
+   "name": "Người và Việc",
+   "emoji": "💡"
+  },
+  {
+   "id": "cuoi-tuan-di-dau",
+   "name": "Cuối tuần đi đâu",
+   "emoji": "🎡"
+  },
+  {
+   "id": "kham-pha-the-gioi",
+   "name": "Khám phá thế giới",
+   "emoji": "🌏"
+  },
+  {
+   "id": "the-thao-dep",
+   "name": "Thể thao đẹp",
+   "emoji": "⚽"
+  },
+  {
+   "id": "kham-pha-khoa-hoc",
+   "name": "Khám phá khoa học",
+   "emoji": "🔬"
+  }
+ ],
+ "articles": [
+  {
+   "id": "a06855c85c24",
+   "order": 1,
+   "slug": "muc-da-tien-hoa-cach-xay-dung-nao-ky-la-bang-suoi-than-kinh",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Mực đã tiến hóa cách xây dựng não kỳ lạ bằng \"suối thần kinh\" bí ẩn",
+   "sapo": "Hơn 600 triệu năm trước, tổ tiên của động vật có xương sống và động vật chân đầu (cephalopod) đã tách ra theo hai hướng tiến hóa khác nhau.",
+   "author": "Michelle Starr",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/squid-have-evolved-an-outlandish-way-to-build-a-brain-using-hidden-neural-fountains",
+   "published": "2026-12-03T19:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 2328,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "Squid Have Evolved an Outlandish Way to Build a Brain Using Hidden 'Neural Fountains'",
+   "images": [
+    {
+     "src": "img/2026-12-04/a06855c85c24-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-04/a06855c85c24-0.jpg",
+     "caption": "Một con mực nang chim ruồi mới nở, được nhuộm màu để thể hiện sự hoạt động của ba gen liên quan đến sự phát triển hệ thần kinh. (Jessica Stock)",
+     "w": 1280,
+     "h": 1893
+    },
+    {
+     "src": "img/2026-12-04/a06855c85c24-1.jpg",
+     "caption": "Mặt cắt ngang qua não và các cơ quan ở khoang trước của mực nang chim ruồi, được tô màu để thể hiện sự hoạt động của ba gen liên quan đến sự phát triển hệ thần kinh. (Jessica Stock)",
+     "w": 1280,
+     "h": 1280
+    },
+    {
+     "src": "img/2026-12-04/a06855c85c24-2.jpg",
+     "caption": "Bản đồ hoạt động gen trên mặt cắt ngang não của mực, với 30 màu sắc thể hiện các vùng mô khác biệt về mặt phân tử. (Jessica Stock)",
+     "w": 1280,
+     "h": 1178
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Hơn 600 triệu năm trước, tổ tiên của động vật có xương sống và động vật chân đầu đã tách ra theo hai hướng tiến hóa khác nhau."
+    },
+    {
+     "t": "p",
+     "text": "Vào thời đó, tất cả chúng ta đều là những sinh vật khá đơn giản, với hệ thần kinh còn thô sơ. Nhưng qua hàng triệu năm sau đó, cả hai dòng tiến hóa đều độc lập đạt được một bước đột phá kỳ diệu: bộ não lớn và phức tạp, có khả năng thực hiện những hành vi nhận thức tinh vi."
+    },
+    {
+     "t": "p",
+     "text": "Ở động vật có vú, bao gồm cả con người, phần lớn tế bào thần kinh (neuron) trong não được hình thành trước khi sinh ra."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, các loài động vật chân đầu như bạch tuộc và mực lại xây dựng phần lớn bộ não của mình sau khi nở, làm tăng số lượng tế bào thần kinh trong não lên hơn một nghìn lần ở một số loài, chỉ trong vòng vài tháng."
+    },
+    {
+     "t": "p",
+     "text": "Đây là một sự khác biệt đáng kinh ngạc so với cách mà hầu hết các loài động vật khác xây dựng bộ não của mình, và các nhà khoa học từ lâu đã thắc mắc chính xác những loài động vật không xương sống kỳ lạ sống dưới biển này làm điều đó như thế nào."
+    },
+    {
+     "t": "p",
+     "text": "Giờ đây chúng ta đã có câu trả lời – và nó đến từ một nơi hoàn toàn bất ngờ. Loài mực nang chim ruồi (Euprymna berryi) có những cơ quan đặc biệt nằm ngoài não, liên tục phun ra một dòng tế bào thần kinh mới, sau đó được phân phối đến các bộ phận khác nhau của hệ thần kinh."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu đã đặt tên cho những cơ quan này là fontes neurales – suối thần kinh."
+    },
+    {
+     "t": "p",
+     "text": "\"Cách xây dựng bộ não này không giống với bất kỳ ví dụ nào đã được nghiên cứu kỹ trước đây, điều này mở ra một cơ hội thú vị để tìm hiểu những cách khác nhau – và các quy luật – để xây dựng một bộ não lớn và phức tạp,\" nhà sinh học phát triển tiến hóa Carrie Albertin thuộc Đại học Harvard chia sẻ với ScienceAlert."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Động vật chân đầu được biết đến với những khả năng nhận thức đặc biệt xuất sắc. Ví dụ, mực nang có thể trì hoãn sự hài lòng (delay gratification), dường như có loại trí nhớ giống trí nhớ theo từng sự kiện (episodic-like memory), và thậm chí có thể dễ mắc phải những loại sai lầm trí nhớ giống như con người."
+    },
+    {
+     "t": "q",
+     "text": "\"Tôi vô cùng bị cuốn hút bởi bộ não của động vật chân đầu.\" – nhà sinh học tiến hóa Jess Stock"
+    },
+    {
+     "t": "p",
+     "text": "Vậy mà khó có thể nghĩ ra cách nào mà cấu trúc thần kinh của chúng lại khác xa cấu trúc thần kinh của chúng ta hơn thế."
+    },
+    {
+     "t": "p",
+     "text": "Bạch tuộc là ví dụ điển hình nhất - khoảng hai phần ba số tế bào thần kinh (neuron) trong hệ thần kinh của chúng nằm rải rác khắp tám cánh tay, và những cánh tay này có khả năng tự đưa ra quyết định mà không cần đến não."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi rất thích thú với bộ não của loài động vật chân đầu (cephalopod). Đây là bộ não lớn nhất trong số các loài không có xương sống, và có thể so sánh với bộ não của các loài động vật có vú nhỏ. Chính điều này khiến động vật chân đầu trở thành một đối tượng nghiên cứu đầy hấp dẫn,\" nhà sinh học tiến hóa Jess Stock của Đại học Harvard, đồng tác giả chính của nghiên cứu, chia sẻ với ScienceAlert."
+    },
+    {
+     "t": "p",
+     "text": "\"Vì chúng có quan hệ họ hàng rất xa với động vật có xương sống, tôi muốn tìm hiểu xem chúng xây dựng bộ não của mình như thế nào, và liệu cách làm của chúng có khác với những gì chúng ta đã biết ở động vật có xương sống không. Nghiên cứu của chúng tôi cho thấy đúng là như vậy.\""
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu đã tiến hành tìm hiểu quá trình phát triển thần kinh ở loài mực nang chim ruồi (hummingbird bobtail squid), một loài giữ vị trí khá đặc biệt là \"mực mẫu\" - loài mà đặc điểm sinh học của nó có thể giúp chúng ta hiểu thêm về các loài họ hàng khác."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng ngay cả họ cũng không ngờ tới điều mình tìm thấy."
+    },
+    {
+     "t": "p",
+     "text": "\"Khi chúng tôi bắt đầu tìm kiếm những tế bào thần kinh mới sinh ra này, chúng tôi đã dùng một loại hóa chất không độc, có thể gắn vào DNA của các tế bào đang phân chia,\" Albertin giải thích."
+    },
+    {
+     "t": "p",
+     "text": "\"Hóa chất này đánh dấu rất nhiều tế bào trên toàn bộ cơ thể, nhưng chúng tôi rất bất ngờ khi không tìm thấy bất kỳ tế bào nào đang phân chia trong não.\""
+    },
+    {
+     "t": "p",
+     "text": "Với tốc độ phát triển chóng mặt của bộ não con mực, chắc chắn những tế bào đang phân chia đó phải nằm ở đâu đó."
+    },
+    {
+     "t": "p",
+     "text": "Và quả thật, có hai vùng tập trung phân chia tế bào mạnh mẽ - mỗi vùng nằm ngay sau một bên mắt. Khi các nhà nghiên cứu quan sát những con mực trong những ngày sau khi tiếp xúc với hóa chất, họ phát hiện ra rằng các tế bào được đánh dấu đang di chuyển vào trong não theo từng dòng riêng biệt, bắt nguồn từ hai vùng này."
+    },
+    {
+     "t": "p",
+     "text": "\"Khi chúng tôi kéo dài thời gian theo dõi, chúng tôi rất vui khi thấy sự khởi đầu của các dòng di cư và sự hòa nhập của các tế bào vào não bộ,\" nhà thần kinh học Alyson Hally của Đại học Johns Hopkins, đồng tác giả chính của nghiên cứu, cho biết với ScienceAlert."
+    },
+    {
+     "t": "p",
+     "text": "\"Tuy nhiên, các tế bào trong não không hẳn đều là tế bào thần kinh (neuron). Việc kết hợp các chỉ dấu tăng sinh và tiền thân thần kinh đã khẳng định rằng đây chính là những tế bào thần kinh mới sinh.\""
+    },
+    {
+     "t": "p",
+     "text": "Điều đó đã đủ kỳ diệu rồi – nhưng còn một bất ngờ nữa."
+    },
+    {
+     "t": "p",
+     "text": "Những cơ quan này không phải là điều mới trong khoa học. Được gọi là cơ quan buồng trước (anterior chamber organ), chúng đã được ghi nhận ở các loài động vật chân đầu (cephalopod) từ những năm 1950, nhưng chức năng của chúng vẫn còn là một bí ẩn."
+    },
+    {
+     "t": "p",
+     "text": "Giờ đây chúng ta đã biết – và những gì chúng làm phức tạp hơn nhiều so với việc chỉ bơm ra một lượng lớn tế bào chưa biệt hóa một cách bừa bãi."
+    },
+    {
+     "t": "p",
+     "text": "Từ mỗi cơ quan buồng trước, có hai dòng tế bào riêng biệt chảy vào não bộ. Một dòng cung cấp cho thùy thị giác (optic lobe), nơi xử lý thông tin hình ảnh; dòng còn lại cung cấp cho một vùng của não trung tâm gọi là khối trên thực quản (supraesophageal mass)."
+    },
+    {
+     "t": "p",
+     "text": "Vậy làm sao các tế bào biết đường để đi? Để tìm hiểu liệu các tuyến đường này có được quyết định bởi nơi tế bào bắt nguồn hay không, các nhà nghiên cứu đã thực hiện hai thí nghiệm bổ sung cho nhau: cắt bỏ một phần cơ quan buồng trước và cấy ghép mô giữa các con mực."
+    },
+    {
+     "t": "p",
+     "text": "Khi họ cắt bỏ mô ở phần trước của cơ quan buồng trước, số tế bào thần kinh mới đi vào não trung tâm giảm đi. Khi họ cắt bỏ mô ở phần sau, thì nguồn cung cấp tế bào thần kinh cho thùy thị giác lại bị ảnh hưởng."
+    },
+    {
+     "t": "p",
+     "text": "Các thí nghiệm cấy ghép càng củng cố thêm phát hiện này. Khi mô được đánh dấu từ một trong hai vùng được cấy vào vùng tương ứng ở một con mực khác, các tế bào thần kinh mà nó tạo ra đã tìm đường đến đúng phần não bộ tương ứng ở con mực nhận."
+    },
+    {
+     "t": "p",
+     "text": "\"Nghiên cứu của chúng tôi cho thấy, trong điều kiện bình thường, các loại tế bào thần kinh khác nhau được sinh ra ở những vùng riêng biệt và được vận chuyển theo những cách khác nhau ngay từ đầu,\" nhà thần kinh học Loyal Goff của Đại học Johns Hopkins cho biết với ScienceAlert."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng vì sao lại phải \"thuê ngoài\" việc sản xuất tế bào thần kinh ngay từ đầu? Chắc chắn sẽ đơn giản hơn nếu sản xuất chúng ngay tại nơi cần dùng, thay vì phải vận chuyển qua khắp cơ thể con mực để đưa chúng tới não."
+    },
+    {
+     "t": "p",
+     "text": "Câu trả lời có thể nằm ở quy mô khổng lồ của công việc này."
+    },
+    {
+     "t": "p",
+     "text": "Hally giải thích: \"Một cơ quan riêng biệt nằm ngoài não có thể đóng vai trò là nơi chuyên biệt cho tốc độ phân chia tế bào rất cao, sản sinh ra số lượng lớn tế bào thần kinh mà không gây chật chội hay làm xáo trộn các mạch thần kinh đang hoạt động sẵn trong não.\""
+    },
+    {
+     "t": "p",
+     "text": "\"Nó cũng có thể giúp nguồn sản sinh tế bào thần kinh mới phát triển độc lập với chính bộ não, điều này có thể giúp giải thích sự tăng trưởng não bộ phi thường thấy ở loài động vật chân đầu (cephalopod).\""
+    },
+    {
+     "t": "p",
+     "text": "Giống như nhiều sự thích nghi khác, điều này có thể mang lại lợi thế lớn ở một mặt nào đó — nhưng gần như chắc chắn sẽ phải đánh đổi ở mặt khác."
+    },
+    {
+     "t": "p",
+     "text": "Stock giải thích: \"Việc vận chuyển tế bào qua một quãng đường dài như vậy, theo đúng con đường để đến đúng vị trí, là một việc vô cùng phức tạp và đòi hỏi sự điều chỉnh tinh vi, chặt chẽ — đây là một trong những câu hỏi mà tôi rất mong được tìm hiểu trong tương lai.\""
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu đã tìm ra một số manh mối về cách con mực giải quyết bài toán hậu cần nan giải này."
+    },
+    {
+     "t": "p",
+     "text": "Việc phân tích sự biểu hiện gen trong các cơ quan buồng trước cho thấy có những khuôn mẫu hoạt động gen khác biệt ở các vùng cung cấp tế bào cho những phần khác nhau của não. Điều này cho thấy các tế bào có thể đã mang một phần \"danh tính\" cuối cùng của mình từ trước khi chúng rời khỏi nơi sinh ra."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, mức độ cụ thể của điều này vẫn chưa được biết rõ."
+    },
+    {
+     "t": "p",
+     "text": "Goff cho biết: \"Chúng tôi thực sự thấy các dòng tế bào thần kinh mới sinh phân nhánh khi chúng mới đi vào não, có lẽ là để hướng tới các thùy hay vùng khác nhau, nhưng liệu những 'quyết định' này đã được định sẵn từ trước hay được đưa ra 'ngay tại chỗ' thì vẫn còn cần được làm rõ.\""
+    },
+    {
+     "t": "p",
+     "text": "Và việc đưa các tế bào thần kinh đến đúng vị trí mới chỉ là một phần của vấn đề."
+    },
+    {
+     "t": "p",
+     "text": "Một con mực con cần có bộ não hoạt động được ngay từ lúc nở ra. Bằng cách nào đó, tất cả các tế bào thần kinh mới này phải được hòa nhập vào mạng lưới thần kinh đang hoạt động sẵn có."
+    },
+    {
+     "t": "p",
+     "text": "Chúng ta vẫn chưa biết chính xác bộ não làm được điều này như thế nào, nhưng một lần nữa, các nhà nghiên cứu đã tìm ra một đầu mối. Các tế bào thần kinh mới được thêm vào theo từng lớp: những tế bào non nhất được đặt gần lõi của mỗi thùy não nhất, còn các lớp già hơn thì nằm xa dần ra ngoài."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng tôi không biết việc xếp lớp này có mang chức năng gì hay chỉ là kết quả của cách các tế bào thần kinh mới di chuyển tới đó,\" Albertin nói."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng tôi cũng không biết việc liên tục bổ sung tế bào thần kinh mới như vậy có đóng vai trò gì trong việc học hỏi hay ghi nhớ hay không.\""
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Đây là một cách xây dựng não bộ khá khác thường — nhưng điều khiến nó càng kỳ lạ hơn là, trong khi quá trình phát triển và cấu trúc hệ thần kinh của động vật chân đầu (cephalopod) rất khác so với động vật có xương sống, thì rất nhiều cơ chế phân tử bên dưới lại giống nhau."
+    },
+    {
+     "t": "p",
+     "text": "\"Một bộ công cụ di truyền được chia sẻ như vậy có thể cho thấy đây là một cơ chế cổ xưa, có lẽ cần thiết để xây dựng nên hệ thần kinh, nhưng được sử dụng theo những cách khác nhau, dẫn đến sự đa dạng về hệ thần kinh và cơ chế phát triển mà chúng ta thấy ngày nay,\" Stock nói."
+    },
+    {
+     "t": "p",
+     "text": "Điều này chắc chắn không chỉ có ở loài mực đuôi ngắn chim ruồi (hummingbird bobtail squid). Các nhà nghiên cứu đã phát hiện ra những \"đài phun thần kinh\" tương tự ở một số loài mực và bạch tuộc khác, và các thí nghiệm đang tiếp diễn cho thấy những cơ quan này vẫn hoạt động cả khi con vật đã trưởng thành."
+    },
+    {
+     "t": "p",
+     "text": "Trong số các hướng nghiên cứu mà Stock đặc biệt muốn theo đuổi, có việc tìm hiểu xem liệu những \"đài phun thần kinh\" này có thể giúp động vật chân đầu tái tạo lại mô não bị tổn thương hay không."
+    },
+    {
+     "t": "p",
+     "text": "\"Những giới hạn mà chúng ta thấy ở động vật có xương sống là một hạn chế mang tính phổ quát, hay chỉ là vấn đề riêng của động vật có xương sống?\" Stock nói."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng ta đã từ lâu cho rằng việc sinh thêm tế bào thần kinh sau giai đoạn phôi (post-embryonic neurogenesis) là một trong những giới hạn chung của tự nhiên... nhưng các loài động vật chân đầu (cephalopods) đã cho chúng ta thấy rằng vẫn có một cách khác.\""
+    }
+   ]
+  },
+  {
+   "id": "e21d178d2b03",
+   "order": 2,
+   "slug": "hoa-thach-co-xua-he-lo-mot-nhanh-nguoi-bi-an-o-mien-nam-trun",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Hóa thạch cổ xưa hé lộ một nhánh người bí ẩn ở miền Nam Trung Quốc",
+   "sapo": "Đã hơn một thập kỷ kể từ khi các nhà khoa học phát hiện ra người Denisovan - một nhánh hoàn toàn mới của người cổ đại từng sinh sống ở vùng Đông Á.",
+   "author": "Carly Cassella",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/ancient-fossils-reveal-a-mysterious-human-lineage-in-southern-china",
+   "published": "2026-12-03T14:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 1243,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "Ancient Fossils Reveal a Mysterious Human Lineage in Southern China",
+   "images": [
+    {
+     "src": "img/2026-12-04/e21d178d2b03-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-04/e21d178d2b03-0.jpg",
+     "caption": "Răng hàm cổ từ vùng cận nhiệt đới Trung Quốc, có thể thuộc về nhánh người Denisovan. (Xing và cộng sự, tạp chí Nature, 2026)",
+     "w": 1280,
+     "h": 890
+    },
+    {
+     "src": "img/2026-12-04/e21d178d2b03-1.jpg",
+     "caption": "Răng hàm hóa thạch từ Lào, được cho là thuộc về một người Denisovan trẻ tuổi, qua đời trong khoảng từ 164.000 đến 131.000 năm trước. (F. Demeter)",
+     "w": 600,
+     "h": 337
+    },
+    {
+     "src": "img/2026-12-04/e21d178d2b03-2.jpg",
+     "caption": "Răng tiền hàm được tìm thấy tại hang Chuanshandong, không trùng khớp với đặc điểm của người Denisovan. (Xing và cộng sự, tạp chí Nature, 2026)",
+     "w": 1280,
+     "h": 1188
+    },
+    {
+     "src": "img/2026-12-04/e21d178d2b03-3.jpg",
+     "caption": "Bản đồ cho thấy hai địa điểm hóa thạch mới ở miền Nam Trung Quốc (sao đỏ) và các địa điểm hóa thạch người cổ quan trọng khác ở Đông Á (tam giác xanh). (Xing và cộng sự, tạp chí Nature, 2026)",
+     "w": 1280,
+     "h": 1011
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Đã hơn một thập kỷ kể từ khi các nhà khoa học phát hiện ra người Denisovan - một nhánh hoàn toàn mới của người cổ đại từng sinh sống ở vùng Đông Á."
+    },
+    {
+     "t": "p",
+     "text": "Giờ đây, một số nhà nghiên cứu cho rằng họ đã tìm ra một người anh em thất lạc từ lâu khác - khác biệt với người Neanderthal, người Denisovan, và cả chúng ta."
+    },
+    {
+     "t": "p",
+     "text": "Các hóa thạch dẫn đến phát hiện này gồm bốn chiếc răng riêng lẻ, mới được tìm thấy ở vùng cận nhiệt đới của miền Nam Trung Quốc."
+    },
+    {
+     "t": "p",
+     "text": "Chúng có tuổi ít nhất là 43.000 năm, và một số chiếc có tuổi hơn 100.000 năm."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng không phải tất cả các răng đều có hình dạng giống nhau hay chứa cùng loại protein cổ đại, theo các nhà nghiên cứu tại Viện Khoa học Trung Quốc (CAS)."
+    },
+    {
+     "t": "p",
+     "text": "Phân tích mới của họ, được công bố trên tạp chí Nature, đã cho thấy những khác biệt đáng kể mà các tác giả cho là \"phù hợp với ít nhất hai nhánh riêng biệt\"."
+    },
+    {
+     "t": "p",
+     "text": "Một nhánh thuộc về người Denisovan, còn nhánh kia không trùng khớp với bất kỳ nhánh người cổ (hominin) nào đã biết vào thời đó."
+    },
+    {
+     "t": "p",
+     "text": "Các protein cổ đại chứa trong men răng của loài người cổ bí ẩn này mang một biến thể tổ tiên được chia sẻ với loài Homo antecessor cũng như các loài vượn lớn. Chúng cũng mang một biến thể khác đặc trưng cho nhánh Homo erectus cổ hơn."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng điều thú vị là chúng lại thiếu biến thể liên quan đến người Denisovan, loại biến thể có khả năng được di truyền từ H. erectus."
+    },
+    {
+     "t": "p",
+     "text": "Điều này cho thấy có nhiều hơn một nhánh người cổ ở Đông Á mang dấu vết của H. erectus."
+    },
+    {
+     "t": "p",
+     "text": "Các tác giả kết luận: \"Những phát hiện này cho thấy nhiều nhóm người cổ (hominin) khác nhau có thể đã từng sinh sống ở vùng cận nhiệt đới Trung Quốc trong thời kỳ Pleistocene Giữa và Muộn, bao gồm một nhóm có quan hệ gần với người Denisova và một nhóm người cổ (Homo) khác chưa được xác định rõ.\" Nghiên cứu do nhà cổ nhân loại học Song Xing và nhà di truyền học tiến hóa Qiaomei Fu thuộc CAS dẫn đầu."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Người Denisova (đọc là \"đê-ni-xô-va\") ở Đông Á có quan hệ gần gũi nhưng khác biệt về mặt di truyền so với người Neanderthal ở châu Âu và Tây Á."
+    },
+    {
+     "t": "p",
+     "text": "Từ năm 2010, các dấu tích có thể thuộc về họ đã được tìm thấy ở những nơi ngày nay là Siberia, Tây Tạng, Lào, Đài Loan và Trung Quốc."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng các nhà nghiên cứu vẫn đang tìm cách xác định liệu tất cả các hóa thạch này có cùng thuộc một dòng người cổ với những biến đổi về hình dáng bên ngoài, hay chúng là những dòng riêng biệt."
+    },
+    {
+     "t": "p",
+     "text": "Vì không có một bộ xương Denisova hoàn chỉnh để đối chiếu, đây là công việc rất khó khăn."
+    },
+    {
+     "t": "p",
+     "text": "Chẳng hạn, vài năm trước, một số nhà nghiên cứu cho rằng họ đã phát hiện ra một dòng người mới gọi là \"người đầu to\", từng sống cùng thời với loài người chúng ta ở Đông Á."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng năm nay, bằng chứng phân tử đã bác bỏ ý tưởng gây tranh cãi đó. Các protein cổ lấy từ những hóa thạch này cho thấy ngược lại, chúng thực ra thuộc về dòng người Denisova."
+    },
+    {
+     "t": "p",
+     "text": "Cho đến nay, bằng chứng hóa thạch về người Denisova chủ yếu chỉ là răng, xương hàm và những mảnh xương nhỏ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Chỉ gần đây, các nhà khoa học ở Trung Quốc mới xác định được một hộp sọ gần như hoàn chỉnh của người Denisova, cuối cùng cho loài người bí ẩn này một gương mặt."
+    },
+    {
+     "t": "p",
+     "text": "Điều này có thể giúp làm sáng tỏ liệu những mảnh hộp sọ cổ khác tìm thấy ở Trung Quốc có thuộc về dòng người Denisova hay là một dòng riêng biệt."
+    },
+    {
+     "t": "p",
+     "text": "Xing, Fu và các đồng nghiệp giải thích: \"Việc thiếu hụt các hóa thạch người cổ (hominin) từ vùng cận nhiệt đới ở miền nam Trung Quốc trong giai đoạn chuyển tiếp từ Trung đến Hậu Pleistocen đã gây khó khăn cho việc tìm hiểu phạm vi phân bố địa lý của người Denisovan, cũng như khả năng tồn tại của các nhánh người Homo khác tại lục địa Đông Á.\""
+    },
+    {
+     "t": "p",
+     "text": "Bốn chiếc răng mới được các nhà nghiên cứu ở Trung Quốc tìm thấy vào năm 2021, tại hai hang động ở hai vùng lân cận nhau."
+    },
+    {
+     "t": "p",
+     "text": "Những chiếc răng tìm thấy ở hang Chuanshan có tuổi ít nhất là 101.000 năm."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, những chiếc răng ở hang Longchuan có tuổi từ 43.000 đến 105.000 năm."
+    },
+    {
+     "t": "p",
+     "text": "Dựa trên phân tích phân tử và hình thái học, răng ở hang Longchuan thuộc về người Denisovan. Phát hiện này lần đầu tiên mở rộng phạm vi phân bố của nhánh người cổ này sang vùng cận nhiệt đới Trung Quốc."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng có lẽ người Denisovan không phải là cư dân duy nhất ở khu vực này. Những chiếc răng ở hang Chuanshan lân cận lại có đặc điểm khác biệt."
+    },
+    {
+     "t": "p",
+     "text": "Chúng không khớp chặt chẽ với bất kỳ thành viên nào thuộc chi Homo đã được biết đến ở Đông Á."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Các tác giả kết luận: \"Nếu tính cả phát hiện ở Longchuandong, có bằng chứng cho thấy người Denisovan đã phân bố ở Siberia, miền bắc Trung Quốc, cao nguyên Tây Tạng, eo biển Đài Loan, vùng cận nhiệt đới miền nam Trung Quốc và vùng nhiệt đới Lào. Điều này cho thấy khả năng họ có thể thích nghi với nhiều môi trường khác nhau, từ các cao nguyên lạnh và khô ở độ cao lớn đến các vùng nóng ẩm ở độ cao thấp.\""
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Nhưng những kết quả này chỉ là ban đầu và có thể chưa đứng vững trước những nghiên cứu kiểm chứng trong tương lai."
+    },
+    {
+     "t": "p",
+     "text": "Mặc dù các protein trong lớp men răng có thể tồn tại lâu hơn ADN cổ, nhưng chúng không cung cấp được nhiều thông tin về nguồn gốc di truyền của một cá thể."
+    },
+    {
+     "t": "p",
+     "text": "Dòng dõi người Denisovan hiện vẫn còn là một điều bí ẩn. Vì số lượng hài cốt tìm được quá ít, nhóm người cổ xưa này vẫn chưa có tên loài cụ thể, và chưa rõ họ phù hợp với bức tranh lớn hơn như thế nào."
+    },
+    {
+     "t": "p",
+     "text": "Có thể những chiếc răng vừa được tìm thấy ở vùng cận nhiệt đới Trung Quốc không thuộc về một dòng dõi hoàn toàn mới, mà là một biến thể của người Denisovan, hoặc thuộc về một nhóm dân cư có những đột biến protein cổ xưa."
+    },
+    {
+     "t": "p",
+     "text": "Hoặc cũng có thể những cá thể này là con cháu của sự lai tạp giữa các nhóm dân cư khác nhau."
+    },
+    {
+     "t": "p",
+     "text": "Vẫn còn rất nhiều khả năng cần được nghiên cứu trước khi có thể kết luận rằng đây là một dòng dõi hoàn toàn mới của người cổ xưa."
+    },
+    {
+     "t": "p",
+     "text": "Chúng ta mới chỉ chạm tới phần nổi của quá trình tiến hóa con người ở Đông Á."
+    },
+    {
+     "t": "p",
+     "text": "Bài viết này được kiểm chứng và biên tập bởi Peter Dockrill. Mặc dù chúng tôi luôn tự hào về quy trình làm việc của mình, chúng tôi cũng chỉ là con người. Nếu bạn phát hiện sai sót, xin hãy cho chúng tôi biết."
+    }
+   ]
+  },
+  {
+   "id": "190684c966c9",
+   "order": 3,
+   "slug": "my-khanh-thanh-cau-vuot-114-trieu-usd-cho-dong-vat-hoang-da",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Mỹ khánh thành cầu vượt 114 triệu USD cho động vật hoang dã",
+   "sapo": "Mỹ Cầu vượt lớn nhất thế giới trị giá hơn 114 triệu USD bắc qua 10 làn cao tốc ở California được khánh thành nhằm tạo hành lang an toàn cho sư tử núi và nhiều loài động vật.",
+   "author": "Anh Minh",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/my-khanh-thanh-cau-vuot-114-trieu-usd-cho-dong-vat-hoang-da-5151847.html",
+   "published": "2026-12-03T08:01:03+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 458,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/190684c966c9-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-04/190684c966c9-0.jpg",
+     "caption": "Cầu vượt động vật hoang dã Wallis Annenberg nhìn từ trên cao, bắc qua đường cao tốc 101 tại Agoura Hills, bang California. Ảnh: AP",
+     "w": 1020,
+     "h": 680
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mỹ Cầu vượt lớn nhất thế giới trị giá hơn 114 triệu USD bắc qua 10 làn cao tốc ở California được khánh thành nhằm tạo hành lang an toàn cho sư tử núi và nhiều loài động vật."
+    },
+    {
+     "t": "p",
+     "text": "Cầu vượt động vật hoang dã Wallis Annenberg được khánh thành ngày 2/12 tại Agoura Hills, bang California, sau hơn 4 năm thi công. Công trình bắc qua 10 làn đường cao tốc 101, tuyến giao thông có hơn 300.000 ôtô lưu thông mỗi ngày, nhằm kết nối dãy núi Santa Monica với vùng đồi Simi Hills và các khu vực phía bắc."
+    },
+    {
+     "t": "p",
+     "text": "Đây được xem là cầu vượt động vật hoang dã lớn nhất thế giới , với tổng vốn đầu tư hơn 114 triệu USD. Trong đó, khoảng 37 triệu USD đến từ các khoản quyên góp tư nhân, phần còn lại là ngân sách công."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Dự án được thúc đẩy từ câu chuyện của P-22, một con sư tử núi nổi tiếng tại Los Angeles. Cá thể này từng băng qua những tuyến cao tốc đông đúc để đến sinh sống tại công viên Griffith, nơi bị chia cắt bởi hai tuyến đường lớn."
+    },
+    {
+     "t": "p",
+     "text": "P-22 được phát hiện và gắn vòng cổ định vị GPS năm 2012, sống tại công viên trong khoảng một thập kỷ. Cuối năm 2022, các nhà sinh vật học phát hiện nó bị thương, nghi do va chạm với phương tiện giao thông. Con vật bị an tử vào tháng 12 cùng năm. Lễ tưởng niệm P-22 sau đó thu hút hàng nghìn người."
+    },
+    {
+     "t": "p",
+     "text": "Nhà bảo tồn Beth Pratt lấy câu chuyện của P-22 để vận động xây dựng cầu vượt qua cao tốc 101. Theo các nhà sinh vật học, những con sư tử núi đực trẻ tuổi cần rời khỏi nơi sinh sống để tìm bạn tình và tránh xung đột với các cá thể trưởng thành. Tuy nhiên, đường cao tốc khiến chúng khó di chuyển, làm gia tăng nguy cơ bị xe đâm và giao phối cận huyết."
+    },
+    {
+     "t": "p",
+     "text": "Công trình được thiết kế không chỉ dành cho sư tử núi mà còn phục vụ nhiều loài động vật khác. Trước ngày khánh thành, camera giám sát đã ghi nhận thằn lằn, nhiều loài chim và một con sói đồng cỏ đi qua cầu."
+    },
+    {
+     "t": "p",
+     "text": "Theo nhà bảo tồn Beth Pratt, California dự kiến đưa vào sử dụng thêm khoảng 12 công trình vượt dành cho động vật hoang dã trong vài năm tới. Dự án Wallis Annenberg được kỳ vọng góp phần khôi phục những hành lang sinh thái bị chia cắt bởi quá trình đô thị hóa, đồng thời giảm nguy cơ động vật va chạm với phương tiện giao thông."
+    },
+    {
+     "t": "p",
+     "text": "Anh Minh (Theo Washington Post )"
+    }
+   ]
+  },
+  {
+   "id": "12ca94924280",
+   "order": 4,
+   "slug": "doc-la-500-mat-cuoi-tren-chiec-den-long-khong-lo-nang-800kg",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Độc lạ 500 mặt cười trên chiếc đèn lồng khổng lồ nặng 800kg ở Hội An",
+   "sapo": "(Dân trí) - Được tạo tác từ 500 gốc tre với những gương mặt chạm khắc thủ công, chiếc đèn lồng mang tên “Nụ cười di sản” gây ấn tượng tại lễ hội quốc tế ở",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/doc-la-500-mat-cuoi-tren-chiec-den-long-khong-lo-nang-800kg-o-hoi-an-20261203131608119.htm",
+   "published": "2026-12-03T11:25:59+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 574,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/12ca94924280-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/12ca94924280-0.jpg",
+     "caption": "Chiếc lồng đèn khổng lồ từ gốc tre của nghệ nhân Huỳnh Phương Đỏ (Ảnh: Bình An).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-04/12ca94924280-1.jpg",
+     "caption": "500 gương mặt người được tạc thủ công trên gốc tre (Ảnh: Bình An).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-04/12ca94924280-2.jpg",
+     "caption": "Mỗi gương mặt là một sắc thái khác nhau rất ấn tượng (Ảnh: Bình An).",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Được tạo tác từ 500 gốc tre với những gương mặt chạm khắc thủ công, chiếc đèn lồng mang tên “Nụ cười di sản” gây ấn tượng tại lễ hội quốc tế ở Hội An."
+    },
+    {
+     "t": "p",
+     "text": "Tại Lễ hội đèn lồng quốc tế Hội An lần thứ nhất năm 2026, tác phẩm đèn lồng bằng gốc tre của nghệ nhân Huỳnh Phương Đỏ (53 tuổi, phường Hội An Tây, Đà Nẵng) thu hút sự chú ý của đông đảo du khách bởi hình dáng độc đáo và kích thước đồ sộ."
+    },
+    {
+     "t": "p",
+     "text": "Chia sẻ về ý tưởng thực hiện tác phẩm, ông Đỏ cho biết chọn chủ đề “Nụ cười di sản” bởi muốn tôn vinh nét thân thiện, thuần hậu của con người Hội An."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Theo nghệ nhân, Hội An đẹp không chỉ bởi những mái ngói rêu phong, ánh đèn lung linh hay di tích trầm mặc, mà còn bởi con người thân thiện, thuần hậu và mến khách. Chính họ đang ngày ngày gìn giữ, lan tỏa những giá trị của vùng đất di sản."
+    },
+    {
+     "t": "p",
+     "text": "Tác phẩm có hình khối cầu, đường kính 2,5m, cao 5,15m, nặng 800kg, được tạo nên từ 500 gốc tre, tương ứng với 500 gương mặt được chạm khắc thủ công. Đây cũng là những tác phẩm gắn bó với ông Đỏ trong hơn 27 năm theo đuổi nghề điêu khắc gốc tre."
+    },
+    {
+     "t": "p",
+     "text": "Phần đế đèn lồng được tạo hình gốc tre quấn rồng và sóng nước, tượng trưng cho cội nguồn, sức sống và dòng chảy lịch sử của vùng đất di sản. Ngoài phần khung trụ chịu lực, các chi tiết còn lại của tác phẩm đều được chế tác từ tre."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "“Có thể nói mỗi gốc tre là một tác phẩm độc bản bởi được thực hiện hoàn toàn thủ công, không cái nào giống cái nào. Tôi rất vinh dự khi được tham gia chế tác tại Lễ hội đèn lồng quốc tế Hội An 2026, góp phần quảng bá nghề thủ công địa phương”, ông Đỏ chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Nghệ nhân Huỳnh Phương Đỏ được xem là người đặt nền móng cho nghệ thuật điêu khắc gốc tre ở Hội An. Gắn bó với nghề từ năm 1999, ông đã biến những gốc tre, rễ tre sần sùi thành các tác phẩm có biểu cảm sinh động, đặc biệt là những gương mặt mang nụ cười độc đáo."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Các tác phẩm của ông không chỉ được tiêu thụ trong nước mà còn theo chân du khách đến nhiều quốc gia, trở thành những món quà mang dấu ấn Hội An. Những sản phẩm gốc tre sau khi tạo hình có giá 200.000-500.000 đồng; các gốc tre có thế lạ, độc đáo có thể được bán với giá lên đến vài triệu đồng."
+    },
+    {
+     "t": "p",
+     "text": "Lễ hội đèn lồng quốc tế Hội An 2026 diễn ra từ ngày 3 đến 6/12 tại quảng trường sông Hoài và các không gian trong phố cổ Hội An, với sự tham gia của 12 thành phố đến từ 8 quốc gia trên thế giới."
+    },
+    {
+     "t": "p",
+     "text": "Theo Sở Văn hóa, Thể thao và Du lịch thành phố Đà Nẵng, thông qua sự kiện, thành phố kỳ vọng tiếp tục lan tỏa các giá trị di sản Hội An, quảng bá hình ảnh Đà Nẵng đến bạn bè quốc tế, đồng thời từng bước xây dựng lễ hội đèn lồng quốc tế trở thành sự kiện văn hóa định kỳ."
+    }
+   ]
+  },
+  {
+   "id": "db57df9c88b7",
+   "order": 5,
+   "slug": "hoa-si-anh-dinh-du-lich-tp-hcm-1-2-nam-khong-ngo-14-nam-chua",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Họa sĩ Anh định du lịch TP.HCM 1-2 năm, không ngờ 14 năm chưa rời",
+   "sapo": "Ngày Văn hóa Việt Nam: Dự định dừng chân 1-2 năm, Jack Clayton gắn bó với TP.HCM suốt 14 năm, đưa tiếng rao, hàng ăn và những con hẻm vào tranh khắc gỗ.",
+   "author": "",
+   "source_name": "Znews",
+   "source_url": "https://lifestyle.zingnews.vn/hoa-si-anh-dinh-du-lich-tphcm-1-2-nam-khong-ngo-14-nam-chua-roi-post1698531.html",
+   "published": "2026-12-03T01:22:24+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1224,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/db57df9c88b7-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Trong bức Bắp xào đây, Jack Clayton khắc họa những con chữ màu đỏ bung ra khỏi chiếc loa trên xe hàng, gợi tiếng rao quen thuộc giữa đường phố TP.HCM."
+    },
+    {
+     "t": "p",
+     "text": "Suốt những năm sống tại thành phố, họa sĩ người Anh thường nghe thấy lời mời mua hàng trước cả khi nhìn thấy người bán. Âm thanh lặp đi lặp lại qua loa dần trở thành một phần trong cảm nhận của anh về nơi mình sinh sống, thôi thúc anh tìm cách thể hiện tiếng rao bằng hình ảnh."
+    },
+    {
+     "t": "p",
+     "text": "Vốn chỉ dự định dừng chân ở Việt Nam trong 1-2 năm trước khi tiếp tục hành trình khám phá thế giới, Jack nay đã có gia đình, phòng trưng bày và xưởng sáng tác riêng tại TP.HCM."
+    },
+    {
+     "t": "h",
+     "text": "Chuyến du lịch kéo dài 14 năm"
+    },
+    {
+     "t": "p",
+     "text": "Jack và công việc làm tranh khắc gỗ mà anh yêu thích."
+    },
+    {
+     "t": "p",
+     "text": "Lớn lên ở London, Jack theo học ngành Đồ họa và Thiết kế tại Leeds, tập trung vào minh họa kể chuyện. Trong năm cuối đại học, anh tiếp xúc với tranh khắc gỗ và nhanh chóng yêu thích cách một khối gỗ, vài dụng cụ cùng ít mực có thể biến những câu chuyện trong sổ phác thảo thành bản in cầm được trên tay."
+    },
+    {
+     "t": "p",
+     "text": "Sau khi tốt nghiệp, Jack dành hai năm làm việc và du lịch tại Australia, rồi tiếp tục hành trình qua Thái Lan, Campuchia, Lào và Việt Nam. Anh dự tính chọn một nơi để sống khoảng 1-2 năm, dạy học kiếm tiền trước khi lên đường khám phá những điểm đến khác. Việt Nam khi ấy là một điểm dừng trong kế hoạch."
+    },
+    {
+     "t": "p",
+     "text": "Những ngày đầu đến TP.HCM, đời sống diễn ra ngay trên đường phố khiến Jack chú ý. Trong thời gian sinh sống tại đây, anh bắt đầu thực hiện những bản in lấy cảm hứng từ khung cảnh bắt gặp khi khám phá thành phố."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2013, Jack mang các tác phẩm đến giới thiệu tại chợ nghệ thuật Melting Pot ở Saigon Outcast. Sự đón nhận của người xem giúp anh nhìn thấy cơ hội xây dựng công việc tại Việt Nam."
+    },
+    {
+     "t": "p",
+     "text": "“Điều đó cho tôi biết tác phẩm của mình có chỗ đứng ở đây. Tôi ở lại, và một, hai năm trở thành 14 năm”, Jack chia sẻ với Tri Thức - Znews."
+    },
+    {
+     "t": "p",
+     "text": "Quyết định ở lại Việt Nam cũng đưa Jack đến những cột mốc khác trong cuộc sống. Anh kết hôn với người vợ lớn lên ở Khánh Hội (TP.HCM), dần làm quen với khu phố có nhiều hàng quán và những con hẻm nhỏ."
+    },
+    {
+     "t": "p",
+     "text": "Sau đám cưới năm 2019, hai người sống gần đường Vĩnh Khánh, rồi chuyển đến ngôi nhà hiện tại vào năm 2021. Đây vừa là nơi sinh sống của gia đình, vừa là phòng trưng bày và xưởng sáng tác của anh."
+    },
+    {
+     "t": "p",
+     "text": "Một ngày thường của Jack bắt đầu bằng việc đưa con gái đến trường. Trên đường đi bộ đến phòng tập, anh vẫn mang theo máy ảnh. Dù đã sống nhiều năm trong khu vực, Jack đôi khi vẫn bắt gặp một con phố chưa từng khám phá hay một khung cảnh muốn lưu lại."
+    },
+    {
+     "t": "p",
+     "text": "Đến trưa, gia đình chuẩn bị mở cửa phòng tranh, còn anh làm việc trên lầu, xen giữa những cuộc trò chuyện với khách ghé thăm. Sau buổi chiều đón con và dành thời gian cho gia đình, có những tối Jack lại trở về bàn khắc, tiếp tục phần việc còn dang dở."
+    },
+    {
+     "t": "p",
+     "text": "Khu phố bên gia đình vợ dần trở thành nơi Jack dành phần lớn thời gian trong ngày, cũng là nơi cung cấp nhiều chất liệu cho công việc sáng tác của anh."
+    },
+    {
+     "t": "p",
+     "text": "Jack Clayton giành giải ở hạng mục Nghệ thuật in tại Vietnam Creative Awards 2026."
+    },
+    {
+     "t": "h",
+     "text": "Anh Tây yêu TP.HCM"
+    },
+    {
+     "t": "p",
+     "text": "Càng sống lâu tại TP.HCM, Jack càng chú ý đến những chi tiết người đi đường dễ bỏ qua, như dây điện chằng chịt trên cao, quần áo phơi ngoài ban công hay những tấm bạt, chiếc ô căng lên che nắng."
+    },
+    {
+     "t": "p",
+     "text": "Được đặt theo nhu cầu sinh hoạt, chúng tình cờ tạo thành những lớp hình ảnh mà chẳng ai sắp đặt trước. Trong các con hẻm, nhà cửa cơi nới qua nhiều năm khiến đường phối cảnh tỏa ra nhiều hướng, mang đến cho anh những bố cục để khai thác."
+    },
+    {
+     "t": "p",
+     "text": "“Khắc gỗ rất hợp với cảnh quan đô thị Việt Nam, nơi có nhiều đường nét rõ và họa tiết chồng lớp”, Jack chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Những bức ảnh chụp trong các lần đi bộ được anh xem lại để chọn cảnh và bố cục, sau đó vẽ tay lên khối gỗ theo chiều ngược để khi in ra có hướng chính xác."
+    },
+    {
+     "t": "p",
+     "text": "Jack lần lượt khắc, in từng lớp và kết hợp màu nước để tạo chiều sâu. Nếu tập trung vào một tác phẩm, anh thường mất khoảng một tuần để hoàn thành, trong đó phải tính toán kỹ trình tự thao tác để cùng một khối gỗ có thể tạo ra cả bản đen trắng lẫn bản màu."
+    },
+    {
+     "t": "p",
+     "text": "Bên cạnh đời sống đường phố, Jack còn tìm hiểu các yếu tố văn hóa truyền thống của Việt Nam. Sự quan tâm này dẫn anh đến bộ ba tác phẩm Đông Sơn Drum, lấy hình thức trống đồng để kể câu chuyện về Bắc, Trung và Nam. Mỗi tác phẩm được xây dựng quanh một đóa sen, bao bọc bởi các vòng hình ảnh về con người và địa danh của từng vùng."
+    },
+    {
+     "t": "p",
+     "text": "“Tôi chủ ý không dùng chữ để bất kỳ ai cũng có thể đọc những chiếc trống ấy, dù họ nói ngôn ngữ nào”, anh nói."
+    },
+    {
+     "t": "p",
+     "text": "Sau nhiều năm theo đuổi nghệ thuật khắc gỗ tại Việt Nam, Jack mới đây giành giải ở hạng mục Nghệ thuật in tại Vietnam Creative Awards 2026."
+    },
+    {
+     "t": "p",
+     "text": "Kerry và Nath ghé thăm xưởng của Jack tại phường Khánh Hội, TP.HCM."
+    },
+    {
+     "t": "p",
+     "text": "Tại phòng trưng bày ở Khánh Hội, Jack thường gặp những người tìm thấy kỷ niệm của chính họ trong tranh. Khách ghé xem gồm du khách quốc tế, người nước ngoài sống tại Việt Nam và khách Việt, mỗi người mang theo một mối quan tâm hoặc trải nghiệm riêng."
+    },
+    {
+     "t": "p",
+     "text": "Một vị khách nữ gần đây chọn mua bản in Chùa Ngọc Hoàng sau khi xúc động trước ngôi chùa và nhịp sống chậm rãi trong những con hẻm. Bà dự định treo tranh như lời nhắc bản thân bớt vội vàng."
+    },
+    {
+     "t": "p",
+     "text": "Jack mong những tác phẩm của mình có thể khơi gợi sự tò mò của du khách về đời sống thường ngày ở Việt Nam. Anh hy vọng sau khi ghé phòng tranh, khách sẽ dành thêm thời gian khám phá khu Khánh Hội, dạo qua những con hẻm nhỏ, ăn uống trên đường Vĩnh Khánh hay ngồi lại ở một quán cà phê địa phương."
+    },
+    {
+     "t": "p",
+     "text": "Đó cũng là những trải nghiệm đã nuôi dưỡng công việc sáng tác của Jack trong suốt nhiều năm. Sau 14 năm sống tại Việt Nam, anh vẫn mang máy ảnh theo trong những lần đi bộ quanh khu phố, tìm thêm chất liệu cho bản khắc tiếp theo."
+    },
+    {
+     "t": "p",
+     "text": "Jack có mặt tại triển lãm \"A View Over the Water\",tác phẩm khắc gỗ lớn nhất mà anh từng sản xuất."
+    }
+   ]
+  },
+  {
+   "id": "9d308cf7969a",
+   "order": 6,
+   "slug": "nguoi-hung-ke-lai-khoanh-khac-lao-vao-duong-ray-cuu-nguoi-tr",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Người hùng kể lại khoảnh khắc lao vào đường ray cứu người trước mũi đoàn tàu",
+   "sapo": "Người hùng Thân Nhơn đã cứu sống một người đàn ông trên đường ray trước mũi tàu. Hành động dũng cảm này thu hút sự chú ý của cộng đồng.",
+   "author": "TRẦN THƯỜNG",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/nguoi-hung-ke-lai-khoanh-khac-lao-vao-duong-ray-cuu-nguoi-truoc-mui-doan-tau-100261203165739576.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 548,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/9d308cf7969a-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/9d308cf7969a-0.jpg",
+     "caption": "Ông Thân Nhơn sẽ được UBND xã Tam Anh khen thưởng đột xuất vì đã cứu sống một mạng người - Ảnh: PHẠM THANH",
+     "w": 1280,
+     "h": 874
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Chiều 3-12, bà Phạm Thị Thanh - Bí thư Đảng ủy, Chủ tịch HĐND xã Tam Anh (TP Đà Nẵng) - cho biết đã giao Chủ tịch UBND xã tổ chức tuyên dương, khen thưởng đột xuất ông Thân Nhơn (59 tuổi, trú thôn Mỹ Sơn) vì hành động dũng cảm cứu người gặp nạn trên đường sắt."
+    },
+    {
+     "t": "p",
+     "text": "\"Hành động của ông Nhơn rất đáng được biểu dương. Nhờ tinh thần dũng cảm, nhanh trí của ông mà một mạng người được cứu. Xã sẽ sớm tổ chức khen thưởng để động viên ông\" - bà Thanh nói."
+    },
+    {
+     "t": "p",
+     "text": "Chiều 3-12, nhớ lại khoảnh khắc cứu người, ông Nhơn cho biết đến giờ ông vẫn còn run."
+    },
+    {
+     "t": "p",
+     "text": "Trưa 2-12, ông chở cháu trai đi học, khi đến khu vực đường ngang qua đường sắt thì bất ngờ phát hiện một người đàn ông nằm bất động vắt ngang đường ray. Cùng lúc, đoàn tàu đang tiến đến, tiếng còi tàu vang lên liên hồi."
+    },
+    {
+     "t": "p",
+     "text": "Không kịp suy nghĩ nhiều, ông Nhơn lập tức hãm phanh, rà xe chạy chậm lại để người cháu ngồi phía sau giữ được xe, không bị ngã. Ông vội vàng chạy bộ đến chỗ nạn nhân, dùng hết sức kéo người này ra khỏi đường ray."
+    },
+    {
+     "t": "p",
+     "text": "Ngay khi ông kéo được người gặp nạn ra khỏi đường ray cũng là lúc chiếc tàu lao tới. Lúc này, ông Nhơn quá mệt nên nằm lăn ra ngay giữa đường, vừa thở vừa run. Sau đó ông ngó quanh xem nạn nhân bị thương ra sao, rồi động viên người gặp nạn."
+    },
+    {
+     "t": "p",
+     "text": "Ông Nhơn cho biết thời điểm đó hoàn toàn không nghĩ đến sự nguy hiểm của bản thân, chỉ thấy có người đang gặp nạn trước mũi tàu nên lao vào cứu. \"Cứu được người qua khỏi cơn nguy kịch, về nhà tôi thấy nhẹ nhõm và mừng lắm\", ông Nhơn chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Nạn nhân được xác định là ông Nguyễn Đình Đ. (63 tuổi, người cùng địa phương). Theo ông Nhơn, hai người sống cùng xóm."
+    },
+    {
+     "t": "p",
+     "text": "Trước đó như Tuổi Trẻ đã thông tin, trưa 2-12 tại khu vực đường ngang có cảnh báo và cần chắn tự động, thuộc khu gian Diêm Phổ - Tam Kỳ (xã Tam Anh, TP Đà Nẵng), ông Đ. gặp nạn, được ông Nhơn cứu sống thần kỳ."
+    },
+    {
+     "t": "p",
+     "text": "Theo dữ liệu camera giám sát, khoảng 11h58, khi hệ thống tín hiệu đã bật, cần chắn tự động đang hạ xuống để đón tàu, ông Đ. đi xe máy băng qua đường ngang, tông vào gác chắn. Cú va chạm khiến xe máy văng sang lề, ông Đ. ngã xuống, nằm bất động vắt ngang đường ray."
+    },
+    {
+     "t": "p",
+     "text": "Khoảng 15 giây sau, ông Nhơn đi xe máy chở theo cháu từ phía đối diện phát hiện sự việc. Người này nhanh chóng giảm tốc độ, để người ngồi sau giữ xe rồi chạy bộ băng qua khu vực cần chắn, kéo nạn nhân ra khỏi đường ray. Ngay sau đó, đoàn tàu lao tới."
+    },
+    {
+     "t": "p",
+     "text": "Đoạn video ghi lại toàn bộ sự việc được chia sẻ trên mạng xã hội trong ngày 3-12, thu hút sự chú ý của đông đảo người dùng. Nhiều người bày tỏ sự thán phục trước hành động nhanh trí, dũng cảm của ông Nhơn."
+    }
+   ]
+  },
+  {
+   "id": "3f79f73e7496",
+   "order": 7,
+   "slug": "hieu-truong-vuot-20km-duong-rung-vao-ban-hop-phu-huynh-giu-c",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Hiệu trưởng vượt 20km đường rừng vào bản họp phụ huynh, giữ chân học sinh",
+   "sapo": "Vượt hàng chục cây số đường rừng vào tận bản họp phụ huynh, thầy hiệu trưởng ở Thanh Hóa đang góp phần đẩy lùi nạn tảo hôn, hạn chế tình trạng học sinh bỏ học.",
+   "author": "Lê Dương",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/hieu-truong-vuot-20km-duong-rung-vao-ban-hop-phu-huynh-giu-chan-hoc-sinh-2580834.html",
+   "published": "2026-12-03T05:55:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 775,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/3f79f73e7496-lead.jpg",
+     "caption": "",
+     "w": 1013,
+     "h": 542
+    },
+    {
+     "src": "img/2026-12-04/3f79f73e7496-0.jpg",
+     "caption": "Thầy Phạm Ngọc Thành, Hiệu trưởng Trường TH&THCS xã Sơn Điện. Ảnh: NVCC",
+     "w": 1086,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-04/3f79f73e7496-1.jpg",
+     "caption": "Thầy Thành vào bản Xuân Sơn họp phụ huynh tại nhà văn hóa. Ảnh: NVCC",
+     "w": 1084,
+     "h": 600
+    },
+    {
+     "src": "img/2026-12-04/3f79f73e7496-2.jpg",
+     "caption": "Nhà trường chia thành 5 buổi họp tại 5 điểm trường. Ảnh: NVCC",
+     "w": 928,
+     "h": 600
+    },
+    {
+     "src": "img/2026-12-04/3f79f73e7496-3.jpg",
+     "caption": "Thầy giáo tìm đến từng gia đình, gặp gỡ phụ huynh, tìm hiểu hoàn cảnh học sinh để có hướng hỗ trợ phù hợp. Ảnh: NVCC",
+     "w": 1272,
+     "h": 848
+    },
+    {
+     "src": "img/2026-12-04/3f79f73e7496-4.jpg",
+     "caption": "Phó hiệu trưởng trường vùng cao học tiếng dân tộc để đến gần hơn với học trò",
+     "w": 1280,
+     "h": 872
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Hiệu trưởng vượt rừng, đưa thầy cô đến gần phụ huynh"
+    },
+    {
+     "t": "p",
+     "text": "Con đường từ trung tâm xã Sơn Điện (Thanh Hóa) vào bản Xa Mang dài hơn 15km, quanh co qua những triền núi. Xa hơn là bản Xuân Sơn, cách trường chính hơn 20km, nơi giao thông gần như bị chia cắt mỗi khi mưa lũ. Để vào bản, người dân phải đi xe máy, vượt qua những cung đường đèo dốc trong hơn 40 phút. Với thầy Phạm Ngọc Thành, Hiệu trưởng Trường TH&THCS xã Sơn Điện, những cung đường ấy đã trở nên quen thuộc sau 3 năm gắn bó với giáo dục vùng cao."
+    },
+    {
+     "t": "p",
+     "text": "Không chỉ đến bản kiểm tra việc dạy và học, thầy còn cùng giáo viên tìm đến từng gia đình, gặp gỡ phụ huynh, tìm hiểu hoàn cảnh học sinh để có hướng hỗ trợ phù hợp."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Sau khi sáp nhập trường THCS với hai trường tiểu học, nhà trường có thêm hai điểm trường lẻ thuộc vùng đặc biệt khó khăn là Xuân Sơn và Xa Mang. Trong đó, Xuân Sơn có khoảng 30-40 học sinh THCS; Xa Mang có hai lớp ghép tiểu học và hơn 10 học sinh THCS."
+    },
+    {
+     "t": "p",
+     "text": "Theo thầy Thành, khoảng cách địa lý khiến việc duy trì liên lạc giữa nhà trường và phụ huynh gặp nhiều trở ngại. Có thời điểm, thầy cùng đồng nghiệp tính phương án họp trực tuyến nhưng không thể thực hiện do sóng điện thoại yếu, đường truyền internet không ổn định."
+    },
+    {
+     "t": "p",
+     "text": "Thay vì yêu cầu phụ huynh vượt đường xa đến trường, nhà trường tổ chức họp ngay tại các bản."
+    },
+    {
+     "t": "p",
+     "text": "Các buổi họp được chia thành 5 đợt, tương ứng với 5 điểm trường, vào chiều muộn, khi học sinh tan học và người dân đi làm nương rẫy trở về. Không chỉ trao đổi về tình hình học tập, thầy cô còn lắng nghe những khó khăn, tâm tư của từng gia đình."
+    },
+    {
+     "t": "p",
+     "text": "\"Đến tận nơi, mình mới hiểu được hoàn cảnh của các cháu, biết gia đình đang thiếu thốn những gì để có hướng hỗ trợ. Qua đó, nhà trường cũng trao đổi với phụ huynh về việc học tập và tìm giải pháp nâng cao chất lượng giáo dục\", thầy Thành chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Qua các buổi gặp gỡ, thầy cô nắm rõ hơn hoàn cảnh của học sinh. Có em thiếu sách vở, đồ dùng học tập; có em đứng trước nguy cơ nghỉ học vì hoàn cảnh gia đình hoặc chịu ảnh hưởng bởi những tập tục lạc hậu."
+    },
+    {
+     "t": "p",
+     "text": "Từ thực tế đó, nhà trường phối hợp với chính quyền địa phương tìm cách tháo gỡ, hỗ trợ học sinh và kiên trì vận động phụ huynh để các em không phải dang dở việc học."
+    },
+    {
+     "t": "h",
+     "text": "Nỗ lực giữ học sinh trước nạn tảo hôn, bỏ học"
+    },
+    {
+     "t": "p",
+     "text": "Một trong những điều khiến thầy Thành trăn trở nhất khi về Sơn Điện là tình trạng học sinh bỏ học, tảo hôn ở một số bản vùng cao."
+    },
+    {
+     "t": "p",
+     "text": "Năm học 2023-2024, khi nhận nhiệm vụ làm hiệu trưởng trường THCS, thầy nhận thấy khu nhà bán trú trước đây không được sử dụng. Trong khi đó, học sinh ở các bản xa phải vượt quãng đường dài để đến trường chính, việc đi lại hằng ngày rất vất vả."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Thầy Thành đã tham mưu với cấp ủy, chính quyền địa phương khôi phục hoạt động bán trú, đồng thời vận động phụ huynh đưa con đến trường học tập."
+    },
+    {
+     "t": "p",
+     "text": "Ban đầu, nhiều gia đình còn e ngại vì chưa quen để con sống xa nhà. Sau khi được thuyết phục, phụ huynh đồng ý cho các em ra ở thử một tháng."
+    },
+    {
+     "t": "p",
+     "text": "\"Sau một tháng, phụ huynh hoàn toàn tin tưởng, ủng hộ. Từ đó đến nay, học sinh THCS ở các bản xa đều ra trường chính học tập và ở bán trú\", thầy Thành kể."
+    },
+    {
+     "t": "p",
+     "text": "Theo thầy, việc này không chỉ giúp các em có điều kiện học tập tốt hơn mà còn tạo môi trường để thay đổi nhận thức, từng bước đẩy lùi những hủ tục tồn tại lâu đời."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "“Trước đây, mỗi năm nhà trường ghi nhận khoảng 2-3 trường hợp học sinh mang thai ngoài ý muốn rồi bỏ học. Khi được học tập, sinh hoạt tập trung và thường xuyên gần gũi với thầy cô, các em có thêm điều kiện tiếp cận kiến thức về giới tính, sức khỏe sinh sản và kỹ năng tự bảo vệ bản thân. Nhờ đó, 3 năm trở lại đây không còn tình trạng học sinh THCS tảo hôn và bỏ học”, thầy Thành cho biết."
+    },
+    {
+     "t": "img",
+     "i": 5
+    }
+   ]
+  },
+  {
+   "id": "c19eaed74327",
+   "order": 8,
+   "slug": "bien-trai-muop-kho-thanh-san-pham-xanh-dua-nong-san-nha-que",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Biến trái mướp khô thành sản phẩm xanh, đưa nông sản 'nhà quê' ra thế giới",
+   "sapo": "Từ trái mướp khô quen thuộc trong đời sống nông thôn, anh Đỗ Đăng Khoa đã sáng tạo hơn 60 dòng sản phẩm thân thiện với môi trường và xuất khẩu sang nhiều thị trường khó tính.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/bien-trai-muop-kho-thanh-san-pham-xanh-dua-nong-san-nha-que-ra-the-gioi-185261203084533627.htm",
+   "published": "2026-12-03T06:36:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 1115,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/c19eaed74327-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-0.jpg",
+     "caption": "Từ trái mướp khô, anh Đỗ Đăng Khoa (bên trái) đã tạo hơn 60 dòng sản phẩm thân thiện với môi trường và xuất khẩu sang nhiều thị trường khó tính",
+     "w": 1280,
+     "h": 992
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-1.jpg",
+     "caption": "Một sản phẩm đồ chơi kích thước “khủng” được làm từ xơ mướp",
+     "w": 1196,
+     "h": 957
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-2.jpg",
+     "caption": "Anh Khoa giới thiệu sản phẩm hoa làm từ xơ mướp",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-3.jpg",
+     "caption": "Những đồ chơi được xuất sang nước ngoài làm từ xơ mướp",
+     "w": 1280,
+     "h": 1706
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-4.jpg",
+     "caption": "Đèn ngủ làm từ xơ mướp",
+     "w": 1280,
+     "h": 1024
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-5.jpg",
+     "caption": "Đồ lưu niệm làm từ xơ mướp",
+     "w": 1280,
+     "h": 845
+    },
+    {
+     "src": "img/2026-12-04/c19eaed74327-6.jpg",
+     "caption": "Dép làm từ xơ mướp",
+     "w": 720,
+     "h": 576
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Nâng tầm giá trị trái mướp \"nhà quê\""
+    },
+    {
+     "t": "p",
+     "text": "Với nhiều người miền Tây, cây mướp là hình ảnh thân thuộc trong mỗi khu vườn nhà. Trái mướp non được chế biến thành các món ăn dân dã, trái già lấy xơ làm miếng rửa chén, bông tắm. Thế nhưng, ít ai nghĩ xơ mướp có thể trở thành nguyên liệu sản xuất hàng gia dụng, đồ chơi thú cưng, vật phẩm trang trí và thậm chí xuất khẩu sang thị trường khó tính."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nhìn thấy tiềm năng từ nguyên liệu bản địa, năm 2014, anh Đỗ Đăng Khoa (39 tuổi, Giám đốc Công ty TNHH Green Is Gold, CEO thương hiệu Làng Mướp - phường Mỹ Trà, tỉnh Đồng Tháp), bắt đầu nghiên cứu, phát triển sản phẩm xơ mướp . Từ những sản phẩm ban đầu như bông tắm, bông rửa mặt, miếng rửa chén, dép massage đến đồ chơi thú cưng, anh từng bước xây dựng thương hiệu Làng Mướp với hơn 60 sản phẩm khác nhau."
+    },
+    {
+     "t": "p",
+     "text": "Anh Khoa cho biết xơ mướp có cấu trúc sợi rỗng, khả năng thấm hút nước tốt và nhanh khô. Những đặc tính này giúp nguyên liệu phù hợp để phát triển nhiều sản phẩm phục vụ đời sống. Đáng chú ý, xơ mướp có độ ma sát vừa phải, có thể làm sạch bề mặt mà không gây trầy xước lớp chống dính của dụng cụ nhà bếp."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Từ đặc tính đó, anh nghiên cứu và phát triển sản phẩm miếng rửa chén không trầy, hướng đến thay thế một số loại miếng rửa chén bằng nhựa hoặc vật liệu tổng hợp. Bên cạnh đó, xơ mướp còn được chế tác thành đồ chơi cho thú cưng, dép mang trong nhà, sản phẩm chăm sóc cơ thể và nhiều vật dụng trang trí."
+    },
+    {
+     "t": "p",
+     "text": "Đến nay, Làng Mướp hình thành 4 nhóm sản phẩm chính gồm: chăm sóc cá nhân và gia đình, đồ chơi thú cưng, đồ trang trí, vật dụng gia đình. Mỗi sản phẩm đều hướng đến khai thác đặc tính tự nhiên của xơ mướp, đáp ứng nhu cầu sử dụng của người tiêu dùng."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Không chỉ tập trung vào khâu chế tác, anh Khoa cùng cộng sự là anh Lê No (phụ trách sản xuất) còn xây dựng vùng nguyên liệu ổn định. Hiện doanh nghiệp liên kết với khoảng 20 hộ nông dân tại Đồng Tháp, An Giang và Cần Thơ để phát triển vùng trồng mướp chuyên canh."
+    },
+    {
+     "t": "p",
+     "text": "Thông qua hợp đồng hợp tác đầu tư và bao tiêu nguyên liệu, nông dân được hướng dẫn kỹ thuật từ khâu gieo trồng, chăm sóc, thu hoạch đến sơ chế. Chất lượng nguyên liệu đầu vào được kiểm soát chặt chẽ, trong đó độ ẩm phải dưới 12% để đáp ứng yêu cầu sản xuất."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi năm, chuỗi liên kết này tiêu thụ khoảng 2 triệu trái mướp . Thay vì sản xuất tự phát, người trồng có thêm đầu ra ổn định, được hướng dẫn quy trình canh tác và từng bước tham gia sâu hơn vào chuỗi giá trị hàng hóa."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Từ nguồn nguyên liệu thu gom, doanh nghiệp tổ chức các công đoạn sơ chế, phân loại, gia công, kiểm tra chất lượng và đóng gói. Công nghệ cũng từng bước được ứng dụng trong quản lý kho, định mức nguyên liệu, theo dõi lô hàng và khai thác các kênh bán hàng trực tuyến."
+    },
+    {
+     "t": "p",
+     "text": "Điểm đáng chú ý trong mô hình Làng Mướp là định hướng phát triển theo kinh tế tuần hoàn. Tận dụng nguyên liệu có nguồn gốc tự nhiên, tạo ra sản phẩm có khả năng thay thế vật dụng bằng nhựa, hướng đến thói quen tiêu dùng xanh, có trách nhiệm với môi trường."
+    },
+    {
+     "t": "h",
+     "text": "Đưa sản phẩm xanh ra thị trường quốc tế"
+    },
+    {
+     "t": "p",
+     "text": "Năm 2023, dự án \"Kết nối con người với tự nhiên\" của anh Khoa giành quán quân cuộc thi Dự án khởi nghiệp Xanh toàn quốc lần thứ 9. Thành tích này giúp những sản phẩm về mướp của anh Khoa được biết đến rộng rãi hơn, tạo thêm cơ hội kết nối với đối tác, khách hàng trong và ngoài nước."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Làng Mướp còn đạt giải ba chung kết Khởi nghiệp quốc gia do Liên đoàn Thương mại và Công nghiệp Việt Nam (tổ chức năm 2025). Các sản phẩm từng bước được ghi nhận qua chương trình OCOP, hàng Việt Nam chất lượng cao và những chương trình bình chọn dành cho người tiêu dùng."
+    },
+    {
+     "t": "p",
+     "text": "Thông qua các chương trình xúc tiến thương mại, hội chợ và triển lãm, sản phẩm xơ mướp Việt Nam từng bước tiếp cận người tiêu dùng quốc tế. Thị trường xuất khẩu ngày càng giữ vai trò quan trọng trong hoạt động kinh doanh của doanh nghiệp. Tùy theo nhu cầu của từng thị trường, Làng Mướp phát triển các dòng sản phẩm phù hợp. Tại Nhật Bản, đồ chơi thú cưng làm từ xơ mướp có đầu ra ổn định. Trong khi đó, thị trường Hàn Quốc quan tâm nhiều đến các sản phẩm chăm sóc cơ thể, phục vụ nhu cầu spa như dây tẩy tế bào chết, bao tai tắm, dép đi trong nhà."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Những năm gần đây, doanh nghiệp tiếp cận thị trường Mỹ, mở ra cơ hội mở rộng quy mô sản xuất và tăng đầu ra cho vùng nguyên liệu. Hiện mỗi tháng, cơ sở đưa ra thị trường khoảng 30.000 - 40.000 sản phẩm, trong đó khoảng 90% phục vụ xuất khẩu, 10% tiêu thụ trong nước."
+    },
+    {
+     "t": "p",
+     "text": "Không dừng lại ở việc khai thác xơ mướp, anh Khoa còn tìm cách tận dụng thêm những phụ phẩm nông nghiệp như vỏ bắp, hạt mè... để tạo nên các mẫu hoa khô và vật phẩm trang trí độc đáo. Những sản phẩm mang chất liệu, hình ảnh và hơi thở làng quê Việt Nam nhanh chóng thu hút sự quan tâm của khách hàng quốc tế."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "p",
+     "text": "Song song đó, doanh nghiệp còn khai thác giá trị từ hạt mướp bằng cách nghiên cứu quy trình ép dầu. Sau khi hoàn thiện hệ thống công nghệ, sản phẩm dầu mướp được giới thiệu ra thị trường vào đầu năm 2025, hướng đến ứng dụng trong lĩnh vực mỹ phẩm tự nhiên."
+    },
+    {
+     "t": "p",
+     "text": "Từ ý tưởng khởi nghiệp với nguyên liệu quen thuộc là trái mướp, mô hình Làng Mướp từng bước hình thành chuỗi sản xuất từ vùng trồng, thu gom, chế biến đến tiêu thụ. Qua đó, tạo việc làm cho 10 lao động thường xuyên và khoảng 20 lao động thời vụ, liên kết. Năm 2025, doanh thu doanh nghiệp đạt hơn 3 tỉ đồng."
+    }
+   ]
+  },
+  {
+   "id": "337b9c581c8a",
+   "order": 9,
+   "slug": "bien-may-gay-sung-sot-o-phu-tho",
+   "section": "cuoi-tuan-di-dau",
+   "section_name": "Cuối tuần đi đâu",
+   "emoji": "🎡",
+   "title": "Biển mây gây sửng sốt ở Phú Thọ",
+   "sapo": "Những dải mây trắng len lỏi qua các thung lũng, ôm lấy hàng trăm đồi chè hình bát úp ở Long Cốc (Phú Thọ), tạo nên khung cảnh ấn tượng vào sáng sớm cuối tháng 11.",
+   "author": "",
+   "source_name": "Znews",
+   "source_url": "https://lifestyle.zingnews.vn/bien-may-gay-sung-sot-o-phu-tho-post1700859.html",
+   "published": "2026-12-03T09:38:21+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 610,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Những dải mây trắng len lỏi qua các thung lũng, ôm lấy hàng trăm đồi chè hình bát úp ở Long Cốc (Phú Thọ), tạo nên khung cảnh ấn tượng vào sáng sớm cuối tháng 11."
+    },
+    {
+     "t": "p",
+     "text": "Khoảng 7h ngày 28/11, nhìn từ đỉnh núi Rồng (xã Long Cốc, Phú Thọ), biển mây trắng trải rộng khắp tầm mắt. Những lớp mây nối tiếp nhau, len lỏi qua các khe đồi, để lộ từng đỉnh đồi chè xanh nhấp nhô giữa màn sương."
+    },
+    {
+     "t": "p",
+     "text": "Trao đổi với Tri Thức - Znews , nhiếp ảnh gia Út Mười (Thanh Sơn, Phú Thọ) cho biết anh bắt gặp khung cảnh này trong chuyến lên núi Rồng chụp ảnh như thường lệ."
+    },
+    {
+     "t": "p",
+     "text": "Từng là kỹ sư xây dựng, bước sang tuổi trung niên, anh Út Mười dành nhiều tâm huyết cho việc ghi lại vẻ đẹp thiên nhiên và quảng bá du lịch Long Cốc. Sau nhiều năm gắn bó với vùng đồi chè rộng hơn 600 ha, anh thông thuộc nhiều vị trí săn mây, điểm đón bình minh và những góc chụp đẹp tại địa phương."
+    },
+    {
+     "t": "p",
+     "text": "Theo anh, tháng 11 là một trong những thời điểm thuận lợi để săn mây ở Long Cốc. Nếu sáng sớm khu vực đồi chè chìm trong sương mù dày đặc, du khách có thể di chuyển lên đỉnh núi Rồng. Với lợi thế về độ cao và tầm nhìn rộng, đây là vị trí thuận lợi để chiêm ngưỡng biển mây và hiện tượng mây luồn qua các khe đồi."
+    },
+    {
+     "t": "p",
+     "text": "Biển mây có thể xuất hiện vào nhiều thời điểm trong năm tại Long Cốc, kể cả mùa hè, song cuối thu, đầu đông là giai đoạn thuận lợi để săn mây. Độ ẩm không khí cao, nhiệt độ giảm về đêm và điều kiện ít gió tạo thuận lợi cho sương mù hình thành, tích tụ tại các thung lũng. Vào mùa hè, hiện tượng này cũng có thể xuất hiện vào những buổi sáng sau mưa."
+    },
+    {
+     "t": "p",
+     "text": "Khung giờ lý tưởng để săn mây thường từ 5h30 đến 7h. Du khách nên có mặt tại điểm quan sát trước khi mặt trời mọc để chiêm ngưỡng khoảnh khắc những tia nắng đầu ngày xuyên qua màn sương, chiếu xuống các đồi chè. Tùy điều kiện thời tiết, biển mây có thể duy trì đến muộn hơn."
+    },
+    {
+     "t": "p",
+     "text": "Để tăng khả năng săn mây thành công, du khách nên theo dõi sát các bản tin dự báo thời tiết trước chuyến đi, ưu tiên những ngày có độ ẩm cao, ít gió và khả năng hửng nắng vào sáng sớm."
+    },
+    {
+     "t": "p",
+     "text": "Ngoài ra, du khách nên tìm hiểu trước đường lên núi Rồng, chuẩn bị trang phục giữ ấm, đèn pin và giày chống trượt do sương mù có thể làm hạn chế tầm nhìn, khiến đường đi trơn trượt."
+    },
+    {
+     "t": "p",
+     "text": "Nằm tại bản Nhội, thôn Nhội Cạn, núi Rồng là điểm cao nhất của xã Long Cốc (Phú Thọ), với độ cao hơn 900 m so với mực nước biển. Từ đỉnh núi, du khách có thể săn mây, đón bình minh và ngắm toàn cảnh đồi chè Long Cốc với những quả đồi hình bát úp đặc trưng. Vào những ngày trời quang, du khách còn có thể phóng tầm mắt ra xa, hướng về khu vực Đền Hùng và dãy núi Tam Đảo."
+    },
+    {
+     "t": "p",
+     "text": "Theo ông Nguyễn Xuân Việt, Chủ tịch UBND xã Long Cốc, năm 2026, địa phương ước đón khoảng 50.000 lượt khách du lịch, gấp 10 lần năm trước. Ngày 19/11, đồi chè Long Cốc với tổng diện tích 677 ha chính thức được công nhận là điểm du lịch cộng đồng cấp tỉnh."
+    }
+   ]
+  },
+  {
+   "id": "2f30c662a728",
+   "order": 10,
+   "slug": "luot-song-o-da-nang-tu-trai-nghiem-moi-den-ly-do-de-du-khach",
+   "section": "cuoi-tuan-di-dau",
+   "section_name": "Cuối tuần đi đâu",
+   "emoji": "🎡",
+   "title": "Lướt sóng ở Đà Nẵng: Từ trải nghiệm mới đến lý do để du khách quay lại",
+   "sapo": "Khám phá lướt sóng Đà Nẵng, môn thể thao thú vị ngay giữa thành phố biển. Du khách có thể trải nghiệm cảm giác sảng khoái, chinh phục sóng và tìm hiểu kỹ năng lướt sóng dễ dàng. Hãy đến Đà Nẵng và thử sức với bộ môn này!",
+   "author": "HÀ THI",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/luot-song-o-da-nang-tu-trai-nghiem-moi-den-ly-do-de-du-khach-quay-lai-100261202123743263.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 721,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/2f30c662a728-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/2f30c662a728-0.jpg",
+     "caption": "Phạm Quang Tuân (Tuân Cuồng Chân) tập luyện lướt sóng tại biển Đà Nẵng - Ảnh do nhân vật cung cấp",
+     "w": 1280,
+     "h": 849
+    },
+    {
+     "src": "img/2026-12-04/2f30c662a728-1.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 890
+    },
+    {
+     "src": "img/2026-12-04/2f30c662a728-2.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 966
+    },
+    {
+     "src": "img/2026-12-04/2f30c662a728-3.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-04/2f30c662a728-4.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 873
+    },
+    {
+     "src": "img/2026-12-04/2f30c662a728-5.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 864
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Anh Tuân kể, anh thử lướt sóng lần đầu vào khoảng năm 2020. Khi đó, anh sống ở TP.HCM, thích đi du lịch khám phá và đặc biệt yêu biển. Môn thể thao nào dưới nước cũng khiến anh tò mò, nhưng sau một buổi học thử, anh không có dịp tập lại."
+    },
+    {
+     "t": "p",
+     "text": "Đến năm 2023, khi chuyển về sống ở Đà Nẵng, anh muốn tìm một môn thể thao gắn với biển. Lướt sóng là lựa chọn đầu tiên anh nghĩ đến. Anh thuê ván và bắt đầu ra biển tập thường xuyên."
+    },
+    {
+     "t": "p",
+     "text": "Lần trở lại với ván sau vài năm khiến Phạm Quang Tuân nhớ rõ cảm giác mệt nhoài. Những gì học trước đó gần như đã quên, anh chỉ nhớ mang máng rồi tự tập với sóng bọt gần bờ. Sau gần hai tiếng, anh bắt được một, hai con sóng. Việc liên tục vật lộn với sóng khiến anh kiệt sức, lên bờ với cảm giác như sắp sốt."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Dù có lúc kiệt sức sau những giờ tập bắt sóng nhưng anh Tuân vẫn muốn tiếp tục chinh phục bộ môn này"
+    },
+    {
+     "t": "p",
+     "text": "“Nhưng càng mệt, tôi lại càng muốn chinh phục”, anh Tuân nói. Với anh, lướt sóng đem lại cảm giác sảng khoái và thôi thúc anh tập luyện nhiều hơn. Sau hơn một năm chơi thường xuyên, anh mới bắt đầu chia sẻ về môn này trên mạng xã hội."
+    },
+    {
+     "t": "p",
+     "text": "Từ kinh nghiệm làm nội dung du lịch, Tuân muốn kể về lướt sóng theo cách đơn giản, dễ hiểu với người chưa từng biết đến bộ môn này. Anh muốn người xem nhận ra rằng lướt sóng không phải trải nghiệm xa xôi, mà có thể thử ngay tại Đà Nẵng."
+    },
+    {
+     "t": "p",
+     "text": "Theo Phạm Quang Tuân, một lợi thế của thành phố Đà Nẵng là điểm lướt sóng nằm gần khu vực trung tâm. Du khách có thể đi bộ từ khách sạn ra biển chỉ trong vài phút, sau buổi tập lại dễ dàng tìm quán cà phê hay địa điểm ăn uống gần đó. Sự thuận tiện này giúp người mới dễ tiếp cận môn thể thao hơn."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Lướt sóng mở ra thêm hoạt động trải nghiệm cho du khách khi đến Đà Nẵng - Ảnh: PHẠM QUANG TUÂN"
+    },
+    {
+     "t": "p",
+     "text": "Nhìn lướt sóng từ trên bờ có thể khiến người ta nghĩ rằng chỉ cần nằm lên ván, chèo một chút rồi đứng dậy. Thực tế, đây là hoạt động dưới nước, nơi người chơi cần học cách điều khiển ván và xử lý tình huống khi sóng đẩy hoặc ván va vào người. Tuân cho rằng người mới nên tham gia khóa học cơ bản trước khi tự mang ván ra biển."
+    },
+    {
+     "t": "p",
+     "text": "Ngay cả sau khi học, người chơi cũng cần thời gian để làm quen. Có thể mất một tháng, thậm chí gần hai tháng, để tự bắt được vài con sóng. Lướt sóng còn phụ thuộc vào điều kiện tự nhiên: người chơi phải chờ biển có sóng phù hợp, rồi tiếp tục quan sát và chọn đúng con sóng để tập."
+    },
+    {
+     "t": "p",
+     "text": "Người mới thường bắt đầu với sóng bọt gần bờ. Khi muốn ra ngoài bắt sóng xanh, họ cần rèn kỹ năng chèo ván, vượt qua vùng sóng vỡ và chọn sóng. Việc bơi ra ngoài đã tiêu tốn nhiều sức; trong những ngày biển động, di chuyển giữa vùng sóng cũng có thể rất vất vả."
+    },
+    {
+     "t": "p",
+     "text": "“Thấy điều kiện không ổn hoặc cơ thể xuống sức thì nên lên bờ nghỉ. Không cần phải cố”, anh Tuân chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Anh hy vọng lướt sóng sẽ trở thành một hoạt động thu hút thêm du khách đến Đà Nẵng, đồng thời tạo lý do để những người từng đến thành phố quay lại. Thay vì chỉ tắm biển hay chụp ảnh, du khách có thể trở lại vào những ngày sóng đẹp để tiếp tục trải nghiệm."
+    },
+    {
+     "t": "p",
+     "text": "Với Phạm Quang Tuân, điều đáng mừng là ngày càng có thêm người biết rằng ngay tại Việt Nam, ngay giữa Đà Nẵng, họ có thể làm quen với lướt sóng. Anh mong những nội dung mình chia sẻ sẽ giúp người mới có thêm cảm hứng, nhưng cũng hiểu rằng muốn chơi an toàn và lâu dài thì cần học hỏi, kiên nhẫn và tôn trọng điều kiện của biển."
+    }
+   ]
+  },
+  {
+   "id": "da9289db2e19",
+   "order": 11,
+   "slug": "nuoc-nao-o-dong-nam-a-co-bang-chu-cai-dai-nhat-the-gioi",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Nước nào ở Đông Nam Á có bảng chữ cái dài nhất thế giới?",
+   "sapo": "Trong số các quốc gia Đông Nam Á, có một nước sở hữu bảng chữ cái gồm 74 ký tự, được xem là bảng chữ cái dài nhất thế giới.",
+   "author": "Hoàng Linh",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/nuoc-nao-o-dong-nam-a-co-bang-chu-cai-dai-nhat-the-gioi-2581383.html",
+   "published": "2026-12-03T22:05:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 609,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/da9289db2e19-lead.jpg",
+     "caption": "",
+     "w": 1222,
+     "h": 640
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Nước nào ở Đông Nam Á có bảng chữ cái dài nhất thế giới?"
+    },
+    {
+     "t": "li",
+     "text": "Lào 0% Thái Lan 0% Campuchia 0% Philippines 0% Chính xác Theo Guinness World Records, tiếng Khmer của Campuchia có 74 chữ cái, được ghi nhận là bảng chữ cái dài nhất thế giới. Con số này bao gồm một số chữ hiện không còn được sử dụng. Hệ chữ viết Khmer có 33 phụ âm, 23 nguyên âm phụ thuộc, 12 nguyên âm độc lập cùng nhiều dấu phụ. Sự phong phú của hệ chữ viết cũng khiến việc nhập văn bản bằng tiếng Khmer trên điện thoại trở nên phức tạp. Theo Rest of World , tài liệu nội bộ của Facebook cho thấy năm 2018, người dùng Campuchia chiếm gần 50% tổng lưu lượng tin nhắn thoại trên toàn cầu của Messenger. Một trong những nguyên nhân được đề cập là việc gõ chữ Khmer trên bàn phím điện thoại mất nhiều thời gian. 2. Tiếng Khmer là ngôn ngữ chính thức duy nhất của Campuchia, đúng hay sai? Đúng 0% Sai 0% Chính xác Campuchia có nhiều ngôn ngữ được sử dụng trong các cộng đồng dân cư, nhưng tiếng Khmer là ngôn ngữ và chữ viết chính thức duy nhất của quốc gia này. Điều 5 Hiến pháp Campuchia quy định rõ nội dung trên. Tên gọi Khmer của Campuchia là Kampuchea. Tên tiếng Anh Cambodia có nguồn gốc từ cách gọi Cambodge trong tiếng Pháp, còn Kampuchea bắt nguồn từ tiếng Phạn Kambuja. 3. Trong bảng xếp hạng EF EPI 2025, Campuchia đứng ở vị trí nào trong số các quốc gia Đông Nam Á có tên trong bảng? Nhóm dẫn đầu khu vực 0% Nhóm giữa bảng 0% Nhóm gần cuối bảng 0% Xếp cuối bảng 0% Chính xác Theo bảng xếp hạng EF EPI 2025 do EF Education First công bố tháng 11/2025, Campuchia đứng thứ 123/123 quốc gia và vùng lãnh thổ được khảo sát, với 390 điểm. Đây là vị trí thấp nhất trong số các quốc gia Đông Nam Á có tên trong bảng. Điểm số của nước này giảm 18 điểm so với năm 2024. 4. Công trình kiến trúc nào là biểu tượng nổi tiếng của Campuchia, thường xuất hiện trên quốc kỳ nước này? Chùa Wat Bo 0% Chùa Vàng - Chùa Bạc 0% Cung điện Hoàng gia 0% Đền Angkor Wat 0% Chính xác Quốc kỳ Campuchia có ba dải ngang màu xanh dương, đỏ và xanh dương, trong đó dải đỏ ở giữa rộng gấp đôi mỗi dải xanh. Hình màu trắng ở chính giữa lá cờ là đền Angkor Wat với ba ngọn tháp. Công trình này là biểu tượng của quốc gia, gắn với lịch sử và bản sắc văn hóa của người Khmer. Theo quy định về quốc kỳ do Đại sứ quán Campuchia công bố, màu đỏ tượng trưng cho lòng dũng cảm, màu xanh dương tượng trưng cho lãnh thổ và màu trắng tượng trưng cho sự thuần khiết. 5. Ở Campuchia, dòng sông nào có dòng chảy đổi hướng hai lần mỗi năm theo mùa? Sông Mekong 0% Sông Bassac 0% Sông Tonlé Sap 0% Sông Sangkae 0% Chính xác Sông Tonlé Sap nối hồ Tonlé Sap với sông Mekong. Vào mùa mưa, khi mực nước sông Mekong dâng cao, nước chảy ngược qua sông Tonlé Sap vào hồ, khiến diện tích hồ mở rộng đáng kể. Đến mùa khô, dòng nước lại chảy từ hồ về sông Mekong. Hiện tượng này góp phần duy trì hệ sinh thái và nguồn lợi thủy sản của Campuchia. Tin cùng chuyên mục Tin mới"
+    }
+   ]
+  },
+  {
+   "id": "ff8cd5af2138",
+   "order": 12,
+   "slug": "lang-mo-alexander-dai-de-da-duoc-tim-ra",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Lăng mộ Alexander Đại đế đã được tìm ra?",
+   "sapo": "Một nhà khảo cổ học Hy Lạp vừa công bố phát hiện tàn tích công trình cổ đại ở thành phố Alexandria (Ai Cập), nghi là khu lăng mộ hoàng gia Sema - nơi an nghỉ cuối cùng của danh tướng Alexander Đại đế.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/lang-mo-alexander-dai-de-da-duoc-tim-ra-18526120309274912.htm",
+   "published": "2026-12-03T02:37:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 532,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/ff8cd5af2138-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/ff8cd5af2138-0.jpg",
+     "caption": "Công trình cổ vừa được khai quật tại vườn Shallalat ở Ai Cập, nghi là nơi an táng Alexander Đại đế",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Một nhà khảo cổ học Hy Lạp vừa công bố phát hiện tàn tích công trình cổ đại ở thành phố Alexandria (Ai Cập), nghi là khu lăng mộ hoàng gia Sema - nơi an nghỉ cuối cùng của danh tướng Alexander Đại đế."
+    },
+    {
+     "t": "p",
+     "text": "Nhà khảo cổ Calliope Limneos-Papakosta cho biết một công trình cổ đại quy mô lớn vừa được khai quật tại vườn Shallalat ở thành phố Alexandria có thể thuộc khu phức hợp lăng mộ hoàng gia Sema."
+    },
+    {
+     "t": "p",
+     "text": "Alexander Đại đế là vị vua Macedon cổ đại và là danh tướng nổi tiếng trong lịch sử với những cuộc chinh phạt và xây dựng đế chế trải rộng qua 3 châu lục. Sau khi ông qua đời tại Babylon vào năm 323 trước Công nguyên ở tuổi 32, thi hài ông được đưa về Ai Cập, ban đầu được chôn ở thành phố Memphis rồi chuyển tới Alexandria, song vị trí chính xác đến nay vẫn là bí ẩn."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Giới sử học tin rằng khu Sema là nơi an táng Alexander Đại đế cùng các vị vua triều đại Ptolemy. Theo bà Limneos-Papakosta, công trình này có niên đại từ thời vua Ptolemy IV Philopator."
+    },
+    {
+     "t": "p",
+     "text": "Dẫn ghi chép của học giả Zenobius hồi thế kỷ 2, bà cho biết khu Sema được Ptolemy IV xây dựng \"để an táng tổ tiên hoàng tộc của ông và Alexander Đại đế\". Tuy nhiên, chưa có hài cốt người nào được khai quật tại đây."
+    },
+    {
+     "t": "p",
+     "text": "Giới chuyên gia cùng nhà chức trách Ai Cập cũng thận trọng trước tuyên bố từ bà Limneos-Papakosta, cho rằng tàn tích bằng đá lớn tại vườn Shallalat có thể là một phần của khu Sema."
+    },
+    {
+     "t": "p",
+     "text": "Trong báo cáo chưa qua bình duyệt của bà Limneos-Papakosta, công trình cổ vừa được khai quật ở vườn Shallalat rộng khoảng 41 x 37 m, có tường bao quanh và nằm cạnh một con đường hoàng gia cổ đại. Nhóm nghiên cứu tìm thấy các kẹp sắt dùng cố định đá móng, cho thấy tòa nhà từng giữ vai trò quan trọng. Bên trong có một căn phòng trống mà bà nghi là phòng chôn cất."
+    },
+    {
+     "t": "p",
+     "text": "\"Phần lõi trung tâm của công trình được cố ý để trống, bao quanh bởi 2 hàng đá móng song song, cho thấy dấu vết kiến trúc của một phòng chôn cất biệt lập ở trung tâm\", bà viết, đồng thời lưu ý cần khai quật thêm để xác định liệu hài cốt của Alexander Đại đế có được an táng tại đây hay không."
+    },
+    {
+     "t": "p",
+     "text": "Bộ Du lịch và Cổ vật Ai Cập cho biết công trình cổ ở vườn Shallalat nằm trong Khu Hoàng gia của Alexandria cổ đại - một trong những khu vực lịch sử nổi bật nhất thành phố. \"Phần móng và cấu trúc hình vuông cho thấy đây từng là kiến trúc quy mô lớn và cao. Tính chất cùng đặc điểm kiến trúc của công trình làm dấy lên khả năng nơi đây có chức năng mai táng, hay còn được sử liệu nhắc tới như nghĩa trang hoàng gia”, bộ này tuyên bố."
+    },
+    {
+     "t": "p",
+     "text": "Bộ giáp sắt cổ gần lăng mộ Tần Thủy Hoàng có gì đặc biệt?"
+    }
+   ]
+  },
+  {
+   "id": "dc47609fac5f",
+   "order": 13,
+   "slug": "tran-co-tren-nui",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Trận cờ trên núi",
+   "sapo": "Hai người bạn đã phá vỡ kỷ lục Guinness thế giới bằng cách chơi cờ vua trên đỉnh một ngọn núi cao 6.000 mét. Hai người Mỹ là Joshua Host, 44 tuổi, và Adam Wininger, 32 tuổi, đã giành kỷ lục \"chơi trò chơi bàn cờ/trò chơi tập thể ở độ cao lớn nhất\" theo đo lường của Guinness, tổ chức ghi nhận kỷ lục quốc tế. Guinness…",
+   "author": "",
+   "source_name": "TIME for Kids",
+   "source_url": "https://www.timeforkids.com/g34/mountain-match/",
+   "published": "2026-12-03T20:06:23+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 295,
+   "translated": true,
+   "translated_from": "TIME for Kids",
+   "title_original": "Mountain Match",
+   "images": [
+    {
+     "src": "img/2026-12-04/dc47609fac5f-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Hai người bạn đã phá vỡ kỷ lục Guinness thế giới bằng cách chơi cờ vua trên đỉnh một ngọn núi cao 6.000 mét. Hai người Mỹ là Joshua Host, 44 tuổi, và Adam Wininger, 32 tuổi, đã giành kỷ lục \"chơi trò chơi bàn cờ/trò chơi tập thể ở độ cao lớn nhất\" theo đo lường của Guinness, tổ chức ghi nhận kỷ lục quốc tế. Tổ chức Guinness World Records đã công bố tin này trên trang web của mình vào ngày 24 tháng 11."
+    },
+    {
+     "t": "p",
+     "text": "Theo trang web Guinness, Host và Wininger đã lập kỷ lục trên đỉnh Chimborazo, ngọn núi cao nhất của Ecuador. Vào ngày 31 tháng 3, họ đã leo lên đỉnh núi cao 6.277 mét này. Ở đó, giữa băng tuyết và cái lạnh buốt giá, họ đã dựng bàn cờ của mình."
+    },
+    {
+     "t": "p",
+     "text": "Wininger, người thắng trận cờ, nói với Guinness rằng cả hai đã từng mơ ước cùng nhau phá một kỷ lục thế giới. Họ chọn kỷ lục này vì nó kết hợp cả tình yêu leo núi và tình yêu cờ vua của họ. \"Đây là trò chơi yêu thích của chúng tôi, và có điều gì đó thật hoành tráng khi chơi nó trên đỉnh núi,\" Wininger nói."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, việc leo lên núi lại là một chuyện nghiêm túc. Cả hai đã \"phải đối mặt với điều kiện thời tiết khắc nghiệt\" và \"chắc chắn đã phải chịu khổ một chút để có được phần thưởng cuối cùng\", Wininger cho biết. Dù vậy, họ vẫn quyết tâm giữ vững danh hiệu kỷ lục của mình. Wininger nói thêm: \"Nếu có ai đó đánh bại chúng tôi, chúng tôi sẽ đánh bại họ bằng cách leo cao thêm 60 mét nữa. Mỗi lần như vậy.\""
+    }
+   ]
+  },
+  {
+   "id": "8d2a98807fad",
+   "order": 14,
+   "slug": "than-dong-gay-sot-o-u17-world-cup-duoc-so-sanh-voi-lamine-ya",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Thần đồng gây sốt ở U17 World Cup, được so sánh với Lamine Yamal",
+   "sapo": "(Dân trí) - Ebrima Tunkara đang nổi lên như niềm hy vọng lớn của U17 Tây Ban Nha tại giải U17 World Cup 2026. Với tài năng và phong cách chơi bóng, cầu thủ",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/the-thao/than-dong-gay-sot-o-u17-world-cup-duoc-so-sanh-voi-lamine-yamal-20261203195329347.htm",
+   "published": "2026-12-03T12:56:21+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 528,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/8d2a98807fad-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/8d2a98807fad-0.jpg",
+     "caption": "Ebrima Tunkara thi đấu ấn tượng ở giải U17 World Cup (Ảnh: FIFA).",
+     "w": 678,
+     "h": 452
+    },
+    {
+     "src": "img/2026-12-04/8d2a98807fad-1.jpg",
+     "caption": "Tunkara là ứng cử viên cho danh hiệu Cầu thủ xuất sắc nhất giải U17 World Cup (Ảnh: Getty).",
+     "w": 512,
+     "h": 341
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Ebrima Tunkara đang nổi lên như niềm hy vọng lớn của U17 Tây Ban Nha tại giải U17 World Cup 2026. Với tài năng và phong cách chơi bóng, cầu thủ trẻ này được so sánh với đàn anh Lamine Yamal."
+    },
+    {
+     "t": "p",
+     "text": "Ebrima Tunkara đang là ngôi sao sáng giá ở giải U17 World Cup 2026. Tiền vệ tấn công sinh năm 2010 đã ghi 4 bàn thắng, một đường kiến tạo thành bàn và hai lần được bình chọn là cầu thủ xuất sắc nhất trận đấu. Tính ra, trung bình cứ 43 phút, cầu thủ này lại góp công vào một bàn thắng của U17 Tây Ban Nha."
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, anh từng được UEFA bầu chọn là Cầu thủ xuất sắc nhất giải U17 châu Âu 2026."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Với phong độ ấn tượng, tài năng trẻ của Barcelona được kỳ vọng sẽ trở thành nhân tố quan trọng trong hành trình chinh phục chức vô địch U17 World Cup 2026 của Tây Ban Nha. Truyền thông Tây Ban Nha bắt đầu so sánh Tunkara với đàn anh Lamine Yamal, người từng gây tiếng vang khi tỏa sáng trong màu áo đội tuyển quốc gia ở tuổi 16."
+    },
+    {
+     "t": "p",
+     "text": "Ebrima Tunkara cũng giống như Yamal. Anh không phải là người bản địa Tây Ban Nha. Cầu thủ sinh năm 2010 tại Gambia. Mãi tới năm 2017, anh mới chuyển đến Tây Ban Nha cùng với gia đình và định cư tại Mataro (cách Barcelona 30km). Đây cũng là thành phố gắn liền với tuổi thơ của Yamal."
+    },
+    {
+     "t": "p",
+     "text": "Tunkara bắt đầu được đào tạo bóng đá có tổ chức tại Cerdanyola, trước khi lọt vào tầm ngắm của các tuyển trạch viên Barcelona. Cầu thủ này bắt đầu gia nhập lò La Masia ở mùa giải 2018-19. Tuy nhiên, điều đó không có nghĩa rằng mọi thứ diễn ra suôn sẻ với Tunkara. Rào cản ngôn ngữ và việc thích nghi với môi trường mới khiến anh gặp khó trong giai đoạn đầu. Dù vậy, tài năng thiên bẩm đã giúp cầu thủ trẻ này dần vươn lên."
+    },
+    {
+     "t": "p",
+     "text": "Tunkara được đánh giá cao ở khả năng rê bóng, phối hợp. Đặc biệt, Tunkara sở hữu cái chân trái khéo léo, một trong những điểm khiến anh được so sánh với Yamal."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Tháng 2 vừa qua, đánh dấu một bước ngoặt trong sự nghiệp của Tunkara. Cầu thủ sinh năm 2010 đã ra mắt đội B của Barcelona khi mới 15 tuổi. Anh trở thành một trong những cầu thủ trẻ nhất đá chính cho đội Barcelona B."
+    },
+    {
+     "t": "p",
+     "text": "CLB xứ Catalunya đã sớm giữ chân Tunkara bằng bản hợp đồng có thời hạn tới năm 2029. Cầu thủ trẻ này cũng được đôn lên tập luyện cùng đội một của Barcelona trong giai đoạn chuẩn bị cho mùa giải 2026-27."
+    },
+    {
+     "t": "p",
+     "text": "Nếu mọi thứ diễn ra suôn sẻ, Tunkara hoàn toàn có thể được HLV Hansi Flick trao cơ hội khoác áo đội một Barcelona trong tương lai gần. Trong những năm qua, Los Blaugrana luôn có xu hướng sử dụng các cầu thủ còn rất trẻ như Yamal, Marc Bernal, Pau Curbasi, Fermin Lopez thi đấu cho đội một."
+    }
+   ]
+  },
+  {
+   "id": "be9458e460a7",
+   "order": 15,
+   "slug": "bo-anh-cuoi-voi-huy-chuong-leo-nui-cua-cap-doi-nen-duyen-tu",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Bộ ảnh cưới với huy chương leo núi của cặp đôi nên duyên từ chuyến trekking",
+   "sapo": "Không chỉ có váy cưới, vest và những khung hình lãng mạn, bộ ảnh cưới của Nguyễn Minh Hiếu và Nguyễn Thị Ngọc Lan (cùng 25 tuổi, quê Hưng Yên) còn có sự xuất hiện của chiếc huy chương chinh phục đỉnh núi Putaleng hùng vĩ (tỉnh Lai Châu), gắn với chuyến trekking mở đầu cho chuyện tình yêu của cả hai.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/bo-anh-cuoi-voi-huy-chuong-leo-nui-cua-cap-doi-nen-duyen-tu-chuyen-trekking-185261202155109117.htm",
+   "published": "2026-12-03T02:00:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 953,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/be9458e460a7-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/be9458e460a7-0.jpg",
+     "caption": "Hiếu và Lan nên duyên từ chuyến trekking",
+     "w": 1280,
+     "h": 1706
+    },
+    {
+     "src": "img/2026-12-04/be9458e460a7-1.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 1385
+    },
+    {
+     "src": "img/2026-12-04/be9458e460a7-2.jpg",
+     "caption": "Bộ ảnh cưới với vật phẩm kỷ niệm đánh dấu chuyến đi mang tính bước ngoặt trong chuyện tình của cả hai",
+     "w": 1280,
+     "h": 1920
+    },
+    {
+     "src": "img/2026-12-04/be9458e460a7-3.jpg",
+     "caption": "Cả hai cùng đồng hành trên những chuyến đi",
+     "w": 1280,
+     "h": 1249
+    },
+    {
+     "src": "img/2026-12-04/be9458e460a7-4.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 1287
+    },
+    {
+     "src": "img/2026-12-04/be9458e460a7-5.jpg",
+     "caption": "Màn cầu hôn lãng mạn trên đỉnh Fansipan",
+     "w": 1280,
+     "h": 1830
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Từ hai người xa lạ đến chuyến đi định mệnh"
+    },
+    {
+     "t": "p",
+     "text": "Trước khi biết đến trekking (hoạt động đi bộ leo núi đường dài), Lan vốn thích đi phượt, khám phá những vùng đất mới và đặc biệt yêu thích không khí trên núi. Đầu năm 2025, khi được một người bạn thân rủ chinh phục đỉnh Ky Quan San (Bạch Mộc Lương Tử), Lan hào hứng nhận lời mà không ngờ rằng chuyến đi ấy sẽ mở ra cho mình một mối duyên đặc biệt với người bạn đời sau này."
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, Lan và Hiếu là hai người xa lạ. Năm 2023, cả hai từng đi chung trong một nhóm phượt lên Ba Vì, được kết nối thông qua một người bạn thân chung của cả hai. Khi ấy, dù ở trong cùng một đoàn nhưng Lan và Hiếu không trò chuyện, không tương tác, thậm chí không để ý đến sự hiện diện của nhau. Sau chuyến đi, họ mất liên lạc gần 2 năm cho đến khi tình cờ gặp lại trong chuyến trekking Ky Quan San vào dịp Tết dương lịch năm 2025. Lần này, cả hai mới chính thức làm quen và trò chuyện nhiều hơn."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Theo Hiếu, việc không có sóng điện thoại trên núi khiến những cuộc trò chuyện giữa cả hai trở nên khác biệt so với khi ở thành phố. Thay vì hỏi han về công việc hay những lo toan thường ngày, họ chia sẻ nhiều về bản thân, cảm nhận sau chặng đường dài và những khó khăn gặp phải trên hành trình."
+    },
+    {
+     "t": "p",
+     "text": "\"Đến tối, vì không có sóng điện thoại, bọn mình lại có dịp ngồi bên nhau cạnh bếp lửa, cùng trò chuyện, hát hò và tâm sự những câu chuyện từ tận đáy lòng mà khi ở dưới thành phố, đôi khi chẳng có dịp để chia sẻ cùng ai\", Hiếu kể."
+    },
+    {
+     "t": "p",
+     "text": "Chính những cuộc trò chuyện và những khoảnh khắc đồng hành cùng nhau trên những cung đường rừng núi ấy khiến Hiếu dần có cảm tình và muốn thân thiết, tìm hiểu Lan nhiều hơn. Sau chuyến đi, khi trở về nhà, Hiếu tiếp tục giữ liên lạc thường xuyên với Lan."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Dẫu cùng trải qua chuyến trekking Ky Quan San đầu tiên, cả hai vẫn chưa nảy sinh tình cảm rõ rệt. Mãi đến cuối tháng 3.2025, khi cùng nhóm bạn tiếp tục chinh phục đỉnh Putaleng, Hiếu và Lan mới dần nhận ra sự rung động dành cho nhau."
+    },
+    {
+     "t": "p",
+     "text": "Lan nhớ lại, trong suốt hành trình leo núi, Hiếu quan tâm, hỗ trợ cô gần như suốt chặng đường. Có đoạn vì quá đuối sức, Lan được Hiếu cõng về tận homestay. Sự quan tâm, chăm sóc đặc biệt ấy khiến Lan dần có thiện cảm với người bạn đồng hành."
+    },
+    {
+     "t": "p",
+     "text": "\"Hiếu là người hay để ý những chi tiết nhỏ, tâm lý, hòa đồng và hay giúp đỡ người khác. Tính cách của anh nhẹ nhàng, biết chăm sóc và quan tâm khiến mình dần có thiện cảm với anh từ lúc đó\", Lan chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Với Hiếu, chuyến Putaleng cũng là dịp để anh nhận ra tình cảm dành cho Lan rõ ràng hơn. Từ những câu chuyện trên núi, cả hai bắt đầu tìm hiểu nhau ngoài những chuyến đi."
+    },
+    {
+     "t": "p",
+     "text": "Chiếc huy chương Putaleng (do ban tổ chức tour trao tặng) xuất hiện trong bộ ảnh cưới của cả hai cũng chính là kỷ niệm đánh dấu chuyến đi mang tính bước ngoặt này."
+    },
+    {
+     "t": "h",
+     "text": "Màn cầu hôn lãng mạn trên đỉnh Fansipan"
+    },
+    {
+     "t": "p",
+     "text": "Theo Hiếu, trong quá trình quen và tìm hiểu, anh nhận ra cả hai rất hợp tính và có nhiều điểm chung. Trekking cũng trở thành một trong những sở thích giúp cặp đôi thêm gắn bó, Lan cho biết cả hai thường rủ nhau khám phá những địa điểm mới, tranh thủ đi thật nhiều nơi khi có thời gian, bởi sau khi lập gia đình, quỹ thời gian dành cho đam mê có thể sẽ ít hơn."
+    },
+    {
+     "t": "p",
+     "text": "Ý tưởng đưa huy chương leo núi vào bộ ảnh cưới xuất phát từ Lan. Cặp đôi chọn chiếc huy chương ở Putaleng bởi đây là chuyến đi đánh dấu thời điểm hai người bắt đầu tìm hiểu và nảy sinh tình cảm."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Sau hơn 1,5 năm tìm hiểu và gắn bó, cặp đôi quyết định tiến tới hôn nhân. Hiếu đã bí mật lên kế hoạch cầu hôn Lan trên đỉnh Fansipan vào đầu năm 2026. Lan kể khi ấy dù đi cùng nhau suốt nhưng cô hoàn toàn không biết Hiếu mang theo nhẫn. Khi anh bất ngờ ngỏ lời cầu hôn trước sự chứng kiến của bạn bè và đông đảo mọi người xung quanh, khoảnh khắc ấy khiến cô bật khóc vì xúc động."
+    },
+    {
+     "t": "p",
+     "text": "Trong những lần đồng hành cùng Hiếu và Lan trong chuyến đi, Lê Tùng Dương (26 tuổi, hiện sống ở Lai Châu) cũng có dịp nhìn thấy những khoảnh khắc vui buồn, giận dỗi và quan tâm của cả hai. Anh cảm thấy vui khi được chứng kiến chuyện tình của người đồng nghiệp từ những ngày đầu tìm hiểu đến lúc quyết định tiến tới hôn nhân."
+    },
+    {
+     "t": "p",
+     "text": "\"Mình thấy rất hạnh phúc cho hai người. Cách họ quan tâm, yêu thương nhau khiến mình cũng vui lây. Có những lần hai bạn giận dỗi, nhưng sau đó mình lại thấy cả hai càng thương nhau hơn. Mình mong hai bạn luôn hạnh phúc, sống đến đầu bạc răng long và mãi là người đồng hành của nhau\", Dương gửi lời chúc."
+    },
+    {
+     "t": "p",
+     "text": "Sau hành trình gắn bó, hôn lễ của cặp đôi vừa được tổ chức vào ngày 27 và 28.11 vừa qua."
+    }
+   ]
+  },
+  {
+   "id": "d61e5161192a",
+   "order": 16,
+   "slug": "van-dong-vien-tphcm-vuot-kho-dat-thanh-cong-tai-dai-hoi-the",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Vận động viên TPHCM vượt khó đạt thành công tại Đại hội Thể thao toàn quốc",
+   "sapo": "(Dân trí) - Khá nhiều điều thú vị xung quanh các vận động viên (VĐV) TPHCM tham dự Đại hội Thể thao toàn quốc lần thứ 10 năm 2026. Trong đó, nhiều VĐV không",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/the-thao/van-dong-vien-tphcm-vuot-kho-dat-thanh-cong-tai-dai-hoi-the-thao-toan-quoc-20261202232413944.htm",
+   "published": "2026-12-03T01:35:00+07:00",
+   "lang": "vi",
+   "score": 6,
+   "words": 902,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/d61e5161192a-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/d61e5161192a-0.jpg",
+     "caption": "Các VĐV chủ nhà TPHCM thi đấu thành công tại Đại hội Thể thao toàn quốc 2026 (Ảnh: T.Huy).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-04/d61e5161192a-1.jpg",
+     "caption": "Phạm Đăng Quang vượt qua chấn thương, giành HCV trong môn taekwondo (Ảnh: T.Huy).",
+     "w": 1280,
+     "h": 1160
+    },
+    {
+     "src": "img/2026-12-04/d61e5161192a-2.jpg",
+     "caption": "Các VĐV đấu kiếm của TPHCM thi đấu xuất sắc (Ảnh: T.Huy).",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Khá nhiều điều thú vị xung quanh các vận động viên (VĐV) TPHCM tham dự Đại hội Thể thao toàn quốc lần thứ 10 năm 2026. Trong đó, nhiều VĐV không hề được đào tạo chuyên nghiệp."
+    },
+    {
+     "t": "p",
+     "text": "Họ đến với đại hội bằng tình yêu thể thao, sự đánh đổi thầm lặng sau giờ làm việc, giờ lên lớp. Những VĐV này xem việc góp mặt tại ngày hội lớn nhất cả nước là niềm hạnh phúc để chiến thắng chính mình."
+    },
+    {
+     "t": "p",
+     "text": "Giọt nước mắt vượt qua giới hạn"
+    },
+    {
+     "t": "p",
+     "text": "Câu chuyện về cô Đỗ Thị Nhung, giáo viên môn Tin học tại Trường THPT Trần Khai Nguyên, là một lát cắt đẹp đẽ như thế."
+    },
+    {
+     "t": "p",
+     "text": "Cô gái này không phải một kỳ thủ ăn tập chuyên nghiệp ngày đêm với những giáo án khắc nghiệt, hành trang của cô Nhung khi bước vào đấu trường Cờ tướng cấp quốc gia là niềm đam mê trí tuệ được nuôi dưỡng bền bỉ sau những giờ đứng trên bục giảng."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Tấm huy chương đồng (HCĐ) nội dung đôi nữ cờ tiêu chuẩn, mà cô giành được chứng minh cho điều đó: Thể thao đỉnh cao luôn mở rộng cánh cửa cho những người bình thường có trái tim phi thường."
+    },
+    {
+     "t": "p",
+     "text": "Với một nhà giáo, việc chạm trán với những cao thủ hàng đầu cả nước đã là một chiến thắng và giành được HCĐ, là thành tích rực rỡ."
+    },
+    {
+     "t": "p",
+     "text": "Cũng đến từ ghế nhà trường là hành trình của nữ sinh lớp 12A3 Trường Phổ Thông Năng Khiếu TDTT Nguyễn Thị Định Tạ Thị Yến Phương, lại mang đến sắc thái cảm xúc khác."
+    },
+    {
+     "t": "p",
+     "text": "Song song với những ngày giờ trên bục giảng, Yến Phương vẫn kiên trì tập luyện, tỏa sáng với 3 tấm HCĐ môn đá cầu trong nhà, ở các nội dung đồng đội nữ, đội tuyển nữ và đội tuyển 4 người nữ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Còn với Như Nguyễn Thanh Vy, cô phải đối mặt nỗi ám ảnh chấn thương suốt 4 năm kể từ kỳ Đại hội Thể thao toàn quốc năm 2022."
+    },
+    {
+     "t": "p",
+     "text": "Trước đại hội năm nay khoảng một tháng, Nguyễn Thanh Vy gặp thêm chấn thương. Nhưng cô gái này biến áp lực thành động lực, thực hiện cú nhảy tuyệt vời mang về huy chương vàng (HCV) danh giá ở nội dung nhảy cao, môn điền kinh. Thành tích này xua tan mọi khó khăn, áp lực mà cô trải qua suốt 4 năm qua."
+    },
+    {
+     "t": "p",
+     "text": "Tương tự, tấm HCV của võ sĩ Phạm Đăng Quang trong môn taekwondo giống như phép màu dệt nên từ ý chí sắt đá. Chỉ 3 tuần trước ngày thi đấu, anh bị rách cơ đùi sau rất nặng, ở cả hai chân."
+    },
+    {
+     "t": "p",
+     "text": "Thay vì bỏ cuộc, Đăng Quang vạch chiến lượt: chia nhóm bài tập để vừa ép các vùng cơ lành vận động tối đa, vừa kiên nhẫn phục hồi vùng cơ tổn thương. Trên sàn đấu, anh vừa đấu trí với người đối diện, vừa tự đánh lừa cảm giác đau đớn của bản thân trong từng giây phút, để chạm tay vào đỉnh vinh quang."
+    },
+    {
+     "t": "p",
+     "text": "Ký ức rực rỡ sau 20 năm chờ đợi của đoàn thể thao TPHCM"
+    },
+    {
+     "t": "p",
+     "text": "Sức mạnh của đoàn thể thao chủ nhà TPHCM còn kết tinh từ sự đồng lòng tuyệt đối và tinh thần xả thân vì màu cờ sắc áo chung. Khoảnh khắc kiếm thủ Hoàng Ngọc Hiếu bị lật cổ chân ngay trong trận bán kết tưởng như đã khép lại giấc mơ vàng của anh."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Nhưng trong khoảng nghỉ ngắn ngủi trước chung kết, dưới bàn tay của đội ngũ y tế, Ngọc Hiếu đã chọn cách nén đau bước tiếp. Ở cột mốc nghẹt thở 12-12 trong trận chung kết \"kiếm liễu\" đơn nam, 3 đường kiếm chuẩn xác liên tiếp của anh ấn định chiến thắng 15-12, giúp Hoàng Ngọc Hiếu giành HCV. Thành tích này giải tỏa cơn khát vàng 20 năm cho đấu kiếm đơn nam TPHCM."
+    },
+    {
+     "t": "p",
+     "text": "Tinh thần tập thể ấy tiếp tục bùng nổ trên các đường đua tốc độ, nơi thành tích cá nhân nhường chỗ cho nhịp đập chung của cả đội hình."
+    },
+    {
+     "t": "p",
+     "text": "Trong môn bơi, đội bơi tiếp sức 4x100m hỗn hợp nam TPHCM bứt tốc ngoạn mục để giành HCV và phá kỷ lục đại hội."
+    },
+    {
+     "t": "p",
+     "text": "Trên đường chạy điền kinh, cả hai đội tiếp sức 4x200m nam và nữ của TPHCM dù chỉ về nhì, trước những đối thủ chạm ngưỡng kỷ lục quốc gia, nhưng thông số của họ đều vượt qua mọi cột mốc khác."
+    },
+    {
+     "t": "p",
+     "text": "Hiện tại, đoàn thể thao TPHCM vẫn vững vàng trên ngôi đầu bảng tổng sắp toàn đoàn. Đoàn thể thao chủ nhà tạo khoảng cách an toàn trước các đơn vị xếp sau như Hà Nội hay đoàn Thể thao Quân đội."
+    },
+    {
+     "t": "p",
+     "text": "Sau 20 năm kể từ lần đăng cai năm 2006, kỳ Đại hội Thể thao toàn quốc lần này thật sự đã trở thành một hành trình đong đầy cảm xúc với Thể thao TPHCM."
+    },
+    {
+     "t": "p",
+     "text": "Dù là những ngôi sao phá kỷ lục, những chiến binh nén đau trên sàn đấu, hay cô giáo Tin học và nữ sinh lớp 12 bước ra từ giảng đường, tất cả đều đã hòa chung một nhịp đập vì niềm tự hào của đơn vị đăng cai. Các VĐV TPHCM để lại nhiều cảm xúc trong lòng người hâm mộ."
+    }
+   ]
+  },
+  {
+   "id": "df2520e9d176",
+   "order": 17,
+   "slug": "che-tao-thanh-cong-thiet-bi-deo-thong-minh-ho-tro-nguoi-khie",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Chế tạo thành công thiết bị đeo thông minh hỗ trợ người khiếm thị Việt Nam",
+   "sapo": "Kính thông minh và thiết bị đeo tích hợp trí tuệ nhân tạo do nhóm nghiên cứu Đại học RMIT Việt Nam phát triển có thể đọc văn bản, nhận diện đồ vật, màu sắc, giúp người khiếm thị chủ động hơn trong sinh hoạt hằng ngày.",
+   "author": "TRẦN HUỲNH",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/che-tao-thanh-cong-thiet-bi-deo-thong-minh-ho-tro-nguoi-khiem-thi-viet-nam-100261203084148199.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 627,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-04/df2520e9d176-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-04/df2520e9d176-0.jpg",
+     "caption": "Người tham gia thử mẫu thử “Ánh sáng dẫn đường” nhằm hỗ trợ nhóm nghiên cứu đánh giá và cải thiện hiệu quả hoạt động của thiết bị trong môi trường thường nhật - Ảnh: DUNG PHẠM",
+     "w": 458,
+     "h": 336
+    },
+    {
+     "src": "img/2026-12-04/df2520e9d176-1.jpg",
+     "caption": "“Ánh sáng dẫn đường”, thiết bị tích hợp AI gồm kính thông minh và thiết bị đeo trước ngực, được thiết kế nhằm hỗ trợ người khiếm thị ở Việt Nam nâng cao khả năng tự lập - Ảnh: DUNG PHẠM",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Một nhóm nghiên cứu tại Đại học RMIT Việt Nam đang phát triển giải pháp công nghệ nhằm giúp người khiếm thị tự chọn quần áo, đọc nhãn sản phẩm hay tìm cửa ra vào, không cần người khác hỗ trợ."
+    },
+    {
+     "t": "h",
+     "text": "Giúp người khiếm thị đọc văn bản, nhận diện màu sắc bằng AI"
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nhân Ngày Quốc tế Người khuyết tật 3-12, Đại học RMIT Việt Nam ra mắt dự án \"Ánh sáng dẫn đường\" tập trung phát triển hai nguyên mẫu thiết bị hỗ trợ thị giác tích hợp trí tuệ nhân tạo (AI), gồm kính thông minh và thiết bị đeo trước ngực."
+    },
+    {
+     "t": "p",
+     "text": "Công nghệ sử dụng thị giác máy tính để nhận diện hình ảnh, sau đó chuyển thông tin thành tín hiệu âm thanh và phản hồi xúc giác, phù hợp với nhu cầu của người dùng Việt Nam."
+    },
+    {
+     "t": "p",
+     "text": "Theo nhóm nghiên cứu thuộc khoa khoa học, kỹ thuật và công nghệ của nhà trường, dự án hướng đến những nhu cầu thiết thực trong đời sống, thay vì chỉ tập trung vào các tính năng công nghệ phức tạp."
+    },
+    {
+     "t": "p",
+     "text": "Trong năm 2026, nhóm đã tổ chức nhiều đợt thử nghiệm và workshop với cộng đồng người khiếm thị tại TP.HCM để đánh giá khả năng hoạt động, mức độ thoải mái và tính hữu dụng của hai nguyên mẫu."
+    },
+    {
+     "t": "p",
+     "text": "TS Đào Vũ Trường Sơn, chủ nhiệm dự án, giảng viên cấp cao về kỹ thuật điện và hệ thống máy tính tại RMIT Việt Nam, cho biết nhóm mong muốn đưa lợi ích của AI đến gần hơn với những người đang gặp rào cản trong tiếp cận thông tin và nhận biết môi trường xung quanh."
+    },
+    {
+     "t": "p",
+     "text": "Ông Bùi Tuấn Khanh, một người mất hoàn toàn thị lực từ năm 40 tuổi, đánh giá thiết kế kính thông minh có tính ứng dụng và tạo cảm giác tự nhiên khi sử dụng."
+    },
+    {
+     "t": "p",
+     "text": "\"Đeo kính này ra đường, người ta nhìn vào chỉ thấy mình như một người sáng mắt bình thường đang đeo kính mát hay kính chắn bụi. Bên cạnh đó, thiết bị còn giúp tôi tiếp cận thông tin mà bản thân không thể tự thấy\", ông Khanh chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Bà Đỗ Thị Cẩm Tú, một người tham gia thử nghiệm, cho biết thiết bị giúp bà có thể tự xác định màu sắc để lựa chọn quần áo, đồng thời nghe đọc văn bản mà không cần nhờ người khác hỗ trợ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "h",
+     "text": "Tiếp tục hoàn thiện từ phản hồi người dùng"
+    },
+    {
+     "t": "p",
+     "text": "Qua các đợt thử nghiệm, nhóm nghiên cứu ghi nhận nhiều góp ý nhằm cải thiện thiết bị. Trong đó, người tham gia đề xuất tăng âm lượng khi sử dụng ở nơi đông người, rút ngắn độ trễ phản hồi, bổ sung khả năng kết nối tai nghe và thu gọn kích thước phần cứng."
+    },
+    {
+     "t": "p",
+     "text": "Một số ý kiến cũng đề nghị phát triển tính năng cảnh báo vật cản ở khu vực từ ngang thắt lưng trở lên. Đây là vùng mà gậy dò đường thông thường có thể gặp hạn chế trong việc phát hiện chướng ngại vật."
+    },
+    {
+     "t": "p",
+     "text": "Theo TS Đào Vũ Trường Sơn, việc tương tác trực tiếp với người sử dụng giúp nhóm xác định những tính năng cần ưu tiên và định hướng hoàn thiện các nguyên mẫu sát với nhu cầu thực tế hơn."
+    },
+    {
+     "t": "p",
+     "text": "Trong giai đoạn tiếp theo, nhóm sẽ tiếp tục nâng cấp tốc độ phản hồi, chất lượng âm thanh và khả năng phát hiện chướng ngại vật. Công nghệ cũng được kỳ vọng có thể mở rộng ứng dụng trong giáo dục, việc làm và giao tiếp, góp phần giúp người khiếm thị tiếp cận thông tin và tham gia đời sống xã hội thuận lợi hơn."
+    }
+   ]
+  },
+  {
+   "id": "ff7d63e92f4b",
+   "order": 18,
+   "slug": "lan-dau-tien-cac-nha-vat-ly-quan-sat-duoc-anh-sang-phan-xa-n",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Lần đầu tiên, các nhà vật lý quan sát được ánh sáng phản xạ ngược thời gian",
+   "sapo": "Ánh sáng nổi tiếng là một hiện tượng hay \"nảy\".",
+   "author": "Michelle Starr",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time",
+   "published": "2026-12-03T20:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 1991,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "For The First Time, Physicists Have Observed Light Reflecting Backward in Time",
+   "images": [
+    {
+     "src": "img/2026-12-04/ff7d63e92f4b-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-04/ff7d63e92f4b-0.jpg",
+     "caption": "Hình minh họa sự khác biệt giữa phản xạ trong không gian và phản xạ trong thời gian của ánh sáng phân cực tròn. Không giống phản xạ thông thường, phản xạ theo thời gian vẫn giữ nguyên chiều phân cực của ánh sáng. (Segal và cộng sự, Science, 2026)",
+     "w": 1280,
+     "h": 472
+    },
+    {
+     "src": "img/2026-12-04/ff7d63e92f4b-1.jpg",
+     "caption": "Sơ đồ thí nghiệm, trong đó một xung laser cực ngắn đột ngột làm thay đổi chiết suất của một lớp màng mỏng cadmium oxide, khiến một phần xung ánh sáng hồng ngoại đi ngược lại đúng đường nó vừa đi qua. (Segal và cộng sự, Science, 2026)",
+     "w": 1280,
+     "h": 552
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Ánh sáng nổi tiếng là một hiện tượng hay \"nảy\". Chính khả năng tương tác và phản xạ trên các bề mặt của ánh sáng đã giúp chúng ta nhìn thấy thế giới xung quanh."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng bề mặt không phải là điều kiện bắt buộc."
+    },
+    {
+     "t": "p",
+     "text": "Và lần đầu tiên, một nhóm các nhà vật lý đã chứng minh được rằng ánh sáng có thể phản xạ không phải tại một ranh giới trong không gian, mà là tại một ranh giới trong thời gian."
+    },
+    {
+     "t": "p",
+     "text": "Phát hiện này đã hoàn thành một dự đoán được đưa ra gần 70 năm trước, rằng trong những điều kiện phù hợp, một sóng ánh sáng có thể bị buộc phải đi lại đúng hành trình của nó trong không gian, như thể lịch sử của nó được chiếu ngược lại."
+    },
+    {
+     "t": "p",
+     "text": "\"Trước hết, thời gian bản thân nó không bị đảo ngược - không có gì thực sự đi ngược về quá khứ, và đồng hồ trong phòng thí nghiệm của chúng tôi vẫn chạy tiến về phía trước,\" các nhà vật lý Ohad Segal và Mordechai Segev thuộc Viện Công nghệ Technion-Israel chia sẻ với ScienceAlert."
+    },
+    {
+     "t": "p",
+     "text": "\"Điều bị đảo ngược là hướng di chuyển của sóng ánh sáng.\""
+    },
+    {
+     "t": "p",
+     "text": "Kiểu phản xạ mà chúng ta vẫn quen thuộc xảy ra tại ranh giới giữa hai vật liệu có tính chất quang học khác nhau - chẳng hạn giữa không khí và kính. Khi ánh sáng gặp ranh giới đó, một phần sẽ xuyên qua, một phần sẽ bật ngược lại."
+    },
+    {
+     "t": "p",
+     "text": "Đây được gọi là ranh giới trong không gian. Nhưng chúng ta đang sống trong một Vũ trụ có bốn chiều - ba chiều không gian và một chiều thời gian."
+    },
+    {
+     "t": "p",
+     "text": "Để hình dung một ranh giới trong thời gian, hãy tưởng tượng rằng, thay vì ánh sáng gặp phải sự thay đổi vật liệu khi di chuyển trong không gian, chính vật liệu mà ánh sáng đang truyền qua bất ngờ thay đổi tính chất quang học của nó ở mọi nơi cùng một lúc."
+    },
+    {
+     "t": "p",
+     "text": "\"Ranh giới thời gian là một thời điểm mà toàn bộ vật liệu thay đổi, không phải là mặt tiếp xúc giữa hai vật liệu,\" Segal và Segev giải thích."
+    },
+    {
+     "t": "p",
+     "text": "\"Tuy vậy, ánh sáng cũng phản ứng theo cách tương tự: sóng ánh sáng tách thành hai. Một phần tiếp tục đi về phía trước ('khúc xạ thời gian' - time-refraction), còn phần kia quay ngược lại và đi về phía sau ('phản xạ thời gian' - time-reflection).\""
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, có một điểm khác biệt thú vị giữa phản xạ trong không gian và phản xạ trong thời gian."
+    },
+    {
+     "t": "p",
+     "text": "Khi ánh sáng chiếu vào một mặt phẳng theo một góc nào đó, nó sẽ bật ra theo một góc tương ứng. Nhưng một sóng bị phản xạ theo thời gian thì lại đi ngược chính xác con đường mà nó đã đi qua. Một sóng đang lan rộng ra sẽ bắt đầu thu hẹp lại, hướng về đúng nguồn phát ra nó."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Đây không chỉ là một hiện tượng lý thuyết suông. Các nhà khoa học đã chứng minh được hiện tượng phản xạ thời gian ở nhiều loại sóng khác nhau - sóng âm, sóng nước, nguyên tử lạnh, và cả sóng vi ba (microwave), một dạng của sóng điện từ."
+    },
+    {
+     "t": "p",
+     "text": "Một ví dụ khá đẹp là thí nghiệm được công bố vào năm 2016."
+    },
+    {
+     "t": "p",
+     "text": "\"Các nhà nghiên cứu nhúng một vật nhỏ có hình dạng tháp Eiffel vào một bể nước, tạo ra những gợn sóng lan rộng ra ngoài,\" Segal và Segev cho biết."
+    },
+    {
+     "t": "p",
+     "text": "\"Sau đó, họ rung mạnh toàn bộ bể nước cùng một lúc, khiến tốc độ của sóng thay đổi đột ngột ở mọi nơi. Cú rung đó tạo ra những gợn sóng chạy ngược lại và tái tạo lại hình tháp Eiffel trên mặt nước, như thể ai đó đang chiếu ngược lại đoạn phim ghi hình những gợn sóng đó.\""
+    },
+    {
+     "t": "p",
+     "text": "Mỗi thí nghiệm kể trên đều có cái khó riêng của nó. Nhưng với ánh sáng, độ khó lại tăng lên rất nhiều."
+    },
+    {
+     "t": "p",
+     "text": "Để tạo ra một hiện tượng phản xạ thời gian, sự thay đổi trong môi trường cần phải lớn và diễn ra cực kỳ nhanh - nhanh hơn một chu kỳ dao động của sóng cần phản xạ."
+    },
+    {
+     "t": "p",
+     "text": "Ánh sáng hồng ngoại mà Segal và các đồng nghiệp sử dụng hoàn thành một chu kỳ dao động chỉ trong 13 femto giây (một phần triệu tỉ giây)."
+    },
+    {
+     "t": "p",
+     "text": "Segal và Segev giải thích: \"Để dễ hình dung: một femto giây so với một giây giống như một giây so với khoảng 32 triệu năm.\""
+    },
+    {
+     "t": "p",
+     "text": "Và tốc độ thay đổi chỉ là một nửa vấn đề. Tính chất của vật liệu cần thay đổi được gọi là chiết suất (refractive index) – đại lượng đo tốc độ ánh sáng truyền qua một vật liệu so với trong môi trường chân không."
+    },
+    {
+     "t": "p",
+     "text": "Có một ví dụ thường gặp về điều này trong một cốc nước bình thường."
+    },
+    {
+     "t": "p",
+     "text": "Nếu bạn đặt một cái ống hút vào cốc, nó có vẻ như bị gãy ở chỗ chạm vào mặt nước. Đó là vì nước có chiết suất cao hơn không khí; khi ánh sáng đi từ môi trường này sang môi trường khác theo một góc, tốc độ và hướng đi của nó thay đổi."
+    },
+    {
+     "t": "p",
+     "text": "Chiết suất của không khí là khoảng 1, của nước khoảng 1,33, và của thủy tinh thông thường khoảng 1,5. Để tạo ra hiện tượng phản xạ thời gian trong quang học (optical time-reflection), các nhà nghiên cứu cần làm cho chiết suất thay đổi lớn hơn cả mức chênh lệch giữa không khí và thủy tinh – chỉ trong một phần nhỏ của 13 femto giây đó."
+    },
+    {
+     "t": "p",
+     "text": "Segal và Segev nói: \"Bước đột phá đến từ việc kết hợp một vật liệu đặc biệt với một tia laser chớp cực ngắn.\""
+    },
+    {
+     "t": "p",
+     "text": "\"Vật liệu đó là một lớp màng cadmium oxide có pha thêm một ít indium, chỉ dày 3 micromet (mỏng hơn tóc người hàng chục lần), do các đồng nghiệp của chúng tôi tại Đại học Penn State chế tạo. Nó trong suốt nhưng vẫn dẫn điện, giống như các vật liệu dùng trong màn hình cảm ứng, và với một số màu hồng ngoại nhất định, chiết suất của nó rất nhạy với số lượng electron tự do bên trong.\""
+    },
+    {
+     "t": "p",
+     "text": "Lớp màng này đóng vai trò là môi trường mà một xung ánh sáng hồng ngoại truyền qua. Để tạo ra một ranh giới thời gian, các nhà nghiên cứu chiếu vào lớp màng một xung laser thứ hai, ngắn hơn nhiều, làm thay đổi đột ngột các tính chất quang học của nó."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu giải thích: \"Chúng tôi chiếu vào lớp màng một chớp laser mạnh chỉ kéo dài 8 femto giây. Chớp sáng này giải phóng các electron và làm thay đổi chiết suất hơn 0,6 trong khoảng 7 femto giây – tức khoảng một nửa chu kỳ dao động của ánh sáng hồng ngoại mà chúng tôi muốn tạo phản xạ thời gian.\""
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Một phần rất nhỏ của xung hồng ngoại đã phản xạ ngược lại theo đúng đường nó đã đi qua – nhưng đó mới chỉ là một nửa trận chiến."
+    },
+    {
+     "t": "p",
+     "text": "Nửa còn lại là chứng minh rằng tín hiệu rất nhỏ mà họ ghi được đúng là thứ họ hy vọng tìm thấy."
+    },
+    {
+     "t": "p",
+     "text": "Công suất của ánh sáng phản chiếu theo thời gian chỉ bằng một phần mười triệu so với xung hồng ngoại đi vào – nhưng có vài \"dấu hiệu nhận biết\" được dự đoán cho ánh sáng phản chiếu theo thời gian, giúp các nhà nghiên cứu xác định được nguồn gốc của nó."
+    },
+    {
+     "t": "p",
+     "text": "Đó là: đường đi của ánh sáng; hướng quay của điện trường; thời điểm xuất hiện so với lúc chiết suất thay đổi; mức độ tín hiệu yếu đi khi sự thay đổi chiết suất diễn ra chậm hơn; và màu của ánh sáng."
+    },
+    {
+     "t": "p",
+     "text": "Cả năm dấu hiệu đều khớp với dự đoán – nhưng chính dấu hiệu thứ tư mới là bước đột phá của các nhà nghiên cứu."
+    },
+    {
+     "t": "p",
+     "text": "Segal, cùng với tác giả chính khác là Noa Konforty, và đồng nghiệp Oded Schiller, đã làm việc vào giữa đêm khuya – đó là lúc không khí khô hơn, và không có ai đi lại trong tòa nhà làm xáo trộn hệ thống thí nghiệm vốn rất \"khó tính\" của họ."
+    },
+    {
+     "t": "p",
+     "text": "\"Đêm đó chúng tôi đang quan sát một đốm sáng nhỏ trên tín hiệu máy đo. Chỉ một đốm sáng thì chưa chứng minh được điều gì, vì vậy chúng tôi đã làm bài kiểm tra mà chỉ có hiện tượng phản chiếu theo thời gian mới vượt qua được. Chúng tôi kéo dài xung sáng làm thay đổi vật liệu thêm vài femto giây – và đốm sáng biến mất,\" Segal và Segev cho biết."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng tôi rút ngắn nó lại – và đốm sáng quay lại. Chúng tôi lặp lại việc này nhiều lần, hầu như không thể tin được mỗi khi nó xuất hiện trở lại. Đó là lúc chúng tôi biết mình đã thành công. Thật khó để diễn tả chúng tôi đã vui mừng đến thế nào khi cuối cùng cũng nhìn thấy hiện tượng này sau sáu năm thử nghiệm, thất bại và làm việc vất vả.\""
+    },
+    {
+     "t": "p",
+     "text": "Nhưng đây mới là phần thật sự hấp dẫn. Nghiên cứu này là một minh chứng tuyệt vời cho vật lý của ánh sáng, nhưng nó còn có thể dẫn đến nhiều điều hơn nữa."
+    },
+    {
+     "t": "p",
+     "text": "Đây là một bước tiến rất quan trọng hướng tới thứ gọi là tinh thể thời gian quang học (photonic time crystal)."
+    },
+    {
+     "t": "p",
+     "text": "Trong một tinh thể thông thường, chẳng hạn như kim cương, các nguyên tử cấu thành được xếp theo một khuôn mẫu lặp lại trong không gian. Tinh thể thời gian là loại tinh thể có khuôn mẫu lặp lại theo thời gian. Trong tinh thể thời gian quang học, chính một đặc tính của vật liệu – chiết suất của nó – dao động theo chu kỳ."
+    },
+    {
+     "t": "p",
+     "text": "Bằng cách thay đổi chỉ số khúc xạ (refractive index) của một vật liệu một cách nhanh chóng và liên tục, các nhà vật lý có thể tạo ra một loạt các hiện tượng phản xạ-thời gian và khúc xạ-thời gian. Trong điều kiện thích hợp, những hiện tượng này sẽ khuếch đại ánh sáng truyền qua vật liệu đó."
+    },
+    {
+     "t": "p",
+     "text": "Vì vậy, một tinh thể thời gian quang học (photonic time crystal) có thể có rất nhiều ứng dụng, từ các loại laser mới, nguồn ánh sáng lượng tử, cho đến việc tạo ra bức xạ terahertz - một dạng bức xạ điện từ nổi tiếng là khó tạo ra, nhưng lại có nhiều ứng dụng hứa hẹn trong chụp ảnh y tế và an ninh."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, bước tiếp theo không hề dễ dàng. Dù các nhà nghiên cứu đã có thể thay đổi chỉ số khúc xạ của vật liệu chỉ trong vài femto giây, nhưng phải mất đến hàng nghìn femto giây để nó trở lại giá trị ban đầu."
+    },
+    {
+     "t": "p",
+     "text": "Để tạo ra một tinh thể thời gian quang học ở tần số ánh sáng nhìn thấy, họ cần phải làm cho sự chuyển đổi đó diễn ra nhanh chóng theo cả hai chiều."
+    },
+    {
+     "t": "p",
+     "text": "Dù vậy, nhiều thành tựu khoa học từng chỉ là những ước mơ tưởng chừng không thể thực hiện được. Và các nhà nghiên cứu vẫn rất lạc quan."
+    },
+    {
+     "t": "p",
+     "text": "\"Với cá nhân chúng tôi, điều khiến chúng tôi thích thú nhất là triển vọng xây dựng chiếc laser tinh thể thời gian quang học đầu tiên dành cho ánh sáng,\" Segal và Segev cho biết, \"và khám phá vật lý của các vật liệu biến đổi theo thời gian, lĩnh vực mà cho đến nay chủ yếu chỉ tồn tại trên lý thuyết.\""
+    }
+   ]
+  },
+  {
+   "id": "a8b7409fcd59",
+   "order": 19,
+   "slug": "giai-doan-dau-du-an-dong-co-phan-luc-lai-cua-nasa-dat-nhieu",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Giai đoạn đầu dự án động cơ phản lực lai của NASA đạt nhiều thành công",
+   "sapo": "Thông qua dự án Hybrid Thermally Efficient Core (HyTEC), NASA và các công ty cùng nhau cải tiến nhiều công nghệ động cơ phản lực.",
+   "author": "",
+   "source_name": "NASA",
+   "source_url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "published": "2026-12-03T18:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 680,
+   "translated": true,
+   "translated_from": "NASA",
+   "title_original": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "images": [
+    {
+     "src": "img/2026-12-04/a8b7409fcd59-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Nhiều năm qua, NASA đã hợp tác với các công ty để tạo ra một động cơ máy bay lai (hybrid) hoạt động hiệu quả hơn những động cơ tốt nhất hiện nay. Giờ đây, khi công việc đã đi được nửa chặng đường, NASA đang bước vào giai đoạn mới để đưa công nghệ này ra thị trường nhanh nhất có thể."
+    },
+    {
+     "t": "p",
+     "text": "Khi khởi động khoảng năm năm trước, dự án Hybrid Thermally Efficient Core (HyTEC) của NASA thể hiện mục tiêu của cơ quan này: nghiên cứu hàng không ở ranh giới công nghệ mới nhất để giải quyết những thử thách mà các công ty có thể không dám tự mình thực hiện nếu không có đối tác, nhằm đưa công nghệ mới vào ngành hàng không Mỹ nhanh nhất có thể."
+    },
+    {
+     "t": "p",
+     "text": "Với HyTEC, NASA hợp tác cùng hai công ty Pratt and Whitney và GE Aerospace. Sự kết hợp này giúp NASA tận dụng kiến thức chuyên môn và các cơ sở thử nghiệm hàng đầu thế giới của mình, cùng với những cách làm sáng tạo và nguồn lực của các đối tác tư nhân, để tạo ra thế hệ động cơ máy bay chở khách tiếp theo tiết kiệm nhiên liệu hơn, bền hơn và nhỏ gọn hơn."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng tôi có một đội ngũ chuyên gia rất giỏi ở đây,\" bà Laura Evans, phó quản lý dự án HyTEC tại Trung tâm Nghiên cứu Glenn của NASA ở Cleveland, cho biết. \"Chúng tôi đã hoàn thành Giai đoạn 1 một cách thành công. Đây là cơ hội rất thú vị để được chứng kiến cả những tiến bộ của ngành công nghiệp và của NASA.\""
+    },
+    {
+     "t": "p",
+     "text": "Cùng nhau, các nhóm đã thử nghiệm kỹ lưỡng các công nghệ này trong phòng thí nghiệm của công ty, của các trường đại học cũng như tại các cơ sở của NASA, vừa làm vừa hoàn thiện thiết kế để đạt được những chỉ tiêu hiệu suất đầy thử thách. Những nỗ lực từ HyTEC đã giúp cải tiến nhiều công nghệ động cơ phản lực, bao gồm vật liệu tiên tiến chịu được nhiệt độ cực cao, máy nén khí và tua-bin, cùng các bộ phận điện lai (hybrid electric)."
+    },
+    {
+     "t": "p",
+     "text": "Sau các đợt thử nghiệm, một mô phỏng của NASA sử dụng dữ liệu thử nghiệm đã ước tính mức độ các công nghệ mới này sẽ hoạt động hiệu quả với nhau trong một động cơ tương lai. Kết quả cho thấy các thiết kế này mang lại lợi ích đáng kể. Khi đã đạt được mục tiêu cho nửa đầu dự án, NASA đang đi đúng hướng để hoàn thành mục tiêu tổng thể ở nửa sau: thử nghiệm một lõi động cơ điện lai tích hợp những cải tiến này."
+    },
+    {
+     "t": "p",
+     "text": "Ví dụ, NASA đặt mục tiêu giảm 5% đến 10% lượng nhiên liệu tiêu thụ khi hoàn thành việc thử nghiệm lõi động cơ - một mục tiêu đầy thử thách nhưng có thể giúp ngành hàng không tiết kiệm hàng triệu đô la theo thời gian. Mô hình dự đoán rằng một động cơ sử dụng các công nghệ mới này sẽ tiêu thụ ít hơn 6,23% nhiên liệu so với các hệ thống hiện tại."
+    },
+    {
+     "t": "p",
+     "text": "Khi công việc chuyển sang giai đoạn mới, nó cũng sẽ có một tên gọi mới. Những nghiên cứu từng thuộc HyTEC sẽ được tiếp tục trong tương lai dưới dự án Subsonic Vehicle Technologies (SVT) của NASA, nằm trong Ban Giám đốc Nhiệm vụ Nghiên cứu và Công nghệ."
+    },
+    {
+     "t": "p",
+     "text": "\"Giai đoạn 1 của dự án HyTEC trước đây đã rất thành công, giúp hoàn thiện nhiều công nghệ bằng cách sử dụng kiến thức chuyên môn và năng lực của NASA kết hợp với các công ty,\" ông Tony Nerone, quản lý dự án SVT tại Trung tâm Glenn của NASA, cho biết. \"Những tiến bộ đã đạt được giúp chúng tôi tin tưởng rằng mục tiêu cuối cùng - thử nghiệm lõi động cơ - sẽ được hoàn thành vào cuối giai đoạn hai.\""
+    },
+    {
+     "t": "p",
+     "text": "https://www.nasa.gov/directorates/armd/aavp/svtt"
+    }
+   ]
+  },
+  {
+   "id": "c07f41861398",
+   "order": 20,
+   "slug": "toi-la-mot-phan-cua-artemis-patricia-ortiz",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Tôi là một phần của Artemis: Patricia Ortiz",
+   "sapo": "Khi khoang tàu Orion tái nhập khí quyển Trái Đất trong chuyến bay thử nghiệm lịch sử Artemis II, Patricia Ortiz đang tập trung theo dõi lớp chắn nhiệt. Nhóm của bà",
+   "author": "",
+   "source_name": "NASA",
+   "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "published": "2026-12-03T17:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 908,
+   "translated": true,
+   "translated_from": "NASA",
+   "title_original": "I Am Artemis: Patricia Ortiz",
+   "images": [
+    {
+     "src": "img/2026-12-04/c07f41861398-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Khi khoang tàu Orion tái nhập khí quyển Trái Đất trong chuyến bay thử nghiệm lịch sử Artemis II, Patricia Ortiz đang tập trung theo dõi lớp chắn nhiệt. Nhóm của bà đã thiết kế một hệ thống để thu thập dữ liệu bức xạ ở lớp sốc nhiệt (shock layer) trong quá trình tái nhập khí quyển, giúp cải thiện độ an toàn cho các phi hành gia trong những nhiệm vụ sau này."
+    },
+    {
+     "t": "p",
+     "text": "Ortiz hiện là quyền trưởng phòng Dự án và Hợp tác Không gian tại Trung tâm Nghiên cứu Chuyến bay Armstrong của NASA, ở Edwards, California. Armstrong là nơi lịch sử đã diễn ra hơn 50 lần hạ cánh của tàu con thoi, và cũng là nơi các bộ phận của khoang tàu Orion và hệ thống thoát hiểm khi phóng đã được thử nghiệm."
+    },
+    {
+     "t": "p",
+     "text": "Ngày nay, bà giúp đảm bảo lớp chắn nhiệt của Orion sẵn sàng cho các nhiệm vụ Artemis IV và V, những nhiệm vụ sẽ hỗ trợ mục tiêu thám hiểm dài hạn của NASA trên Mặt Trăng."
+    },
+    {
+     "t": "p",
+     "text": "\"Khi bạn thấy Orion quay trở lại qua khí quyển và trông như một quả cầu lửa, đó chính là lúc hệ thống của chúng tôi đang thu thập những dữ liệu quý giá nhất,\" Ortiz nói. \"Nhiệt độ lúc đó lên tới khoảng 3.000 độ C. Chúng tôi cần những thông tin đó để kiểm chứng các mô hình và cải thiện lớp chắn nhiệt cho các nhiệm vụ trong tương lai.\""
+    },
+    {
+     "t": "p",
+     "text": "Sinh ra ở Los Angeles, Ortiz có bằng cử nhân kỹ thuật hàng không vũ trụ (aerospace engineering) tại Đại học California San Diego, ở La Jolla, California, nơi bà cũng từng thi đấu các môn chạy việt dã và điền kinh."
+    },
+    {
+     "t": "p",
+     "text": "\"Những kỹ năng lãnh đạo tôi dùng hôm nay đến từ kinh nghiệm chơi thể thao đồng đội,\" Ortiz nói. \"NASA đạt được nhiều thành tựu vì chúng tôi làm việc nhóm rất tốt. Nhóm càng lớn, thành công càng lớn. Chúng tôi vừa bay tới Mặt Trăng và trở về. Điều đó cần tới hàng ngàn kỹ sư, nhà khoa học và kỹ thuật viên trong toàn bộ nhóm Artemis cùng hợp tác.\""
+    },
+    {
+     "t": "h",
+     "text": "\"NASA đạt được nhiều thành tựu vì chúng tôi làm việc nhóm rất tốt. Nhóm càng lớn, thành công càng lớn. Chúng tôi vừa bay tới Mặt Trăng và trở về. Điều đó cần tới hàng ngàn kỹ sư, nhà khoa học và kỹ thuật viên trong toàn bộ nhóm Artemis cùng hợp tác.\""
+    },
+    {
+     "t": "p",
+     "text": "Patricia Ortiz"
+    },
+    {
+     "t": "p",
+     "text": "Quyền trưởng phòng Dự án và Hợp tác Không gian, Trung tâm Armstrong của NASA"
+    },
+    {
+     "t": "p",
+     "text": "Ortiz đã biết mình muốn trở thành kỹ sư hàng không vũ trụ từ khi mới 7 tuổi, khi bà bắt đầu mơ về một sự nghiệp trong lĩnh vực thám hiểm không gian có con người."
+    },
+    {
+     "t": "p",
+     "text": "\"Khi tôi 7 tuổi, tôi đã xem một tập của phim 'Punky Brewster' có sự xuất hiện đặc biệt của Buzz Aldrin,\" Ortiz nói. \"Punky mặc quần áo màu sắc rực rỡ, và cô bé được một người mẹ đơn thân nuôi dạy, giống như tôi. Tôi lập tức cảm thấy đồng cảm với cô bé. Khi tôi thấy Buzz nói về khám phá vũ trụ, tôi bị cuốn hút ngay. Tôi chưa biết mình sẽ đến đó bằng cách nào, nhưng tôi biết mình sẽ tìm ra con đường.\""
+    },
+    {
+     "t": "p",
+     "text": "Ortiz làm việc chặt chẽ với Trung tâm Vũ trụ Johnson của NASA ở Houston, nơi nhóm của cô đã xây dựng và công bố tiêu chuẩn của NASA về kiểm soát bụi cho các tàu vũ trụ hoạt động trên Mặt Trăng và Sao Hỏa. Trước đó, cô quản lý dự án CHAPEA (Crew Health and Performance Exploration Analog) của NASA, một mô hình môi trường sống trên Sao Hỏa được in 3D, đặt tại Trung tâm Johnson."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng ta vẫn chưa có một hệ thống thực phẩm có thể đáp ứng cho một chuyến bay dài ba năm, như một chuyến đi tới Sao Hỏa,\" Ortiz nói. \"Chúng tôi muốn các phi hành gia giữ được sức khỏe tốt và tránh bị chán ăn, vì vậy nhóm của chúng tôi đã nghiên cứu các cách cung cấp thực phẩm tươi trong những chuyến bay dài này.\""
+    },
+    {
+     "t": "p",
+     "text": "Ortiz tiếp tục góp phần vào việc NASA đưa con người trở lại Mặt Trăng, và cô rất mong được thấy các công nghệ mới chuyển từ giai đoạn phát triển sang giai đoạn thực hiện bay thật."
+    },
+    {
+     "t": "p",
+     "text": "\"Những chuyến bay Artemis tiếp theo không chỉ là cơ hội để con người trở lại Mặt Trăng, mà còn để xây dựng nền tảng cho sự hiện diện lâu dài ở đó,\" Ortiz nói. \"Việc NASA sẽ giúp dẫn đầu sự hiện diện lâu dài của con người trên Mặt Trăng là điều tuyệt vời đối với tôi. Tôi rất mong được hỗ trợ cho những hoạt động đó trong tương lai.\""
+    },
+    {
+     "t": "p",
+     "text": "Thông qua chương trình Artemis, NASA sẽ đưa các phi hành gia thực hiện những chuyến bay ngày càng phức tạp hơn để khám phá nhiều hơn bề mặt Mặt Trăng, nhằm phục vụ khám phá khoa học, tạo cơ hội kinh tế, và xây dựng sự hiện diện lâu dài của con người trên Mặt Trăng, đồng thời chuẩn bị cho các chuyến bay có người trong tương lai tới Sao Hỏa."
+    },
+    {
+     "t": "p",
+     "text": "Để biết thêm về chương trình Artemis, hãy truy cập: https://www.nasa.gov/artemis"
+    }
+   ]
+  }
+ ]
+}
