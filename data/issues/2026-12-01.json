@@ -1,0 +1,2567 @@
+{
+ "date": "2026-12-01",
+ "paper": "LEVEL UP",
+ "tagline": "Mỗi ngày lên một cấp. Đọc hết là xong, hẹn mai nhé!",
+ "generated_at": "2026-12-01T07:30:04+07:00",
+ "sections": [
+  {
+   "id": "kham-pha-the-gioi",
+   "name": "Khám phá thế giới",
+   "emoji": "🌏"
+  },
+  {
+   "id": "the-thao-dep",
+   "name": "Thể thao đẹp",
+   "emoji": "⚽"
+  },
+  {
+   "id": "kham-pha-khoa-hoc",
+   "name": "Khám phá khoa học",
+   "emoji": "🔬"
+  },
+  {
+   "id": "the-gioi-dong-vat",
+   "name": "Thế giới động vật",
+   "emoji": "🦈"
+  },
+  {
+   "id": "sang-tao-kien-truc",
+   "name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨"
+  },
+  {
+   "id": "guong-sang",
+   "name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟"
+  },
+  {
+   "id": "nguoi-va-viec",
+   "name": "Người và Việc",
+   "emoji": "💡"
+  },
+  {
+   "id": "cuoi-tuan-di-dau",
+   "name": "Cuối tuần đi đâu",
+   "emoji": "🎡"
+  }
+ ],
+ "articles": [
+  {
+   "id": "4e2158e3d239",
+   "order": 1,
+   "slug": "hinh-dang-tuyet-dep-con-tau-co-vua-xuat-hien-tro-lai-tren-ba",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Hình dáng tuyệt đẹp con tàu cổ vừa xuất hiện trở lại trên bãi biển Hội An",
+   "sapo": "Nhiều ngày qua, con tàu cổ ở bãi biển Đà Nẵng đoạn qua khu vực Hội An lại nổi lên theo mực nước thủy triều. So với các lần trước, hình dáng con tàu khá rõ, rêu bám xung quanh gỗ thu hút sự chú ý.",
+   "author": "THÁI BÁ DŨNG",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/hinh-dang-tuyet-dep-con-tau-co-vua-xuat-hien-tro-lai-tren-bai-bien-hoi-an-100261130100857919.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 461,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/4e2158e3d239-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/4e2158e3d239-0.jpg",
+     "caption": "Một phần của tàu cổ nổi lên ở biển Đà Nẵng sáng 30-11 - Ảnh: LÊ QUỐC VIỆT",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-01/4e2158e3d239-1.jpg",
+     "caption": "Con tàu thỉnh thoảng lại nổi lên, vùi xuống cát theo mực thủy triều - Ảnh: LÊ QUỐC VIỆT",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-01/4e2158e3d239-2.jpg",
+     "caption": "Phần cấu kiện mặt trên của tàu - Ảnh: LÊ QUỐC VIỆT",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-01/4e2158e3d239-3.jpg",
+     "caption": "Con tàu nổi lên gần như trọn vẹn phần trên - Ảnh: LÊ QUỐC VIỆT",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Lúc 9h sáng ngày 30-11, phần kết cấu mặt trên của tàu nhô lên khỏi mặt cát trên bãi biển ở khu vực Tân Thành. Ở hiện trường, một số cọc tiêu cảnh báo khu vực bảo vệ nghiêm ngặt được cơ quan chức năng cắm lên."
+    },
+    {
+     "t": "p",
+     "text": "Ông Lê Quốc Việt, người dân ở khu vực gần đó, cho biết tàu nổi lên mấy ngày qua theo mực nước thủy triều. Một số người tìm cách tới để quay phim, chụp ảnh ghi lại khoảnh khắc. \"Hình dáng tàu nổi lên rất rõ, rêu mọc ở phần gỗ trên mặt cát tạo cảnh tượng tuyệt đẹp\" - ông Việt nói."
+    },
+    {
+     "t": "p",
+     "text": "Việc con tàu cổ này nổi lên ở bãi biển không phải hiếm hoi, nhưng do câu chuyện đặc biệt về lai lịch nên mỗi lần tàu xuất hiện lại gây sự chú ý."
+    },
+    {
+     "t": "p",
+     "text": "Con tàu được phát hiện lần đầu vào tháng 12-2023. Sau khi tập trung nghiên cứu, phân tích, các cơ quan chức năng xác định đây có thể là tàu cổ, có niên đại từ thế kỷ 14 - 16. Từ cuối 2023 tới nay, nhiều thủ tục đã được xúc tiến để tiến tới khai quật con tàu."
+    },
+    {
+     "t": "p",
+     "text": "Mới đây, Sở Văn hóa, Thể thao và Du lịch TP Đà Nẵng có văn bản gửi UBND thành phố đề xuất phương án bảo vệ khẩn cấp, khai quật khảo cổ và bảo quản tàu cổ tại khu vực ven biển phường Hội An Tây."
+    },
+    {
+     "t": "p",
+     "text": "Theo phương án đề xuất, sau khi khai quật khảo cổ, con tàu sẽ được trục vớt, di dời nguyên khối về khuôn viên Bảo tàng Hội An."
+    },
+    {
+     "t": "p",
+     "text": "Tại đây, một bể bảo quản chuyên dụng sẽ được xây dựng để xử lý di vật qua hai công đoạn gồm ngâm xả mặn và ngâm hóa chất chuyên dụng."
+    },
+    {
+     "t": "p",
+     "text": "Thời gian bảo quản dự kiến kéo dài khoảng hai năm nhằm ổn định hiện trạng, hạn chế nguy cơ xuống cấp của các cấu kiện tàu. Việc khai quật dự kiến thực hiện vào tháng 3-2027, khi điều kiện thời tiết thuận lợi."
+    },
+    {
+     "t": "p",
+     "text": "Để bảo vệ tàu cổ trong mùa mưa bão, sở đề xuất sử dụng hệ thống Geotube kết hợp vải địa kỹ thuật và cát phủ, tạo tuyến chắn nhằm giảm tác động của sóng biển, dòng chảy và hạn chế xói lở."
+    },
+    {
+     "t": "p",
+     "text": "Quá trình thi công phải bảo đảm không tác động trực tiếp đến di vật, giữ ổn định hiện trạng trước khi khai quật."
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, Bộ Văn hóa, Thể thao và Du lịch đã thống nhất chủ trương khai quật khẩn cấp tàu cổ, đồng thời lưu ý địa phương nghiên cứu kỹ phương án di dời, bảo quản nhằm tránh hư hại di vật."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "img",
+     "i": 4
+    }
+   ]
+  },
+  {
+   "id": "287c3c72db2c",
+   "order": 2,
+   "slug": "ho-nao-sau-nhat-o-chau-a",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Hồ nào sâu nhất ở châu Á?",
+   "sapo": "Đây là hồ sâu nhất ở châu Á, với độ sâu vượt 1.600m. Bạn có biết tên của hồ này?",
+   "author": "Thúy Nga",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/ho-nao-sau-nhat-o-chau-a-2580036.html",
+   "published": "2026-11-30T22:05:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 493,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/287c3c72db2c-lead.jpg",
+     "caption": "",
+     "w": 1000,
+     "h": 666
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Hồ nào sâu nhất ở châu Á?"
+    },
+    {
+     "t": "li",
+     "text": "Hồ Caspi 0% Hồ Baikal 0% Hồ Victoria 0% Hồ Superior 0% Chính xác Hồ Baikal nằm ở vùng Siberia của nước Nga, có độ sâu tối đa khoảng 1.642m. Đây là hồ sâu nhất châu Á và thế giới. Hồ hình thành trong một vùng đứt gãy kiến tạo, có tuổi đời khoảng 25 triệu năm. Baikal còn chứa khoảng 20% lượng nước ngọt không đóng băng của thế giới. Đây cũng là nơi sinh sống của nhiều loài động, thực vật đặc hữu có giá trị khoa học đặc biệt. 2. Hồ nước ngọt nào lớn nhất Đông Nam Á? Hồ Toba 0% Hồ Tai 0% Hồ Tonle Sap 0% Hồ Tempe 0% Chính xác Hồ Tonle Sap của Campuchia là hồ nước ngọt lớn nhất Đông Nam Á. Diện tích hồ biến động rất lớn theo mùa, đặc biệt trong mùa mưa khi nước từ sông Mekong chảy ngược vào hồ. Sự thay đổi này tạo nên vùng ngập nước rộng lớn, cung cấp môi trường sinh sản và nguồn thức ăn cho nhiều loài thủy sinh. 3. Hồ nào rộng nhất thế giới? Hồ Baikal 0% Hồ Victoria 0% Hồ Superior 0% Biển Caspi 0% Chính xác Biển Caspi là hồ lớn nhất thế giới xét theo diện tích mặt nước, rộng khoảng 371.000km2. Hồ này tiếp giáp 5 quốc gia, gồm: Nga, Kazakhstan, Turkmenistan, Iran và Azerbaijan, theo World Atlas . Dù mang tên biển, Caspi là vùng nước kín, không thông ra biển hay đại dương. Đây cũng là hồ nước mặn, khác với phần lớn các hồ lớn trên thế giới. 4. Hồ nước ngọt nào ở nước ta nằm trên miệng núi lửa? Hồ Lắk 0% Hồ Pá Khoang 0% Hồ Ea Kao 0% Hồ Thới Lới 0% Chính xác Hồ Thới Lới nằm trên miệng núi lửa cổ ở đỉnh núi Thới Lới, thuộc đặc khu Lý Sơn, tỉnh Quảng Ngãi. Công trình được xây dựng năm 2010, đưa vào sử dụng năm 2012, có dung tích thiết kế khoảng 270.000m3, tận dụng nước mưa để phục vụ tưới tiêu và nhu cầu nước trên đảo. Đây là công trình trữ nước quan trọng đối với người dân Lý Sơn. 5. Nước nào có nhiều hồ nhất thế giới? Mỹ 0% Nga 0% Canada 0% Australia 0% Chính xác Canada là quốc gia có nhiều hồ nhất thế giới. Cổng thông tin Chính phủ nước này cho biết nếu tính diện tích thì nước này có diện tích hồ lớn hơn bất kỳ quốc gia nào, với hơn 560 hồ rộng hơn 100km2. Những hồ lớn nhất Canada là Superior (hồ Thượng) với diện tích hơn 82.000km2 và hồ Huron với khoảng 59.600km2. Hai hồ này nằm ở biên giới giữa Canada và Mỹ. Hồ lớn nhất nằm hoàn toàn trong lãnh thổ Canada là Gấu Lớn với khoảng 31.000km2. Tin cùng chuyên mục Tin mới"
+    }
+   ]
+  },
+  {
+   "id": "defe96ddc0d3",
+   "order": 3,
+   "slug": "bi-an-keo-dai-hang-tram-nam-mai-chua-duoc-giai-dap-cua-thieu",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Bí ẩn kéo dài hàng trăm năm mãi chưa được giải đáp của Thiếu Lâm Tự",
+   "sapo": "Nổi tiếng qua các tác phẩm võ hiệp của Kim Dung và có sức ảnh hưởng lớn trong giới võ thuật Trung Quốc, Nam Thiếu Lâm đến nay vẫn là một bí ẩn lịch sử chưa được giải đáp, ngay cả với những cao tăng của Thiếu Lâm Tự.",
+   "author": "HUY ĐĂNG",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/bi-an-keo-dai-hang-tram-nam-mai-chua-duoc-giai-dap-cua-thieu-lam-tu-100261128224903005.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 1121,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/defe96ddc0d3-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Từ ngày 11 đến 16-11, thành phố Tuyền Châu (tỉnh Phúc Kiến, Trung Quốc) tổ chức Giải võ thuật Nam Thiếu Lâm 2026."
+    },
+    {
+     "t": "p",
+     "text": "Theo Phúc Kiến Nhật Báo , sự kiện thu hút hơn 1.000 võ sĩ đến từ hơn 20 quốc gia và vùng lãnh thổ, cho thấy sức lan tỏa mạnh mẽ của thương hiệu võ thuật này trên thế giới."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, đằng sau danh tiếng của Nam Thiếu Lâm là hàng loạt câu hỏi chưa có lời giải về \"phiên bản phía Nam của Thiếu Lâm Tự\": từ địa điểm của ngôi chùa nguyên thủy , thời điểm thành lập, mối quan hệ thực sự với Thiếu Lâm Tự ở Tung Sơn (tỉnh Hà Nam)."
+    },
+    {
+     "t": "h",
+     "text": "Bí ẩn từ những truyền thuyết liên quan Thiếu Lâm Tự"
+    },
+    {
+     "t": "p",
+     "text": "Được xây dựng năm 495 dưới thời Bắc Ngụy, Thiếu Lâm Tự ở Tung Sơn có lịch sử hơn 1.500 năm. Đây chính là ngôi chùa Thiếu Lâm trứ danh cả thế giới biết đến."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, nguồn gốc Nam Thiếu Lâm lại được lưu truyền qua nhiều phiên bản khác nhau, từ lời kể truyền miệng cho đến tư liệu lịch sử."
+    },
+    {
+     "t": "p",
+     "text": "Cần biết rằng, ở tỉnh Phúc Kiến có ít nhất 3 ngôi cổ tự đều xưng danh \"Nam Thiếu Lâm\", trải dài qua 3 thành phố lớn là Tuyền Châu, Bồ Đề và Phúc Thanh."
+    },
+    {
+     "t": "p",
+     "text": "Một trong những giả thuyết phổ biến cho rằng dưới thời Đường, các tăng nhân Thiếu Lâm từ Tung Sơn xuống Phúc Kiến truyền bá Phật giáo và võ thuật, lập nên một ngôi chùa ở phương nam."
+    },
+    {
+     "t": "p",
+     "text": "Đến thời Thanh, Nam Thiếu Lâm gắn liền với những câu chuyện về phong trào \"phản Thanh phục Minh\". Theo truyền thuyết của Thiên Địa Hội, ngôi chùa từng bị quan quân triều đình thiêu hủy. Những người sống sót lưu lạc khắp nơi, tiếp tục truyền bá võ công và tham gia các tổ chức chống nhà Thanh."
+    },
+    {
+     "t": "p",
+     "text": "Các câu chuyện này trở thành chất liệu cho nhiều tác phẩm văn học, điện ảnh, nhưng thiếu chứng cứ lịch sử xác thực."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2017, Trần Tiến Quốc, nhà nghiên cứu thuộc Viện Nghiên cứu tôn giáo thế giới của Viện Khoa học xã hội Trung Quốc, công bố một công trình chuyên sâu về Nam Thiếu Lâm trên tạp chí học thuật của Đại học Sư phạm Hoa Đông."
+    },
+    {
+     "t": "p",
+     "text": "Ông chỉ ra rằng ký ức về những ngôi chùa Thiếu Lâm ở Phúc Kiến đã đan xen với các truyền thuyết võ lâm, đặc biệt là những câu chuyện chống giặc biển thời Minh và phản Thanh phục Minh. Qua nhiều thế hệ, ranh giới giữa lịch sử và huyền thoại ngày càng trở nên khó phân định."
+    },
+    {
+     "t": "h",
+     "text": "Ba ngôi chùa cùng nhận là Nam Thiếu Lâm"
+    },
+    {
+     "t": "p",
+     "text": "Từ thập niên 1980, giới sử học và khảo cổ Trung Quốc bước vào cuộc tranh luận gay gắt về vị trí của Nam Thiếu Lâm."
+    },
+    {
+     "t": "p",
+     "text": "Theo nghiên cứu của ông Trần Tiến Quốc, ít nhất 8 địa điểm tại Phúc Kiến từng được đưa ra, trong đó nổi bật nhất là Bồ Điền, Tuyền Châu và Phúc Thanh."
+    },
+    {
+     "t": "p",
+     "text": "Ngày 25-4-1992, chính quyền Bồ Điền tổ chức họp báo tại Đại lễ đường Nhân dân ở Bắc Kinh, công bố kết quả nghiên cứu về di tích Lâm Tuyền Viện. Tân Hoa xã sau đó đưa tin Nam Thiếu Lâm Tự sẽ được tái thiết tại Bồ Điền."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, theo báo Bành Bái Tân Văn (The Paper), những hiện vật khai quật tại đây chỉ ghi danh xưng Lâm Tuyền Viện, không có tên Thiếu Lâm Tự. Điều này khiến kết quả nghiên cứu không đủ sức thuyết phục các bên còn lại."
+    },
+    {
+     "t": "p",
+     "text": "Chỉ một năm sau, Phúc Thanh công bố việc phát hiện di tích một ngôi chùa cổ mang tên Thiếu Lâm Viện."
+    },
+    {
+     "t": "p",
+     "text": "Các cuộc khai quật từ năm 1995 tìm thấy hàng trăm hiện vật, trong đó có đồ gốm và đồ đá khắc tên Thiếu Lâm. Đáng chú ý là một hiện vật bằng đá có minh văn ghi niên đại năm 1110, dưới thời Bắc Tống."
+    },
+    {
+     "t": "p",
+     "text": "Ngày 28-11-1996, Nhân Dân Nhật Báo đưa tin những phát hiện tại Phúc Thanh có khả năng giải đáp nghi án lịch sử về Nam Thiếu Lâm. Năm 2005, chính quyền tỉnh Phúc Kiến đưa di tích này vào danh mục di tích văn hóa được bảo vệ cấp tỉnh."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, Tuyền Châu dựa vào các thư tịch địa phương và truyền thống võ thuật lâu đời để bảo vệ quan điểm của mình. Nơi đây cũng trở thành một trung tâm quảng bá võ thuật Nam Thiếu Lâm ra thế giới."
+    },
+    {
+     "t": "p",
+     "text": "Dù vậy, việc chứng minh sự tồn tại của một ngôi chùa cổ mang tên Thiếu Lâm vẫn khác với việc xác định đó là cái nôi của võ phái Nam Thiếu Lâm trong truyền thuyết."
+    },
+    {
+     "t": "h",
+     "text": "Ngay cả Thiếu Lâm Tự cũng không có lời giải"
+    },
+    {
+     "t": "p",
+     "text": "Tháng 4-2007, phương trượng Thiếu Lâm Tự Tung Sơn khi đó là Thích Vĩnh Tín gây chú ý khi lên tiếng về cuộc tranh luận."
+    },
+    {
+     "t": "p",
+     "text": "\"Trong tất cả điển tịch của Thiếu Lâm Tự chúng tôi, tôi chưa từng nhìn thấy danh xưng Nam Thiếu Lâm\", ông nói."
+    },
+    {
+     "t": "p",
+     "text": "Những bất đồng thậm chí còn dẫn đến tranh chấp pháp lý. Theo báo Bành Bái - Thiếu Lâm Tự Tung Sơn từng phản đối việc đăng ký nhãn hiệu Nam Thiếu Lâm của ngôi chùa tại Phúc Thanh, sau đó khởi kiện nhưng không thành công."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2022, Ủy ban Thẩm định và xét xử nhãn hiệu, trực thuộc Tổng cục Quản lý công thương nhà nước Trung Quốc cho rằng công chúng có thể phân biệt hai thương hiệu dựa trên sự khác biệt về lịch sử và nguồn gốc văn hóa. Nhưng kết luận này cũng không giải quyết được câu hỏi về tính chính thống của Nam Thiếu Lâm."
+    },
+    {
+     "t": "p",
+     "text": "Theo ông Trần Tiến Quốc, cuộc tranh luận còn gắn với lợi ích phát triển du lịch và xây dựng thương hiệu văn hóa của các địa phương. Việc cố gắng xác định một Nam Thiếu Lâm duy nhất có thể khiến giới nghiên cứu bỏ qua khả năng từng tồn tại nhiều ngôi chùa mang tên Thiếu Lâm tại Phúc Kiến."
+    },
+    {
+     "t": "p",
+     "text": "Ngày nay, cả Bồ Điền, Tuyền Châu và Phúc Thanh đều có những ngôi chùa mang danh Nam Thiếu Lâm, được chính quyền địa phương hỗ trợ bảo tồn và phát triển."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng sau hàng trăm năm lưu truyền trong dân gian và hàng chục năm nghiên cứu, tranh luận, giới sử học Trung Quốc vẫn chưa đạt được sự đồng thuận về nguồn gốc thực sự của Nam Thiếu Lâm."
+    }
+   ]
+  },
+  {
+   "id": "a5047ab2dc9f",
+   "order": 4,
+   "slug": "tuyet-pham-ghi-ban-khong-can-cham-bong-cua-olmo",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Tuyệt phẩm ghi bàn không cần chạm bóng của Olmo",
+   "sapo": "Tây Ban Nha Dani Olmo tạo ra khoảnh khắc thiên tài khi bỏ bóng qua hai chân, đánh lừa thủ môn Deportivo La Coruna, giúp Lamine Yamal ghi bàn mở tỷ số cho Barca.",
+   "author": "Hoàng An",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/tuyet-pham-ghi-ban-khong-can-cham-bong-cua-olmo-5150426.html",
+   "published": "2026-11-30T03:10:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 692,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/a5047ab2dc9f-lead.jpg",
+     "caption": "",
+     "w": 540,
+     "h": 303
+    },
+    {
+     "src": "img/2026-12-01/a5047ab2dc9f-0.jpg",
+     "caption": "\"Bàn thắng\" của Olmo.",
+     "w": 1080,
+     "h": 746
+    },
+    {
+     "src": "img/2026-12-01/a5047ab2dc9f-1.jpg",
+     "caption": "Tiền vệ Dani Olmo của Barca ra hiệu trong trận đấu với Sabah FC ở vòng phân hạng Champions League tại Baku, Azerbaijan, ngày 25/11/2026. Ảnh: AP",
+     "w": 1020,
+     "h": 680
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Tây Ban Nha Dani Olmo tạo ra khoảnh khắc thiên tài khi bỏ bóng qua hai chân, đánh lừa thủ môn Deportivo La Coruna, giúp Lamine Yamal ghi bàn mở tỷ số cho Barca."
+    },
+    {
+     "t": "p",
+     "text": "Bóng đá không thiếu những pha xử lý kỹ thuật, những cú sút đẹp mắt hay đường chuyền mang tính quyết định. Nhưng đôi khi, một cầu thủ có thể tạo ra bàn thắng mà không cần chạm vào bóng. Dani Olmo làm được điều đó trong trận Barca thắng Deportivo La Coruna 5-1 ở vòng 14 La Liga ngày 29/11."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Phút thứ hai trên sân Abanca-Riazor, Pedri khởi xướng đợt tấn công trước khi bóng đến chân Lamine Yamal bên cánh phải. Tiền đạo 19 tuổi đưa bóng vào cấm địa, hướng đến vị trí của Olmo đang băng xuống. Thay vì khống chế hoặc dứt điểm, tiền vệ Tây Ban Nha chủ động mở hai chân, thực hiện động tác giả như thể chuẩn bị can thiệp, rồi để bóng lăn qua."
+    },
+    {
+     "t": "p",
+     "text": "Quả bóng tiếp tục đi theo quỹ đạo ban đầu, xuyên qua hàng phòng ngự Deportivo và hướng thẳng về góc xa. Thủ môn Leo Roman đã chuẩn bị cho một pha chạm bóng của Olmo nên bị bất ngờ trước tình huống diễn ra. Anh không kịp điều chỉnh khi bóng lăn qua vạch vôi, còn Yamal lập tức ăn mừng bàn thắng."
+    },
+    {
+     "t": "p",
+     "text": "Trên bảng tỷ số, Yamal là người ghi bàn. Nhưng người tạo ra khác biệt lớn nhất trong pha bóng ấy lại là Olmo . Nếu tiền vệ 28 tuổi chạm bóng, dù chỉ để khống chế hay dứt điểm, thủ môn Deportivo có thể chủ động phản ứng. Chính động tác bỏ bóng đã khiến Roman mất phương hướng, đồng thời biến một đường chọc khe vào cấm địa thành bàn thắng."
+    },
+    {
+     "t": "p",
+     "text": "Báo Tây Ban Nha AS đặc biệt ấn tượng với pha bóng này. Tờ báo nhận xét Olmo tạo ra bàn thắng hay nhất La Liga từ đầu mùa mà không cần chạm bóng. Dù không được ghi nhận là người ghi bàn hay kiến tạo, tiền vệ 28 tuổi xứng đáng được quy công cho toàn bộ bàn thắng của Yamal ."
+    },
+    {
+     "t": "p",
+     "text": "Olmo phải đọc được ý đồ của Yamal, nhận biết vị trí của đối phương và phán đoán quỹ đạo bóng đủ chính xác để quyết định không can thiệp. Anh cũng phải tính toán thời điểm thực hiện động tác giả sao cho Roman tin rằng anh sẽ chạm bóng. Tất cả diễn ra trong tích tắc, khi các cầu thủ còn lại chưa kịp nhận ra điều gì vừa xảy ra."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, LM Neuquen đề cao sự kết hợp tốc độ và độ chính xác đáng kinh ngạc trong pha xử lý chớp nhoáng."
+    },
+    {
+     "t": "p",
+     "text": "Nogomania cũng gọi pha xử lý của Olmo là khoảnh khắc thiên tài. Trang tin này đánh giá tiền vệ Tây Ban Nha thể hiện trí thông minh bóng đá vượt trội khi thực hiện động tác giả ngay trước hàng thủ Deportivo, khiến cả hậu vệ lẫn thủ môn chủ nhà bị đánh lừa."
+    },
+    {
+     "t": "p",
+     "text": "Trên mạng xã hội X , @ MagicalXavi thốt lên: \"Olmo thiên tài, Chúa ơi\"."
+    },
+    {
+     "t": "p",
+     "text": "@ Dakbluv viết: \"Bàn thắng điên rồ của Lamine Yamal. Một pha xử lý kỳ diệu của Dani Olmo\"."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, @ barca_supremacy cho rằng không tiền vệ tấn công nào trên thế giới có được trí thông minh bóng đá ở đẳng cấp như Olmo, đồng thời nhận xét ngay cả Yamal cũng bất ngờ trước pha xử lý của đồng đội."
+    },
+    {
+     "t": "p",
+     "text": "@ sportmilvolts thậm chí gọi đây là bàn thắng thông minh nhất mà họ từng chứng kiến."
+    },
+    {
+     "t": "p",
+     "text": "Còn @ BarcaTimes chỉ dùng hai từ \"chuyển động kỳ diệu\" để mô tả cách Olmo bỏ bóng."
+    },
+    {
+     "t": "p",
+     "text": "Olmo chơi 57 phút ở trận này, trước khi rời sân nhường chỗ cho Gavi. Sau khi góp công lớn vào bàn thắng của Yamal, anh còn đánh đầu nâng tỷ số lên 2-1. Sang hiệp hai, Raphinha lập hat-trick, giúp Barca thắng đậm Deportivo và nâng cách biệt với Real Madrid lên 6 điểm."
+    }
+   ]
+  },
+  {
+   "id": "44395690d69e",
+   "order": 5,
+   "slug": "cap-song-sinh-viet-kieu-giup-tp-hcm-vo-dich-bong-ro-dai-hoi",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Cặp song sinh Việt kiều giúp TP HCM vô địch bóng rổ Đại hội",
+   "sapo": "TP HCM Cặp song sinh Việt kiều Trương Thảo My và Trương Thảo Vy toả sáng giúp đội bóng rổ TP HCM giành HC vàng nữ Đại hội Thể thao toàn quốc 2026.",
+   "author": "Đức Đồng",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/cap-song-sinh-viet-kieu-giup-tp-hcm-vo-dich-bong-ro-dai-hoi-5150741.html",
+   "published": "2026-11-30T14:49:34+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 854,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/44395690d69e-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-0.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-1.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-2.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 750
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-3.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 723
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-4.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 803
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-5.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 829
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-6.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 728
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-7.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 703
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-8.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 757
+    },
+    {
+     "src": "img/2026-12-01/44395690d69e-9.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 762
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Cặp song sinh Việt kiều giúp TP HCM vô địch bóng rổ Đại hội"
+    },
+    {
+     "t": "p",
+     "text": "TP HCM Cặp song sinh Việt kiều Trương Thảo My và Trương Thảo Vy toả sáng giúp đội bóng rổ TP HCM giành HC vàng nữ Đại hội Thể thao toàn quốc 2026."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Tối 30/11, nhà thi đấu Lãnh Binh Thăng chật kín khán giả đến theo dõi hai nội dung chung kết nam, nữ môn bóng rổ Đại hội Thể thao Toàn quốc 2026."
+    },
+    {
+     "t": "p",
+     "text": "Do cả hai đội nam, nữ TP HCM đều vào chung kết, khán giả đến nhà thi đấu sớm, nhiều người không có chỗ ngồi phải leo trèo và đứng ở các lối đi."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Tối 30/11, nhà thi đấu Lãnh Binh Thăng chật kín khán giả đến theo dõi hai nội dung chung kết nam, nữ môn bóng rổ Đại hội Thể thao Toàn quốc 2026."
+    },
+    {
+     "t": "p",
+     "text": "Do cả hai đội nam, nữ TP HCM đều vào chung kết, khán giả đến nhà thi đấu sớm, nhiều người không có chỗ ngồi phải leo trèo và đứng ở các lối đi."
+    },
+    {
+     "t": "p",
+     "text": "Tối 30/11, nhà thi đấu Lãnh Binh Thăng chật kín khán giả đến theo dõi hai nội dung chung kết nam, nữ môn bóng rổ Đại hội Thể thao Toàn quốc 2026."
+    },
+    {
+     "t": "p",
+     "text": "Do cả hai đội nam, nữ TP HCM đều vào chung kết, khán giả đến nhà thi đấu sớm, nhiều người không có chỗ ngồi phải leo trèo và đứng ở các lối đi."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Đội nữ TP HCM gia tăng sức mạnh đáng kể khi có chị em song sinh Thảo My (14) và Thảo Vy (11). Hai cầu thủ Việt kiều Mỹ liên tục toả sáng ở vòng loại và bán kết để đưa đội nhà vào chung kết."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Đối thủ của nữ TP HCM ở chung kết là Hà Nội với nhiều tuyển thủ quốc gia."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, Thảo My và Thảo Vy vẫn chứng tỏ được đẳng cấp khi ghi liền hai pha bóng đầu mang về 6 điểm, làm bùng nổ nhà nhà thi đấu."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Đối thủ của nữ TP HCM ở chung kết là Hà Nội với nhiều tuyển thủ quốc gia."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, Thảo My và Thảo Vy vẫn chứng tỏ được đẳng cấp khi ghi liền hai pha bóng đầu mang về 6 điểm, làm bùng nổ nhà nhà thi đấu."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Ngoài khả năng ném xa, Thảo My và Thảo My còn chơi càn lướt, liên tiếp úp rổ để mang về lợi thế cho TP HCM."
+    },
+    {
+     "t": "p",
+     "text": "Sau hai hiệp đầu, TP HCM vươn lên dẫn 46-38."
+    },
+    {
+     "t": "p",
+     "text": "Ngoài khả năng ném xa, Thảo My và Thảo My còn chơi càn lướt, liên tiếp úp rổ để mang về lợi thế cho TP HCM."
+    },
+    {
+     "t": "p",
+     "text": "Sau hai hiệp đầu, TP HCM vươn lên dẫn 46-38."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "p",
+     "text": "Trong hiệp 3, Hà Nội chơi bùng nổ để thu hẹp khoảng cách có lúc xuống còn 6 điểm. Nhưng TP HCM củng cố đội hình, với Thảo My và Thảo Vy phòng thủ tốt để tạo khoảng cách an toàn."
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "p",
+     "text": "Cặp song sinh ngoài khả năng phòng ngự tốt còn có thể lực sung mãn và ghi điểm vào cuối trận để giúp TP HCM thắng chung cuộc 86-64."
+    },
+    {
+     "t": "p",
+     "text": "Cả hai cùng ghi được 21 điểm, gần bằng nửa số điểm của TP HCM."
+    },
+    {
+     "t": "p",
+     "text": "Cặp song sinh ngoài khả năng phòng ngự tốt còn có thể lực sung mãn và ghi điểm vào cuối trận để giúp TP HCM thắng chung cuộc 86-64."
+    },
+    {
+     "t": "p",
+     "text": "Cả hai cùng ghi được 21 điểm, gần bằng nửa số điểm của TP HCM."
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "p",
+     "text": "Một ngôi sao khác của TP HCM là tuyển thủ quốc gia Nguyễn Thị Tiểu Duy chơi bùng nổ, trở thành máy bắn điểm nhiều nhất với 21 để góp công vào thắng lợi."
+    },
+    {
+     "t": "img",
+     "i": 10
+    },
+    {
+     "t": "p",
+     "text": "Thảo My và Thảo Vy chia vui cùng một em nhỏ - con của thành viên trong đội TP HCM."
+    },
+    {
+     "t": "p",
+     "text": "Bộ đôi song sinh ngày 10/7/2001 tại Houston, Texas, Mỹ, có bố mẹ là người Việt Nam. Họ chơi bóng rổ từ lúc 5 tuổi từng giúp tuyển Việt Nam giành HC bạc bóng rổ 3x3 nữ SEA Games 31 năm 2022."
+    },
+    {
+     "t": "p",
+     "text": "Đến SEA Games 32 năm 2023 tại Campuchia, bộ đội cùng tuyển Việt Nam giành HC vàng 3x3 nữ."
+    },
+    {
+     "t": "p",
+     "text": "Cả hai từng thi đấu cho Đại học Gonzaga tại NCAA Division I (Mỹ). Năm 2025, Thảo My thi đấu tại Trung Quốc, còn Thảo Vy chơi tại Hy Lạp rồi Mông Cổ."
+    },
+    {
+     "t": "p",
+     "text": "Thảo My và Thảo Vy chia vui cùng một em nhỏ - con của thành viên trong đội TP HCM."
+    },
+    {
+     "t": "p",
+     "text": "Bộ đôi song sinh ngày 10/7/2001 tại Houston, Texas, Mỹ, có bố mẹ là người Việt Nam. Họ chơi bóng rổ từ lúc 5 tuổi từng giúp tuyển Việt Nam giành HC bạc bóng rổ 3x3 nữ SEA Games 31 năm 2022."
+    },
+    {
+     "t": "p",
+     "text": "Đến SEA Games 32 năm 2023 tại Campuchia, bộ đội cùng tuyển Việt Nam giành HC vàng 3x3 nữ."
+    },
+    {
+     "t": "p",
+     "text": "Cả hai từng thi đấu cho Đại học Gonzaga tại NCAA Division I (Mỹ). Năm 2025, Thảo My thi đấu tại Trung Quốc, còn Thảo Vy chơi tại Hy Lạp rồi Mông Cổ."
+    }
+   ]
+  },
+  {
+   "id": "40adc6d6fb0e",
+   "order": 6,
+   "slug": "cung-thu-loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-qu",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Cung thủ Lộc Thị Đào bùng nổ ở Đại hội Thể thao toàn quốc: Quyết giành HCV SEA Games 34",
+   "sapo": "Lộc Thị Đào có kỳ Đại hội Thể thao toàn quốc thành công nhất sự nghiệp với 4 HCV, 2 HCB và 1 kỷ lục đại hội. Đó là màn trở lại đầy bản lĩnh của nữ cung thủ, tạo đà vững chắc trước SEA Games 34.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/loc-thi-dao-bung-no-o-dai-hoi-the-thao-toan-quoc-quyet-gianh-hcv-sea-games-1852611301846512.htm",
+   "published": "2026-11-30T11:50:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 619,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/40adc6d6fb0e-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/40adc6d6fb0e-0.jpg",
+     "caption": "Kỳ đại hội rực rỡ của Lộc Thị Đào",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-01/40adc6d6fb0e-1.jpg",
+     "caption": "Lộc Thị Đào thi đấu không như ý ở SEA Games 33",
+     "w": 1280,
+     "h": 1064
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Đằng sau những tấm huy chương"
+    },
+    {
+     "t": "p",
+     "text": "Tại Đại hội Thể thao toàn quốc 2026 , Lộc Thị Đào giành HCV ở 4 nội dung: 70 m x 2 (còn gọi là nội dung toàn năng), 60 m, đấu loại trực tiếp và đồng đội nữ. Ở nội dung 60 m, cô còn phá kỷ lục đại hội. Cô có thêm 2 HCB ở nội dung 50 m và đồng đội hỗn hợp nam nữ."
+    },
+    {
+     "t": "p",
+     "text": "\"Đây là kỳ đại hội thành công nhất với tôi, vì đại hội 2022 tôi chỉ có 3 HCV thôi\", Lộc Thị Đào chia sẻ với PV Thanh Niên . Chữ \"chỉ\" ấy cho thấy cô đặt mục tiêu cao đến mức nào."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nữ cung thủ cũng không quên những người đứng phía sau thành công của mình. \"Tôi rất vui và hạnh phúc khi đạt kết quả tốt ở đại hội lần này. Đằng sau những tấm huy chương là một hành trình dài, là vất vả, mồ hôi, công sức… là sự cố gắng chăm lo việc nhà và con cái của chồng tôi để tôi yên tâm tập luyện, là sự hỗ trợ tuyệt vời của 2 bên nội ngoại. Thành công này là của đại gia đình, của tất cả những người đã luôn ủng hộ và đồng hành với tôi\", cô chia sẻ."
+    },
+    {
+     "t": "h",
+     "text": "Quyết tâm của Lộc Thị Đào"
+    },
+    {
+     "t": "p",
+     "text": "Tại SEA Games 33 ở Thái Lan, bắn cung Việt Nam không có HCV nào. Nhìn lại, Lộc Thị Đào không đổ lỗi cho khâu chuẩn bị mà chỉ ra đúng điểm khắc nghiệt nhất của môn thể thao này."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi nghĩ bản thân đã chuẩn bị khá tốt ở SEA Games vừa rồi, nhưng bắn cung, bắn súng là vậy. Chỉ trong tích tắc phát ra tên mà tâm lý có phần mất tập trung là coi như thất bại\", cô nói."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Tại SEA Games 30, Lộc Thị Đào đã làm nên lịch sử cho bắn cung Việt Nam. Chỉ trong vài tiếng đồng hồ, từ sáng đến đầu giờ chiều 8.12.2019, cô liên tiếp giành 3 HCV, đều ở nội dung cung 1 dây. Cô vô địch đồng đội nữ sau khi thắng Myanmar 6-2 ở chung kết, rồi giành tiếp HCV đôi nam nữ cùng Nguyễn Hoàng Phi Vũ và HCV cá nhân nữ. Cả 3 tấm HCV của bắn cung VN ở kỳ SEA Games đó đều mang dấu ấn của Lộc Thị Đào. Khi ấy cô 26 tuổi, đã có 11 năm theo nghiệp cung và đang dự kỳ SEA Games thứ 4 trong sự nghiệp. Ban huấn luyện đánh giá cao bản lĩnh của cô khi giữ được sự tập trung qua 3 trận chung kết trong cùng một ngày."
+    },
+    {
+     "t": "p",
+     "text": "Từ đỉnh cao đó, sau một thời gian dài vắng bóng ở SEA Games, Lộc Thị Đào trở lại với không ít áp lực. Nhưng nữ cung thủ chọn cách biến thất bại thành bài học: \"Mỗi lần thất bại, tôi thấy bản thân mình cứng cỏi hơn và rút kinh nghiệm cho những lần sau\"."
+    },
+    {
+     "t": "p",
+     "text": "4 tấm HCV ở đại hội là minh chứng rõ nhất cho tinh thần đó. \"Về trình độ, tôi thấy bản thân ngày càng có thêm kinh nghiệm, kỹ thuật cũng ngày càng hoàn thiện, vì vậy điểm số cũng cao hơn cách đây 2 năm khá đáng kể. Điều đó giúp tôi cảm thấy thật sự tự tin\", cô khẳng định."
+    },
+    {
+     "t": "p",
+     "text": "SEA Games 34 sẽ diễn ra ở Malaysia vào năm sau. Với phong độ đang lên, sự tự tin từ đại hội và bài học tâm lý từ Thái Lan, Lộc Thị Đào sẵn sàng cho mục tiêu mới: chinh phục HCV đại hội Đông Nam Á."
+    }
+   ]
+  },
+  {
+   "id": "a45f7318bde9",
+   "order": 7,
+   "slug": "ma-dong-manh-phon-due-vua-co-tuong-moi-cua-trung-quoc",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "'Ma Đồng' Mạnh Phồn Duệ - Vua cờ tướng mới của Trung Quốc",
+   "sapo": "Trung Quốc Mạnh Phồn Duệ đánh bại nhà vô địch năm 2025 Vương Vũ Bác để lần đầu đăng quang giải cờ tướng cá nhân toàn quốc ở tuổi 18.",
+   "author": "Xuân Bình",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/ma-dong-manh-phon-due-vua-co-tuong-moi-cua-trung-quoc-5150579.html",
+   "published": "2026-11-30T07:56:21+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1486,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/a45f7318bde9-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-01/a45f7318bde9-0.jpg",
+     "caption": "Mạnh Phồn Duệ nhận Cup vô địch cờ tướng cá nhân Trung Quốc 2026.",
+     "w": 1020,
+     "h": 612
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Trung Quốc Mạnh Phồn Duệ đánh bại nhà vô địch năm 2025 Vương Vũ Bác để lần đầu đăng quang giải cờ tướng cá nhân toàn quốc ở tuổi 18."
+    },
+    {
+     "t": "p",
+     "text": "Ngày 28/11, Mạnh Phồn Duệ vượt qua Vương Vũ Bác trong trận chung kết giải vô địch cờ tướng cá nhân toàn quốc lần thứ 58, tại Trường Xuân, tỉnh Cát Lâm. Kỳ thủ sinh năm 2008 thắng một, hòa một ở loạt cờ nhanh sau khi hai người hòa nhau với tỷ số một thắng, một thua ở hai ván cờ tiêu chuẩn. Đây là chức vô địch cá nhân toàn quốc đầu tiên trong sự nghiệp của Phồn Duệ, giúp anh trở thành Vua cờ tướng thứ hai của Trung Quốc thời hậu Vương Thiên Nhất , sau chính Vũ Bác."
+    },
+    {
+     "t": "p",
+     "text": "Trận chung kết là cuộc đối đầu giữa hai kỳ thủ thuộc thế hệ mới. Vũ Bác bước vào giải với tư cách đương kim vô địch, sau khi đăng quang năm 2025 và hướng tới danh hiệu thứ hai liên tiếp. Nhưng Phồn Duệ đã ngăn đối thủ bảo vệ ngôi vương bằng màn ngược dòng bản lĩnh."
+    },
+    {
+     "t": "p",
+     "text": "Ở ván cờ tiêu chuẩn đầu tiên, Mạnh Phồn Duệ cầm quân đen và thất bại sau khi Vũ Bác tận dụng ưu thế ở trung cuộc. Một phương án triển khai mã của đối thủ khiến Phồn Duệ phải đổi xe lấy hai quân nhẹ để giảm sức ép. Sau loạt đổi quân, Vũ Bác giữ được xe trong khi Phồn Duệ không còn xe, tạo lợi thế đáng kể ở tàn cuộc."
+    },
+    {
+     "t": "p",
+     "text": "Bị dẫn trước, kỳ thủ 18 tuổi buộc phải thắng ở ván thứ hai để kéo trận chung kết vào loạt đấu phụ. Anh thi đấu chủ động hơn, kiên trì tìm cơ hội phản công và cuối cùng thắng trong thế hơn quân, sát tướng. Hai người hòa một thắng, một thua sau hai ván cờ tiêu chuẩn, phải phân định ngôi vô địch bằng cờ nhanh."
+    },
+    {
+     "t": "p",
+     "text": "Phồn Duệ tiếp tục thể hiện bản lĩnh ở loạt đấu phụ. Anh thắng ván đầu tiên với bố cục pháo đầu công Bình Phong Mã, trước khi chủ động đưa ván thứ hai về thế trận quen thuộc và giữ hòa thành công."
+    },
+    {
+     "t": "p",
+     "text": "Sau trận, Phồn Duệ thừa nhận trải qua nhiều cảm xúc đan xen. Anh rất căng thẳng ở ván cờ tiêu chuẩn đầu tiên, khiến những nước đi không đạt chất lượng như mong muốn. Tuy nhiên, thất bại ấy lại giúp anh giải tỏa áp lực, thi đấu thoải mái hơn trong ván tiếp theo."
+    },
+    {
+     "t": "p",
+     "text": "Bước vào loạt cờ nhanh, Phồn Duệ căng thẳng đến mức liên tục đặt tay lên ngực. Sau khi thắng ván đầu, anh tiếp tục phải đối mặt với áp lực ở ván quyết định. Việc được chơi trong một bố cục khai cuộc quen thuộc giúp kỳ thủ trẻ tự tin hơn, trước khi giữ hòa để hoàn tất chiến thắng."
+    },
+    {
+     "t": "p",
+     "text": "Phồn Duệ gọi chức vô địch này là cột mốc quan trọng trong sự nghiệp. Anh cảm ơn gia đình, HLV Diêm Văn Thanh, các thầy cô, đồng đội và người hâm mộ đã đồng hành trong suốt hành trình. Kỳ thủ 18 tuổi cũng cho biết sẽ tiếp tục nỗ lực, hướng tới những kết quả tốt hơn ở các giải đấu tiếp theo."
+    },
+    {
+     "t": "p",
+     "text": "Để vào chung kết, Phồn Duệ đã vượt qua hai đối thủ đáng gờm là Tào Nham Lỗi và Trình Vũ Đông ở vòng loại trực tiếp. Đây lần lượt là nhà vô địch hai kỳ Ngũ Dương Bôi gần nhất. Việc đánh bại cả hai trước khi hạ đương kim vô địch Vũ Bác giúp danh hiệu của \"Ma Đồng\" thêm thuyết phục."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Chức vô địch cũng nối dài hành trình trưởng thành của kỳ thủ được mệnh danh \"Ma Đồng\". Phồn Duệ sinh năm 2008 tại Tần Hoàng Đảo, tỉnh Hà Bắc. Anh bắt đầu tiếp xúc với cờ tướng khi mới 4, 5 tuổi, dưới ảnh hưởng của ông nội và bố, những người đều yêu thích môn thể thao trí tuệ này."
+    },
+    {
+     "t": "p",
+     "text": "Theo một bài phỏng vấn trên Dương Thành Vãn Báo , chỉ sau khoảng nửa năm học chơi, Phồn Duệ đã có thể đánh bại ông nội, người có 50 năm kinh nghiệm. Gia đình sau đó đưa anh đến một CLB cờ tướng ở Tần Hoàng Đảo để học bài bản. Năm 2016, khi Phồn Duệ 8 tuổi, HLV Uông Dĩnh Khâm của đội Hà Bắc giới thiệu anh với HLV Diêm Văn Thanh. Nhận thấy tiềm năng của cậu bé, Diêm quyết định đưa anh vào đội để đào tạo lâu dài."
+    },
+    {
+     "t": "p",
+     "text": "Diêm không áp dụng cách huấn luyện thông thường dành cho trẻ em. Thay vì giới hạn Phồn Duệ trong những bài khai cuộc đơn giản, ông tập trung dạy nền tảng và nguyên lý cốt lõi, theo tiêu chuẩn dành cho kỳ thủ trình độ cao. HLV Hà Bắc tin rằng tài năng của học trò cần được phát triển bằng cách phù hợp, thay vì bị bó buộc trong những khuôn mẫu cố định."
+    },
+    {
+     "t": "p",
+     "text": "Sự lựa chọn ấy sớm mang lại kết quả. Năm tám tuổi, Phồn Duệ đoạt HC bạc giải trẻ toàn quốc ở nhóm tuổi dưới 10. Một năm sau, anh vô địch nhóm dưới 12 tuổi, trước khi tiếp tục đăng quang nhóm dưới 14 tuổi ở tuổi 11."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2018, khi mới 10 tuổi, Phồn Duệ gây tiếng vang tại giải mời đại sư Bảo Bảo Bôi. Anh được chấp hai nước tiên nhưng vẫn liên tiếp đánh bại những tên tuổi từng vô địch quốc gia như Liễu Đại Hoa và Vu Ấu Hoa. Những chiến thắng trước các cao thủ trưởng thành giúp anh có biệt danh \"Ma Đồng\", hàm ý một thần đồng có sức mạnh và sự tinh quái vượt xa tuổi tác."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2022, Phồn Duệ đại diện liên quân Bắc Kinh - Hà Bắc thi đấu tại giải đồng đội quốc gia. Ngay vòng đầu, anh đánh bại Trịnh Duy Đồng, nhà vô địch thế giới và một trong những kỳ thủ hàng đầu Trung Quốc. Kết thúc vòng đấu thường, Phồn Duệ đạt 17 thắng, năm thua, đứng thứ sáu trên bảng điểm cá nhân."
+    },
+    {
+     "t": "p",
+     "text": "Một năm sau, anh giành HC vàng nội dung cá nhân nam trẻ tại Đại hội Thể thao Trí tuệ toàn quốc lần thứ năm, đồng thời vô địch cá nhân trẻ tại giải châu Á. Tại giải vô địch cá nhân toàn quốc năm 2023, Phồn Duệ xếp thứ năm, thành tích tốt nhất của anh ở thời điểm đó."
+    },
+    {
+     "t": "p",
+     "text": "Dù tiến bộ nhanh, kỳ thủ trẻ từng gặp khó khăn trong việc kiểm soát tâm lý. Tại Đại hội Thể thao Trí tuệ toàn quốc năm 2023, khi mới 15 tuổi, Phồn Duệ được kỳ vọng mang về HC vàng cho đoàn Hà Bắc. Áp lực phải vô địch khiến anh không thể thi đấu hoàn toàn thoải mái, dù khởi đầu bằng năm chiến thắng liên tiếp."
+    },
+    {
+     "t": "p",
+     "text": "Ở những vòng cuối, Phồn Duệ liên tiếp hòa, trong đó có ván đấu căng thẳng với Cố Bác Văn của đội Thượng Hải. Anh từng tính thiếu một biến ở trung cuộc và chỉ thoát thua nhờ đối thủ cũng bỏ lỡ cơ hội. Đến vòng cuối, dù chỉ cần thắng để chắc chắn đăng quang, Phồn Duệ vẫn hòa. Anh cuối cùng đoạt HC vàng nhờ chỉ số phụ, hơn hai đối thủ cạnh tranh đúng hai điểm đối thủ."
+    },
+    {
+     "t": "p",
+     "text": "Sau giải, Phồn Duệ thừa nhận bản thân đã quá đặt nặng kết quả và chưa thể phát huy hết khả năng. HLV Diêm Văn Thanh cũng cho rằng học trò cần trải qua những thử thách như vậy để trưởng thành. Bài học giữ tâm lý bình thản sau đó trở thành một phần quan trọng trong quá trình phát triển của kỳ thủ trẻ."
+    },
+    {
+     "t": "p",
+     "text": "Chức vô địch ngày 28/11 còn tạo nên mối liên hệ đặc biệt với lịch sử cờ tướng Trung Quốc. Năm 1993, Hứa Ngân Xuyên cũng lần đầu vô địch giải cá nhân toàn quốc ở tuổi 18, sau khi đánh bại Diêm Văn Thanh ở vòng cuối. Ba mươi ba năm sau, Phồn Duệ lặp lại cột mốc ấy ở cùng độ tuổi. Chính Diêm Văn Thanh, người từng thất bại trước Hứa Ngân Xuyên năm đó, hiện là thầy của Phồn Duệ."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi Phồn Duệ mở ra chương mới ở nội dung nam, giải đấu năm nay cũng chứng kiến một cột mốc lớn của cờ tướng nữ. Đường Đan đánh bại Vương Văn Quân trong trận chung kết để lần thứ 11 vô địch giải cá nhân toàn quốc. Kỳ thủ được mệnh danh \"Siêu cấp Đan\" tiếp tục củng cố vị thế số một lịch sử cờ tướng nữ Trung Quốc."
+    }
+   ]
+  },
+  {
+   "id": "a7090d497dfc",
+   "order": 8,
+   "slug": "ngoi-sao-la-liga-ngan-dong-doi-ghi-ban-vi-thuong-doi-thu",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Ngôi sao La Liga ngăn đồng đội ghi bàn vì thương đối thủ",
+   "sapo": "Tây Ban Nha Tiền đạo Iago Aspas được vinh danh vì yêu cầu đồng đội Celta Vigo ngừng tấn công, sau khi Valencia mất thủ môn và phải đưa một tiền vệ vào bắt gôn trong trận đấu tại La Liga.",
+   "author": "Hồng Duy",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/ngoi-sao-la-liga-ngan-dong-doi-ghi-ban-vi-thuong-doi-thu-5146078.html",
+   "published": "2026-11-30T05:20:32+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 716,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/a7090d497dfc-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-01/a7090d497dfc-0.jpg",
+     "caption": "Aspas ra hiệu cho các đồng đội ngừng tấn công Valencia.",
+     "w": 608,
+     "h": 1080
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Tây Ban Nha Tiền đạo Iago Aspas được vinh danh vì yêu cầu đồng đội Celta Vigo ngừng tấn công, sau khi Valencia mất thủ môn và phải đưa một tiền vệ vào bắt gôn trong trận đấu tại La Liga."
+    },
+    {
+     "t": "p",
+     "text": "Aspas được báo thể thao hàng đầu Tây Ban Nha AS vinh danh với giải Most Positive Player (Cầu thủ có ảnh hưởng tích cực nhất) nhờ hành động trong trận Celta thắng Valencia 4-1 hồi tháng 1/2026."
+    },
+    {
+     "t": "p",
+     "text": "Sự việc diễn ra ở những phút bù giờ trận đấu trên sân Balaidos ngày 3/1. Celta đang dẫn 4-1, còn Valencia rơi vào tình cảnh đặc biệt khó khăn khi thủ môn Julen Agirrezabala chấn thương và không thể tiếp tục thi đấu."
+    },
+    {
+     "t": "p",
+     "text": "Agirrezabala thực tế đã có dấu hiệu đau trước phút 90. Trong tình huống Hugo Alvarez ghi bàn thứ tư cho Celta ở phút bù giờ, thủ môn Valencia gần như đứng bất động, không thể đổ người cản phá."
+    },
+    {
+     "t": "p",
+     "text": "Sau bàn thua, Agirrezabala phải rời sân trong nước mắt. Valencia lúc này đã sử dụng hết quyền thay người, buộc tiền vệ Pepelu mặc áo thủ môn, đeo găng và đứng trong khung thành. Đội khách chỉ còn 10 cầu thủ trên sân."
+    },
+    {
+     "t": "p",
+     "text": "Trước tình cảnh ấy, Aspas quyết định không tận dụng lợi thế để tìm thêm bàn thắng."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Khi các đồng đội trở lại sau màn ăn mừng, đội trưởng Celta liên tục ra hiệu yêu cầu họ giảm nhịp độ và ngừng tấn công. Anh còn trao đổi với ban huấn luyện hai đội, tổ trọng tài và đề nghị trọng tài chính Ricardo de Burgos Bengoetxea kết thúc trận đấu sớm."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, trọng tài cho biết trận đấu phải tiếp tục đến hết thời gian bù giờ theo quy định."
+    },
+    {
+     "t": "p",
+     "text": "Aspas vì thế yêu cầu đồng đội giữ bóng ở phần sân nhà, chuyền qua lại thay vì tổ chức tấn công. Theo Cadena SER , anh chủ động xin bóng rồi hướng dẫn các cầu thủ Celta không đưa bóng qua vạch giữa sân."
+    },
+    {
+     "t": "p",
+     "text": "Celta và Valencia sau đó gần như không còn tranh chấp quyết liệt. Trọng tài thổi còi mãn cuộc khi đồng hồ tiến đến hết tám phút bù giờ, dù trận đấu từng phải tạm dừng để chăm sóc Agirrezabala."
+    },
+    {
+     "t": "p",
+     "text": "Hành động của Aspas gây chú ý trên truyền thông Tây Ban Nha . Nhiều người ca ngợi đội trưởng Celta vì đặt sự tôn trọng đối thủ lên trên cơ hội gia tăng cách biệt."
+    },
+    {
+     "t": "p",
+     "text": "HLV Claudio Giraldez của Celta cũng ủng hộ quyết định này. Ông tiết lộ đã trao đổi với người đồng nghiệp Carlos Corberan bên phía Valencia, bởi không muốn đội khách phải chịu thêm bất lợi khi trận đấu gần như đã an bài. Theo Giraldez, cách xử lý của Celta là điều hợp lý và mang tinh thần thể thao."
+    },
+    {
+     "t": "p",
+     "text": "Nghĩa cử ấy còn đem lại cho Aspas một sự đền đáp đặc biệt. Khi Celta đến làm khách trên sân Mestalla ở mùa giải tiếp theo, tiền đạo 39 tuổi nhận được những tràng pháo tay từ CĐV Valencia lúc khởi động và khi vào sân."
+    },
+    {
+     "t": "p",
+     "text": "Trong cuộc phỏng vấn với AS nhân dịp nhận giải thưởng, Aspas nói anh vẫn nhớ rõ những phút cuối tại Balaidos. \"Tôi nghĩ điều tốt nhất lúc ấy là thể hiện sự cảm thông với họ\", Aspas nói, đồng thời bày tỏ tự hào khi được vinh danh vào mùa giải cuối cùng trong sự nghiệp, coi đó là một kỷ niệm đẹp trước lúc chia tay sân cỏ."
+    },
+    {
+     "t": "p",
+     "text": "Aspas vượt qua hai ứng viên khác để giành giải Most Positive Player. Kike Garcia của Espanyol được đề cử vì tham gia hỗ trợ hồi sức cho một cầu thủ trẻ bị ngừng tim tại trung tâm huấn luyện. Fatouh Kanteh của Sevilla được ghi nhận nhờ dự án hỗ trợ trẻ em có hoàn cảnh khó khăn ở Gambia thông qua bóng đá."
+    },
+    {
+     "t": "p",
+     "text": "Ở tuổi 39, Aspas là một trong những biểu tượng lớn nhất lịch sử Celta Vigo. Anh giữ nhiều kỷ lục của CLB về số trận và bàn thắng, được dựng tượng bên ngoài sân Balaidos và có một khán đài mang tên mình."
+    },
+    {
+     "t": "p",
+     "text": "Hồng Duy (theo AS, Cadena SER, El Desmarque )"
+    }
+   ]
+  },
+  {
+   "id": "4f7c4402ff9f",
+   "order": 9,
+   "slug": "taxi-bay-co-the-cat-canh-trinh-dien-tai-ha-noi-ngay-trong-th",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Taxi bay có thể cất cánh trình diễn tại Hà Nội ngay trong tháng 12",
+   "sapo": "(Dân trí) - Mẫu taxi bay đang được hoàn thiện các thủ tục hướng tới mục tiêu cất cánh trình diễn tại sự kiện TECHFEST 2026 và mở ra định hướng phát triển",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/khoa-hoc/taxi-bay-co-the-cat-canh-trinh-dien-tai-ha-noi-ngay-trong-thang-12-20261130172134002.htm",
+   "published": "2026-11-30T15:02:23+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 678,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/4f7c4402ff9f-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/4f7c4402ff9f-0.jpg",
+     "caption": "Mẫu taxi bay dự kiến nghiên cứu thử nghiệm tại Hà Nội sẽ chở được 2 người (Ảnh: Getty).",
+     "w": 1280,
+     "h": 852
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Mẫu taxi bay đang được hoàn thiện các thủ tục hướng tới mục tiêu cất cánh trình diễn tại sự kiện TECHFEST 2026 và mở ra định hướng phát triển kinh tế không gian tầm thấp cho Thủ đô."
+    },
+    {
+     "t": "p",
+     "text": "Dự kiến trình diễn taxi bay tại TECHFEST 2026"
+    },
+    {
+     "t": "p",
+     "text": "Tại buổi họp báo thông tin về sự kiện TECHFEST 2026 diễn ra tại Hà Nội chiều 30/11, Phó Chủ tịch UBND TP Hà Nội Trương Việt Dũng cho biết, thành phố đang nỗ lực chuẩn bị để đưa phương tiện taxi bay chính thức bay trình diễn không người lái ngay trong khuôn khổ sự kiện này."
+    },
+    {
+     "t": "p",
+     "text": "Như Sở Khoa học - Công nghệ Hà Nội thông tin, từ ngày 11 - 13/12, tại không gian phố đi bộ hồ Hoàn Kiếm và các khu vực phụ cận, Bộ Khoa học và Công nghệ phối hợp UBND thành phố Hà Nội tổ chức Ngày hội Khởi nghiệp đổi mới sáng tạo quốc gia (TECHFEST Việt Nam 2026) với chủ đề \"Hành động đột phá, kiến tạo giá trị\"."
+    },
+    {
+     "t": "p",
+     "text": "Sự kiện tập trung giới thiệu các thành tựu khoa học, công nghệ, kết nối đầu tư, xúc tiến hợp tác và thúc đẩy ứng dụng các sản phẩm, giải pháp đổi mới sáng tạo vào thực tiễn."
+    },
+    {
+     "t": "p",
+     "text": "Để đảm bảo tuyệt đối các điều kiện an toàn và an ninh không lưu, Hà Nội đang tích cực thực hiện các thủ tục kiểm soát an toàn và phối hợp chặt chẽ với Bộ Quốc phòng cùng Bộ Tổng Tham mưu để chốt những quy trình cuối cùng."
+    },
+    {
+     "t": "p",
+     "text": "Nếu kế hoạch bay thử nghiệm trình diễn diễn ra thuận lợi theo đúng lộ trình, đây sẽ là mốc lịch sử đánh dấu lần đầu tiên một thiết bị taxi bay không người lái được cất cánh tại Việt Nam cũng như trong toàn khu vực Đông Nam Á."
+    },
+    {
+     "t": "p",
+     "text": "Lãnh đạo thành phố lưu ý rằng việc ký kết hợp tác mới là bước chuẩn bị hồ sơ pháp lý ban đầu; hoạt động bay thử nghiệm thực tế chỉ được phép diễn ra sau khi UBND TP Hà Nội ban hành quyết định chính thức chấp thuận."
+    },
+    {
+     "t": "p",
+     "text": "Taxi bay nghiên cứu thử nghiệm tại Hà Nội có gì đặc biệt?"
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, Sở Khoa học và Công nghệ Hà Nội cùng Công ty Cổ phần Thương mại Đầu tư và Công nghệ Hưng Việt đã chính thức ký kết thỏa thuận hợp tác nghiên cứu, thử nghiệm có kiểm soát mô hình phát triển kinh tế không gian tầm thấp."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Trọng tâm của thỏa thuận này là đề xuất triển khai thử nghiệm mẫu phương tiện bay tự hành EH216-S, thường được gọi là \"taxi bay\", nhằm phục vụ nhu cầu vận chuyển hành khách và hàng hóa trong tương lai."
+    },
+    {
+     "t": "p",
+     "text": "Địa điểm được lựa chọn để triển khai mô hình thử nghiệm sandbox là Khu Công nghệ cao Hòa Lạc. Ở giai đoạn đầu tiên, thiết bị bay dự kiến sẽ được đưa vào vận hành với cấu hình sức chở ưu tiên là 2 người."
+    },
+    {
+     "t": "p",
+     "text": "Theo nội dung hợp tác, kế hoạch thử nghiệm thiết bị bay EH216-S tại Hòa Lạc được thiết lập chi tiết theo 4 giai đoạn triển khai."
+    },
+    {
+     "t": "p",
+     "text": "Song song với việc vận hành phương tiện, các đơn vị sẽ nghiên cứu xây dựng mô hình quản lý giao thông cho hệ thống máy bay không người lái (UAV), thành lập Trung tâm Điều hành Khai thác (OCC) và xây dựng hạ tầng hệ thống các trạm cất hạ cánh thẳng đứng eVTOL."
+    },
+    {
+     "t": "p",
+     "text": "Thỏa thuận cũng bao gồm việc tổ chức đào tạo nguồn nhân lực kỹ thuật vận hành, nghiên cứu ban hành các quy chuẩn kỹ thuật, tiêu chuẩn an toàn bay và từng bước nhận chuyển giao công nghệ để doanh nghiệp Việt Nam làm chủ kỹ thuật. Công ty Hưng Việt chịu trách nhiệm chuẩn bị toàn bộ nguồn lực tài chính, công nghệ và nhân sự để sẵn sàng kích hoạt cơ chế sandbox từ tháng 10."
+    }
+   ]
+  },
+  {
+   "id": "5a7368d3b1a5",
+   "order": 10,
+   "slug": "cac-nha-khoa-hoc-noi-ve-dang-thu-hinh-allotrope",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Các nhà khoa học nói về: Dạng thù hình (allotrope)",
+   "sapo": "Kim cương cứng và sáng lấp lánh. Than chì mỏng, dễ vỡ thành lớp và có màu đen. Thế nhưng cả hai đều được tạo thành từ carbon nguyên chất. Sự khác biệt nằm ở cách các nguyên tử được sắp xếp.",
+   "author": "Katie Grace Carpenter",
+   "source_name": "Science News Explores",
+   "source_url": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
+   "published": "2026-11-30T11:30:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 463,
+   "translated": true,
+   "translated_from": "Science News Explores",
+   "title_original": "Scientists Say: Allotrope",
+   "images": [],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Dạng thù hình - allotrope (danh từ)"
+    },
+    {
+     "t": "p",
+     "text": "Dạng thù hình là các dạng nguyên chất của cùng một nguyên tố nhưng có cách sắp xếp nguyên tử khác nhau."
+    },
+    {
+     "t": "p",
+     "text": "Than chì và kim cương đều được tạo thành từ các nguyên tử carbon. Tuy nhiên, hai vật liệu này lại có tính chất rất khác nhau. Kim cương cứng và trong suốt. Than chì có màu đen và dễ dàng vỡ thành từng lớp mỏng."
+    },
+    {
+     "t": "p",
+     "text": "Các nguyên tử carbon sắp xếp rất khác nhau trong hai loại vật liệu này. Trong kim cương, các nguyên tử carbon tạo thành một mạng lưới ba chiều rất chắc chắn. Cấu trúc này làm cho kim cương trở nên vô cùng cứng."
+    },
+    {
+     "t": "p",
+     "text": "Ngược lại, than chì được tạo thành từ những lớp carbon mỏng, trơn và dễ vỡ. Các lớp này xếp chồng lên nhau. Chúng trượt qua trượt lại như những tờ giấy. Than chì có thể vỡ vụn thành những mảnh nhỏ, màu đen. Đó là lý do nó được dùng để làm \"ruột\" bút chì. Những mảnh carbon đen này bám vào giấy, tạo ra các vết mực đen. Carbon cũng có thể tạo thành những ống rỗng gọi là ống nano (nanotube) và những quả cầu gọi là fullerene."
+    },
+    {
+     "t": "p",
+     "text": "Từ \"dạng thù hình\" thường dùng để chỉ các vật liệu ở cùng một trạng thái vật chất. Ví dụ, kim cương và than chì đều là chất rắn. Nhưng dạng thù hình có thể xuất hiện ở mọi loại trạng thái vật chất."
+    },
+    {
+     "t": "p",
+     "text": "Oxy là một ví dụ quen thuộc về dạng thù hình ở trạng thái khí. Hai nguyên tử oxy kết hợp với nhau tạo thành khí oxy, hay O2. Đây chính là loại khí mà chúng ta hít thở. Tuy nhiên, các nguyên tử oxy cũng có thể liên kết thành nhóm ba. Dạng này được gọi là ozone, hay O3. Và việc hít thở khí này không tốt cho sức khỏe."
+    },
+    {
+     "t": "p",
+     "text": "Trong ozone, nguyên tử oxy thứ ba chỉ liên kết lỏng lẻo. Nó có thể tách khỏi hai nguyên tử còn lại và di chuyển tự do. Những nguyên tử oxy tự do, lang thang này có thể gây hại cho các mô sống. Vì vậy, trong khi chúng ta cần khí O2 để sống, thì O3 lại có thể gây nguy hiểm."
+    },
+    {
+     "t": "p",
+     "text": "Dạng thù hình cho chúng ta thấy rằng loại nguyên tố tạo nên một vật chỉ là một phần quyết định tính chất đặc biệt của vật liệu đó. Cách sắp xếp các nguyên tử cũng đóng vai trò rất quan trọng."
+    },
+    {
+     "t": "h",
+     "text": "Đặt trong một câu"
+    },
+    {
+     "t": "p",
+     "text": "Kim cương là một dạng thù hình (allotrope) của cacbon, có lớp vỏ bảo vệ nhẵn mịn nhờ cách các nguyên tử xếp thành cấu trúc tinh thể."
+    }
+   ]
+  },
+  {
+   "id": "08654c12bf15",
+   "order": 11,
+   "slug": "vung-greater-zurich-phong-thi-nghiem-tien-phong-cua-tri-tue",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Vùng Greater Zurich: Phòng thí nghiệm tiên phong của trí tuệ nhân tạo vật lý",
+   "sapo": "Công ty khởi nghiệp Enact Intelligence ở Zurich mới đây huy động được 30 triệu đô la trong vòng gọi vốn sớm, với sự hỗ trợ của nhà khoa học trí tuệ nhân tạo (AI) nổi tiếng Yann LeCun, Giám đốc điều hành Mistral là Arthur Mensch, và nhà đồng sáng lập Hugging Face là Thomas Wolf. Mục tiêu của họ là giúp robot có cảm giác như xúc giác. Một robot có thể nhận ra một cái cốc uống nước chỉ trong tích tắc, nhưng biết cách cầm nắm chắc mà không làm vỡ nó mới là...",
+   "author": "Greater Zurich Area archive page",
+   "source_name": "MIT Technology Review",
+   "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "published": "2026-11-30T13:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 1686,
+   "translated": true,
+   "translated_from": "MIT Technology Review",
+   "title_original": "Greater Zurich: A frontier lab for physical AI",
+   "images": [
+    {
+     "src": "img/2026-12-01/08654c12bf15-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 600
+    },
+    {
+     "src": "img/2026-12-01/08654c12bf15-0.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Công ty khởi nghiệp Enact Intelligence ở Zurich mới đây huy động được 30 triệu đô la trong vòng gọi vốn sớm, với sự hỗ trợ của nhà khoa học trí tuệ nhân tạo nổi tiếng Yann LeCun, Giám đốc điều hành Mistral là Arthur Mensch, và nhà đồng sáng lập Hugging Face là Thomas Wolf. Mục tiêu của họ là giúp robot có cảm giác như xúc giác. Một robot có thể nhận ra một cái cốc uống nước chỉ trong tích tắc, nhưng biết cách cầm nắm chắc mà không làm vỡ nó mới chính là thử thách thật sự của trí tuệ nhân tạo vật lý (physical AI)."
+    },
+    {
+     "t": "p",
+     "text": "Đó là lúc vùng Greater Zurich xuất hiện."
+    },
+    {
+     "t": "p",
+     "text": "Nhiều vùng trên thế giới nghiên cứu về robot, nhưng rất ít nơi khép kín được toàn bộ quy trình. Ở Greater Zurich, một ý tưởng có thể đi từ tấm bảng trắng trong trường đại học, qua mô phỏng trên máy tính, đến xưởng gia công chính xác, rồi ra tới nhà máy hoặc sườn núi Alps, với các chuyên gia luôn có mặt ở từng bước."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Vòng khép kín đó không chỉ gói gọn trong thành phố lớn nhất của Thụy Sĩ. Vùng Greater Zurich kéo dài từ Schaffhausen ở biên giới với Đức tới Ticino phía nam dãy Alps, trải qua mười đơn vị hành chính gọi là bang (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug và Zurich). Mật độ công ty ở đây rất đáng chú ý. Theo Raiffeisen Economic Research, vùng này là nơi đặt trụ sở của 68 trong số 109 công ty robot chủ lực của Thụy Sĩ, trong đó riêng bang Zurich đã có 57 công ty."
+    },
+    {
+     "t": "p",
+     "text": "Ngay cả Hollywood cũng tìm đến Greater Zurich. Hãng Disney đã dạy cho robot của nhân vật Olaf đi đứng giống hình ảnh hoạt hình của nó để phục vụ Disneyland Paris, bằng cách sử dụng Newton, một công cụ mô phỏng vật lý do Disney Research, NVIDIA và Google DeepMind cùng phát triển. Cả ba tổ chức này đều có nhóm nghiên cứu đặt tại Greater Zurich."
+    },
+    {
+     "t": "h",
+     "text": "Học hỏi: Dạy máy móc trong phòng thí nghiệm"
+    },
+    {
+     "t": "p",
+     "text": "Hãy theo chân một con robot đi qua vùng Greater Zurich, và hành trình của nó bắt đầu từ một phòng thí nghiệm. Ví dụ, tại Đại học Zurich, nhóm Robotics and Perception Group của Davide Scaramuzza đã tạo ra Swift, một máy bay không người lái (drone) được trang bị trí tuệ nhân tạo có thể bay nhanh hơn cả những phi công vô địch thế giới. Ngay bên cạnh, tại ETH Zurich, robot bốn chân ANYmal đã tự học cách trèo lên núi. Và hãy xem dự án HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment - Robot hình người dùng để dọn dẹp và khử trùng thiết bị y tế) của ZHAW. Dự án này huấn luyện robot hình người làm việc trong các khu khử trùng của bệnh viện, với sự hỗ trợ về học máy (machine learning) và trí tuệ nhân tạo ứng dụng từ Đại học Khoa học Ứng dụng và Nghệ thuật Lucerne ở Zug, cùng Viện Dalle Molle về Trí tuệ Nhân tạo ở Ticino, một đơn vị đã đi đầu trong nghiên cứu AI và học máy từ nhiều thập kỷ qua."
+    },
+    {
+     "t": "p",
+     "text": "Những phát hiện từ các phòng thí nghiệm này ngày càng trở thành những công ty khởi nghiệp. Các công ty khởi nghiệp về robot của Thụy Sĩ đã huy động được 1,1 tỷ đô la vốn đầu tư mạo hiểm từ năm 2020, với mức cao nhất là 419 triệu đô la vào năm 2025. Dealroom xếp ETH Zurich đứng đầu châu Âu về giá trị các công ty tách ra từ trường (spinout): 32 công ty với tổng giá trị 2,9 tỷ đô la. Từ năm 2020, các cựu sinh viên ETH đã thành lập 192 công ty khởi nghiệp công nghệ sâu (deep tech) được quỹ đầu tư mạo hiểm hỗ trợ, nhiều hơn cả số công ty do cựu sinh viên của MIT hay Đại học Stanford thành lập. Trong số các công ty khởi nghiệp này có ANYbotics, RIVR - sau đó được Amazon mua lại, và công ty được định giá trên 1 tỷ đô la (unicorn) Gravis Robotics. Công ty Flexion ở Zurich, do các nhà nghiên cứu từng làm việc tại NVIDIA sáng lập và được quỹ đầu tư mạo hiểm NVentures của NVIDIA hỗ trợ một phần, đã huy động được 50 triệu đô la để xây dựng \"bộ não AI\" cho robot hình người."
+    },
+    {
+     "t": "h",
+     "text": "Xây dựng: Nơi trí tuệ gặp sự chính xác"
+    },
+    {
+     "t": "p",
+     "text": "Khi một con robot đã học được một việc gì đó, nó cần một cơ thể có thể lặp lại việc đó một triệu lần một cách an toàn. Đây chính là lúc sự dày dặn kinh nghiệm của ngành công nghiệp Thụy Sĩ phát huy tác dụng."
+    },
+    {
+     "t": "p",
+     "text": "Hãy xem robot hình người AEON của Hexagon Robotics, được thiết kế, chế tạo và lắp ráp tại vùng Greater Zurich. Sau các chương trình thử nghiệm với BMW Group và Schaeffler, nhà cung cấp người Đức này dự định đưa ít nhất 1.000 robot AEON vào làm việc tại các nhà máy của mình trên toàn thế giới vào năm 2032. AEON được xây dựng dựa trên chính nền văn hóa chính xác đã giúp công ty Stäubli ở Schwyz trở thành tên tuổi toàn cầu trong lĩnh vực robot công nghiệp, và đưa robot di động vào các nhà máy sản xuất đồng hồ của ETA ở Solothurn."
+    },
+    {
+     "t": "p",
+     "text": "\"Khi nhìn vào sự kết hợp đặc biệt này giữa robot học và trí tuệ nhân tạo vật lý (physical AI), Greater Zurich thực sự là một trong những trung tâm cốt lõi của thế giới, không chỉ ở châu Âu,\" ông Arnaud Robert, chủ tịch và giám đốc điều hành của Hexagon Robotics, cho biết."
+    },
+    {
+     "t": "h",
+     "text": "Thử thách: Nơi máy móc gặp những điều khó đoán"
+    },
+    {
+     "t": "p",
+     "text": "Bài kiểm tra khó khăn nhất đối với trí tuệ nhân tạo vật lý diễn ra bên ngoài phòng thí nghiệm. Ở Aargau, công ty MESH đưa robot đến các công trình xây dựng, nơi không có hai ngày nào giống nhau. Trực thăng không người lái của ANAVIA được huấn luyện ở những thung lũng núi Alps rộng mở tại Glarus. Ở Uri, Graubünden và Ticino, Liên minh Máy bay không người lái vùng Alps (Alpine Drone Consortium) đang tạo ra các khu vực thử nghiệm với địa hình dốc và thời tiết thay đổi nhanh. Còn ở Schaffhausen, Trung tâm Năng lực về Robot học Bền vững (Competence Centre for Sustainability Robotics) của Empa thử nghiệm các loại máy được chế tạo nhằm phục vụ mục tiêu bền vững. Một chiếc máy chịu được thử thách ở đây thì có thể chịu được gần như ở bất cứ đâu."
+    },
+    {
+     "t": "h",
+     "text": "Vì sao các hãng công nghệ hàng đầu thế giới xây dựng cơ sở ở đây"
+    },
+    {
+     "t": "p",
+     "text": "Nhiều công ty công nghệ lớn nhất thế giới đã nhận ra tiềm năng của vùng này từ lâu. Google mở trụ sở kỹ thuật tại Zurich, cơ sở lớn nhất của họ bên ngoài nước Mỹ, hơn hai thập kỷ trước; sau đó là Disney Research, NVIDIA, Apple, Meta, Microsoft, Anthropic, OpenAI và MistralAI. Những công ty mới đến vì chính lĩnh vực trí tuệ nhân tạo vật lý: nhà sản xuất robot Trung Quốc Estun Automation chọn Zug làm cửa ngõ vào châu Âu, và nhà sản xuất robot hình người Đức NEURA Robotics, với người sáng lập và giám đốc điều hành David Reger, gọi Greater Zurich là \"nơi lý tưởng để phát triển thế hệ hệ thống robot hình người tiếp theo.\""
+    },
+    {
+     "t": "p",
+     "text": "Nhân lực ở đây cũng tương xứng. Thụy Sĩ tiếp tục đứng đầu Bảng xếp hạng Tài năng Thế giới của IMD (IMD's World Talent Ranking), Zurich xếp thứ ba ở châu Âu về số lượng kỹ sư trí tuệ nhân tạo (AI) và thứ hai về mật độ kỹ sư, còn Bảng xếp hạng Đại học Thế giới QS (QS World University Ranking) đã bình chọn ETH Zurich là trường đại học tốt nhất châu Âu năm 2025. Ông Roland Siegwart, trưởng Phòng thí nghiệm Hệ thống Tự hành (Autonomous Systems Lab) của trường, ước tính ETH đào tạo số lượng sinh viên và nghiên cứu sinh tiến sĩ ngành robot học tương đương với các trường đại học hàng đầu ở vùng Bay Area. Một trong ba lãnh đạo ngành robot học ở đây đến từ bên ngoài vùng này, nhưng thị trường \"vẫn chưa được đáp ứng đủ,\" theo ông Manuel Galliker, người sáng lập và giám đốc điều hành của Enact Intelligence. Đối với các công ty đang tuyển dụng ngay bây giờ, cơ hội đang mở ra."
+    },
+    {
+     "t": "p",
+     "text": "Thêm vào đó là sự ổn định chính trị, quy định pháp lý có thể dự đoán được, và việc bảo vệ quyền sở hữu trí tuệ chặt chẽ, những yếu tố khiến vùng này trở thành nơi an toàn để xây dựng doanh nghiệp. Vì vậy không có gì ngạc nhiên khi Thụy Sĩ đứng đầu Chỉ số Đổi mới Toàn cầu năm 2026 của WIPO (WIPO's 2026 Global Innovation Index), và vùng Greater Zurich đã trở thành nơi mà những khoản đầu tư nghiên cứu và phát triển dài hạn mang lại kết quả."
+    },
+    {
+     "t": "p",
+     "text": "Nước Mỹ được biết đến vì nguồn vốn. Trung Quốc được biết đến vì tốc độ. Còn Greater Zurich hiện được biết đến là nơi trí tuệ nhân tạo vật lý được xây dựng và thử nghiệm. Đối với các công ty hướng tới tương lai, câu hỏi không chỉ là xây dựng cái gì, mà còn là xây dựng ở đâu."
+    },
+    {
+     "t": "p",
+     "text": "Đối với các lãnh đạo nghiên cứu và phát triển đang cân nhắc địa điểm tiếp theo, Greater Zurich Area cung cấp một buổi giới thiệu bảo mật với các đối tác nghiên cứu, môi trường thử nghiệm và nguồn nhân lực trong toàn vùng. Bắt đầu cuộc trò chuyện."
+    }
+   ]
+  },
+  {
+   "id": "81a93093d56a",
+   "order": 12,
+   "slug": "he-mat-troi-cua-chung-ta-co-the-da-duoc-khoi-dong-manh-me-nh",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Hệ Mặt Trời của chúng ta có thể đã được khởi động mạnh mẽ nhờ từ trường",
+   "sapo": "Những thiên thạch khoảng 4,5 tỷ năm tuổi cho thấy một từ trường mạnh có thể đã giúp tiếp sức cho sự lớn lên ban đầu của Mặt Trời và khởi đầu cho cả Hệ Mặt Trời.",
+   "author": "Katherine Kornei",
+   "source_name": "Science News Explores",
+   "source_url": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
+   "published": "2026-11-30T11:30:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 797,
+   "translated": true,
+   "translated_from": "Science News Explores",
+   "title_original": "Our solar system may have gotten a big jump-start from magnetism",
+   "images": [
+    {
+     "src": "img/2026-12-01/81a93093d56a-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Hơn 4,5 tỷ năm trước, các hành tinh trong Hệ Mặt Trời của chúng ta còn chưa tồn tại. Ngay cả Mặt Trời cũng chưa hình thành đầy đủ. Nhưng những mảnh đá nhỏ đã bắt đầu lưu lại dấu vết của các lực từ xuất hiện quanh khu vực Mặt Trời khi đó. Giờ đây, các nhà khoa học đã học được cách đọc những dấu vết ấy. Theo đó, lực hấp dẫn có thể không phải là yếu tố duy nhất tạo nên Mặt Trời."
+    },
+    {
+     "t": "p",
+     "text": "Điều này có thể cũng đúng với các hệ hành tinh khác trong dải Ngân Hà và xa hơn nữa."
+    },
+    {
+     "t": "p",
+     "text": "Khi mới \"ra đời\", Hệ Mặt Trời của chúng ta chỉ là một đám mây khí và bụi hỗn loạn. Dữ liệu từ những tảng đá cổ xưa giờ đây cho thấy từng có một từ trường mạnh tồn tại trong đám mây này. Những dữ liệu đó có thể giúp giải đáp một cuộc tranh luận khoa học kéo dài: Liệu chỉ riêng lực hấp dẫn đã tạo ra Mặt Trời, hay từ trường cũng đã góp một tay?"
+    },
+    {
+     "t": "p",
+     "text": "Các nghiên cứu trước đây đã gợi ý rằng có một từ trường tồn tại trong Hệ Mặt Trời, ngay sau khi Mặt Trời hình thành. Nhưng liệu từ trường đó đã xuất hiện sớm hơn, trong lúc Mặt Trời còn đang lớn lên? Đó là điều rất khó xác định, theo Cauê Borlina. Ông làm việc tại Đại học Purdue ở West Lafayette, bang Indiana. Tại đây, ông nghiên cứu cách các hành tinh được sinh ra."
+    },
+    {
+     "t": "p",
+     "text": "Để giải mã bí ẩn vũ trụ này, Borlina và nhóm của ông đã tìm đến các thiên thạch (meteorites). Đây là những mảnh đá không gian còn sót lại từ quá trình hình thành Hệ Mặt Trời."
+    },
+    {
+     "t": "p",
+     "text": "Những thiên thạch được tìm thấy trên Trái Đất cho phép các nhà khoa học nghiên cứu những \"viên nang thời gian\" chứa vật chất cổ xưa này. Một số thiên thạch có các hạt khoáng vật lấp lánh bên trong, đặc biệt hữu ích để lùi ngược thời gian. Những hạt khoáng vật đó đã đông cứng lại từ hơn 4,5 tỷ năm trước. Borlina cho biết đó là thời điểm trước khi Mặt Trời và các hành tinh hình thành đầy đủ. Vì vậy, chúng được tạo ra \"trước tất cả mọi thứ khác\"."
+    },
+    {
+     "t": "h",
+     "text": "Một tảng đá của muôn đời"
+    },
+    {
+     "t": "p",
+     "text": "Borlina là thành viên của một nhóm nghiên cứu một thiên thạch rơi xuống Trái Đất năm 2008. Họ tập trung vào năm hạt khoáng vật có chứa sắt."
+    },
+    {
+     "t": "p",
+     "text": "Một số electron trong các nguyên tử sắt sẽ tự sắp xếp lại khi có từ trường xuất hiện xung quanh. Những sự sắp xếp lại đó đóng vai trò như bản ghi lại từ trường đã tạo ra chúng. Nhóm nghiên cứu đã dùng một thiết bị gọi là từ kế (magnetometer) để đọc bản ghi đó. Kết quả cho thấy có một từ trường mạnh gấp nhiều lần so với từ trường hiện tại của Trái Đất."
+    },
+    {
+     "t": "p",
+     "text": "Các mô hình về cách hệ hành tinh hình thành dự đoán rằng một từ trường mạnh như vậy có thể đã ảnh hưởng đến cách Mặt Trời lớn lên. Borlina cho biết từ trường đó có thể đã kéo khí về phía các ngôi sao đang hình thành. Một số mô hình còn cho rằng trong giai đoạn đầu đời, Mặt Trời của chúng ta có thể đã \"hút\" một lượng khí mỗi năm tương đương với khối lượng lớn hơn 30 lần khối lượng Trái Đất."
+    },
+    {
+     "t": "p",
+     "text": "Vì vậy, từ tính có thể đã giúp tiếp lửa cho bữa ăn lớn thuở sơ khai của Mặt Trời. Chuỗi ngày ăn uống đó đã tạo nên ngôi sao mà chúng ta biết đến ngày nay. Borlina kết luận: \"Chúng ta không thể bỏ qua đóng góp của từ tính.\""
+    },
+    {
+     "t": "p",
+     "text": "Nhóm nghiên cứu của ông đã công bố kết quả vào ngày 24 tháng 8 trên tạp chí Proceedings of the National Academy of Sciences."
+    },
+    {
+     "t": "p",
+     "text": "Những kết quả này mang đến một góc nhìn về thời kỳ khởi đầu của hệ Mặt Trời, theo Indrani Das. \"Đây là một trong những phép đo đầu tiên được thực hiện về [những giai đoạn sơ khai nhất của Mặt Trời].\" Das là nhà vật lý thiên văn lý thuyết. Bà làm việc tại Viện Thiên văn học và Vật lý Thiên văn Academia Sinica. Viện này ở Taipei, Đài Loan."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà khoa học hiện cần nghiên cứu thêm nhiều thiên thạch để xác nhận kết quả này là đúng, Das cho biết. \"Chúng ta cần một mẫu dữ liệu lớn hơn.\" May mắn cho chúng ta là thiên thạch vẫn rơi xuống Trái Đất mọi lúc!"
+    }
+   ]
+  },
+  {
+   "id": "55da31fb48e8",
+   "order": 13,
+   "slug": "cac-nha-khoa-hoc-tim-thay-con-duong-gach-vang-o-day-thai-bin",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Các nhà khoa học tìm thấy \"con đường gạch vàng\" ở đáy Thái Bình Dương",
+   "sapo": "Một chuyến khảo sát dãy núi ngầm dưới biển sâu ngay phía bắc quần đảo Hawaii đã mang đến một bất ngờ vào năm 2022: một khoảng đáy biển trông như lòng hồ khô cạn từ xa xưa, được lát bằng thứ trông giống một con đường gạch vàng.",
+   "author": "Carly Cassella",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/scientists-found-a-yellow-brick-road-on-the-bottom-of-the-pacific-ocean",
+   "published": "2026-11-30T07:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 877,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "Scientists Found a 'Yellow Brick Road' on The Bottom of The Pacific Ocean",
+   "images": [
+    {
+     "src": "img/2026-12-01/55da31fb48e8-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-01/55da31fb48e8-0.jpg",
+     "caption": "Bản đồ Khu bảo tồn biển quốc gia Papahānaumokuākea, bao phủ 1,5 triệu km² (582.570 dặm vuông) vùng biển Thái Bình Dương ở Hawaii. (NOAA)",
+     "w": 1280,
+     "h": 989
+    },
+    {
+     "src": "img/2026-12-01/55da31fb48e8-1.jpg",
+     "caption": "Các nhà nghiên cứu cho biết việc phát hiện ra \"con đường gạch vàng\" này rất kỳ lạ. (The Ocean Exploration Trust/E/V/Nautilus/YouTube)",
+     "w": 600,
+     "h": 287
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Một chuyến khảo sát dãy núi ngầm dưới biển sâu ngay phía bắc quần đảo Hawaii đã mang đến một bất ngờ vào năm 2022: một khoảng đáy biển trông như lòng hồ khô cạn từ xa xưa, được lát bằng thứ trông giống một con đường gạch vàng."
+    },
+    {
+     "t": "p",
+     "text": "Tàu khảo sát Nautilus đã phát hiện cảnh tượng kỳ lạ này trong khi khảo sát dãy núi ngầm Liliʻuokalani thuộc Khu di tích quốc gia biển Papahānaumokuākea (PMNM)."
+    },
+    {
+     "t": "p",
+     "text": "\"Đây là con đường tới Atlantis,\" một nhà nghiên cứu của Ocean Exploration Trust reo lên trong đoạn video quay lại chuyến khảo sát."
+    },
+    {
+     "t": "p",
+     "text": "\"Con đường gạch vàng sao?\" một người khác đáp lại."
+    },
+    {
+     "t": "p",
+     "text": "PMNM là một trong những khu bảo tồn biển lớn nhất thế giới, rộng hơn tổng diện tích tất cả các công viên quốc gia của Mỹ gộp lại, và chúng ta mới chỉ lập bản đồ được khoảng 3% đáy biển của nó."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Năm 2025, vùng biển của khu di tích này cũng được công nhận là khu bảo tồn biển quốc gia, bổ sung thêm các biện pháp bảo vệ pháp lý cho nơi hiện là khu bảo tồn lớn nhất trong hệ thống của Mỹ."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu tại Ocean Exploration Trust đang mở rộng ranh giới khám phá vùng hoang dã này, nằm sâu hơn 3.000 mét (9.843 feet) dưới mặt nước."
+    },
+    {
+     "t": "p",
+     "text": "Và điều tuyệt nhất là ai cũng có thể theo dõi cuộc khảo sát."
+    },
+    {
+     "t": "p",
+     "text": "Một đoạn video tổng hợp những hình ảnh nổi bật của chuyến khảo sát, được đăng trên YouTube vào tháng 4 năm 2022, đã ghi lại khoảnh khắc các nhà nghiên cứu điều khiển phương tiện lặn biển sâu tình cờ bắt gặp con đường đến xứ Oz."
+    },
+    {
+     "t": "p",
+     "text": "\"Thật kỳ lạ,\" một thành viên trong nhóm nói."
+    },
+    {
+     "t": "p",
+     "text": "\"Đùa tôi đấy à? Thật điên rồ.\""
+    },
+    {
+     "t": "p",
+     "text": "Dù nằm dưới độ sâu khoảng một nghìn mét nước biển, tảng đá mà các nhà nghiên cứu phát hiện trên đỉnh núi lửa ngầm Nootka lại trông giống đến ngạc nhiên như một đáy hồ đã khô cạn."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Cấu trúc này được xác định là \"một lớp đá hyaloclastite bị nứt vỡ (một loại đá núi lửa hình thành trong các vụ phun trào mạnh, khi nhiều mảnh đá lắng xuống đáy biển).\""
+    },
+    {
+     "t": "p",
+     "text": "Trong đoạn ghi âm, nhóm nghiên cứu nhận xét rằng mặt đất trông gần như một \"lớp vỏ nướng\" có thể bóc ra được."
+    },
+    {
+     "t": "p",
+     "text": "Ở một khu vực nhỏ, đá núi lửa đã nứt theo cách trông giống hệt những viên gạch."
+    },
+    {
+     "t": "p",
+     "text": "\"Những vết nứt vuông 90 độ độc đáo này có thể liên quan đến ứng suất do nóng lên và lạnh đi từ nhiều lần phun trào tại rìa bị nung này,\" chú thích của video trên YouTube ghi rõ."
+    },
+    {
+     "t": "p",
+     "text": "Bề mặt Trái Đất chủ yếu là đại dương sâu, và một nghiên cứu năm 2025 đã cho thấy chúng ta mới chỉ nhìn thấy một phần rất nhỏ đáy của hệ sinh thái lớn nhất hành tinh này."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu tại tổ chức phi lợi nhuận Ocean Discovery League, Viện Hải dương học Scripps và Đại học Boston đã tính toán xem chúng ta đã chụp ảnh được bao nhiêu phần đáy biển dựa trên dữ liệu công khai."
+    },
+    {
+     "t": "p",
+     "text": "Trong suốt 67 năm con người ghi nhận các chuyến lặn biển sâu, có vẻ loài người mới chỉ khám phá bằng hình ảnh từ 0,0006 đến 0,001 phần trăm đáy biển sâu."
+    },
+    {
+     "t": "p",
+     "text": "Con số ước tính cao nhất đó chỉ tương đương 3.823 km vuông diện tích, hơi lớn hơn tiểu bang nhỏ nhất của Mỹ là Rhode Island, hoặc bằng khoảng một phần mười diện tích nước Bỉ."
+    },
+    {
+     "t": "p",
+     "text": "Thế nhưng ngay cả những nơi mà chúng ta mới chỉ nhìn qua loáng cũng không hoàn toàn nguyên vẹn."
+    },
+    {
+     "t": "p",
+     "text": "Vi nhựa (microplastics) giờ đây đã xuất hiện ở các loài vật sống quanh miệng phun thủy nhiệt (hydrothermal vent) dưới đáy biển sâu, ở độ sâu khoảng 2.000 mét dưới mặt nước."
+    },
+    {
+     "t": "p",
+     "text": "Giống như đáy biển sâu, đôi khi ta phải tận mắt thấy một điều gì đó mới có thể tin được."
+    },
+    {
+     "t": "p",
+     "text": "Thoạt nhìn, hiệu ứng \"con đường gạch vàng\" ở rặng núi Liliʻuokalani rất dễ bị nhầm là một con đường dẫn tới một thế giới mới tuyệt đẹp."
+    },
+    {
+     "t": "p",
+     "text": "Và theo một cách nào đó, nghĩ như vậy cũng không hẳn là sai."
+    },
+    {
+     "t": "p",
+     "text": "Việc đi theo con đường gạch này là dấu hiệu cho thấy chúng ta đang đi đúng hướng, và có thể sẽ sớm biết thêm nhiều điều về cấu trúc địa chất ẩn giấu của Trái Đất."
+    },
+    {
+     "t": "p",
+     "text": "\"Việc khám phá khu vực chưa từng được khảo sát này đang giúp các nhà nghiên cứu tìm hiểu sâu hơn về sự sống trên và bên trong các sườn đá của những núi ngầm cổ xưa, sâu thẳm này,\" các nhà nghiên cứu của Ocean Exploration Trust cho biết."
+    },
+    {
+     "t": "p",
+     "text": "Bạn có thể đọc thêm về chuyến khảo sát năm 2022 của tàu E/V Nautilus tại đây."
+    },
+    {
+     "t": "p",
+     "text": "Bài viết này được kiểm chứng và biên tập bởi Rebecca Dyer. Mặc dù chúng tôi luôn cố gắng làm việc cẩn thận, nhưng chúng tôi cũng chỉ là con người. Nếu bạn phát hiện lỗi sai, hãy cho chúng tôi biết."
+    }
+   ]
+  },
+  {
+   "id": "078c12de9900",
+   "order": 14,
+   "slug": "bat-thuong-ky-la-o-sao-xung-he-lo-mot-cuc-vat-chat-toi-an-na",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Bất thường kỳ lạ ở sao xung hé lộ một cục vật chất tối ẩn náu gần Mặt Trời",
+   "sapo": "Làm sao ta nhìn thấy thứ vốn không thể nhìn thấy bằng mắt? Đó là câu hỏi nằm sau cuộc săn lùng vật chất tối (dark matter) – thứ vật chất bí ẩn tạo ra lực hấp dẫn mạnh mẽ trong toàn Vũ trụ, nhưng lại không phát ra, không hấp thụ và không phản chiếu ánh sáng.",
+   "author": "Michelle Starr",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/weird-pulsar-anomaly-hints-at-a-clump-of-dark-matter-lurking-near-the-sun",
+   "published": "2026-11-30T06:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 1470,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "Weird Pulsar Anomaly Hints at a Clump of Dark Matter Lurking Near The Sun",
+   "images": [
+    {
+     "src": "img/2026-12-01/078c12de9900-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Làm sao ta nhìn thấy thứ vốn không thể nhìn thấy bằng mắt?"
+    },
+    {
+     "t": "p",
+     "text": "Đó là câu hỏi nằm sau cuộc săn lùng vật chất tối – thứ vật chất bí ẩn tạo ra lực hấp dẫn mạnh mẽ trong toàn Vũ trụ, nhưng lại không phát ra, không hấp thụ và không phản chiếu ánh sáng."
+    },
+    {
+     "t": "p",
+     "text": "Lực hấp dẫn chính là chìa khóa – và một cách để phát hiện nó là đo thời gian cực kỳ chính xác của các sao xung (pulsar), tức là phần còn lại của những ngôi sao đã chết, quay rất nhanh."
+    },
+    {
+     "t": "p",
+     "text": "Một số sao xung quay quanh các ngôi sao khác, và những thay đổi rất nhỏ trong chu kỳ quỹ đạo quan sát được của chúng có thể hé lộ các lực hấp dẫn đang tác động lên chúng, kể cả từ những vật thể mà ta không thể nhìn thấy bằng cách khác."
+    },
+    {
+     "t": "p",
+     "text": "Có thể một khối vật chất vô hình như vậy đang ẩn náu không xa Mặt Trời, nhưng có một vấn đề. Dù các phép đo từ sao xung có thể cho thấy lực hấp dẫn của nó, chúng không thể cho ta biết chính xác thứ gì đang tạo ra lực đó."
+    },
+    {
+     "t": "p",
+     "text": "Giờ đây, một bài nghiên cứu sơ bộ (preprint) mới đã trình bày cách các nhà thiên văn học có thể xác định liệu khối lượng bí ẩn đó là một cục vật chất tối khổng lồ hay là một thứ gì đó đặc hơn – và nếu đúng là vật chất tối, thì nó có thể thuộc loại nào."
+    },
+    {
+     "t": "p",
+     "text": "Và điều này có thể giúp chúng ta tiến gần hơn một bước tới việc hiểu được vật chất tối thực chất là gì."
+    },
+    {
+     "t": "p",
+     "text": "Sao xung là một sao neutron quay rất nhanh, phát ra các luồng bức xạ điện từ từ hai cực của nó. Khi nó quay, một hoặc cả hai luồng bức xạ này quét qua Trái Đất – giống như một ngọn hải đăng vũ trụ, nhưng với độ chính xác đặc biệt cao."
+    },
+    {
+     "t": "p",
+     "text": "Những thay đổi trong chuyển động của sao xung có thể gây ra những biến đổi nhỏ trong thời điểm các luồng bức xạ đó tới Trái Đất. Ví dụ, nếu một sao xung quay quanh một sao đồng hành trong hệ sao đôi, chuyển động quỹ đạo của nó sẽ làm thay đổi thời gian các xung tới. Những thay đổi này rất nhỏ, nhưng một thiết bị đủ nhạy có thể ghi lại được chúng."
+    },
+    {
+     "t": "p",
+     "text": "Và không có gì trong Dải Ngân Hà tồn tại trong chân không. Khi mọi thứ quay quanh trung tâm thiên hà, chúng di chuyển qua một mớ phức tạp các trường hấp dẫn chồng chéo lên nhau – điều này có thể gây ra những thay đổi nhỏ trong chu kỳ quỹ đạo quan sát được của các sao xung đôi theo thời gian."
+    },
+    {
+     "t": "p",
+     "text": "Vào tháng 1 năm 2026, một bài báo khoa học do nhà vật lý thiên văn Sukanya Chakrabarti của Đại học Alabama ở Huntsville dẫn đầu đã mô tả dữ liệu thời gian xung sao (pulsar timing) dường như cho thấy một khối lực hấp dẫn tập trung bất thường, chỉ cách Mặt Trời 2.550 năm ánh sáng."
+    },
+    {
+     "t": "p",
+     "text": "Dựa trên phân tích của mình, các nhà khoa học cho rằng khối tập trung bí ẩn này có thể chứa khối lượng tương đương khoảng 25 triệu lần Mặt Trời, mặc dù con số ước tính này còn tùy vào cách khối lượng đó được phân bố ra sao."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu không tìm thấy khối tập trung vật chất thông thường tương ứng – như sao hay khí – có thể giải thích cho sự bất thường về lực hấp dẫn này."
+    },
+    {
+     "t": "p",
+     "text": "Vì vậy, họ đưa ra giả thuyết rằng đây có thể là một \"subhalo\" vật chất tối – một cụm vật chất tối nhỏ hơn nằm bên trong quầng vật chất tối (halo) lớn hơn rất nhiều bao quanh Dải Ngân Hà."
+    },
+    {
+     "t": "p",
+     "text": "Dù nghe có vẻ là một lượng khối lượng khổng lồ đang ẩn nấp gần khu vực của chúng ta trong vũ trụ, một subhalo vật chất tối sẽ không hoạt động như một máy hút bụi vũ trụ khổng lồ."
+    },
+    {
+     "t": "p",
+     "text": "Khối lượng của nó sẽ trải rộng trên một vùng không gian rất lớn, tạo ra một ảnh hưởng hấp dẫn nhẹ nhàng trên những khoảng cách xa, thay vì hút mọi thứ về một điểm duy nhất."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng có một vấn đề."
+    },
+    {
+     "t": "p",
+     "text": "Một phân tích độc lập sau đó về dữ liệu xung sao đã không tìm thấy bằng chứng đủ ý nghĩa thống kê cho sự tồn tại của subhalo được đề xuất, khiến người ta nghi ngờ liệu khối tập trung khối lượng bí ẩn này có thực sự tồn tại hay không."
+    },
+    {
+     "t": "p",
+     "text": "Và ngay cả khi nó có tồn tại, chỉ riêng các phép đo lực hấp dẫn cũng không thể cho các nhà thiên văn học biết vật thể đó được tạo thành từ gì – hay khối lượng của nó được phân bố như thế nào."
+    },
+    {
+     "t": "p",
+     "text": "Đó là lúc nghiên cứu mới xuất hiện."
+    },
+    {
+     "t": "p",
+     "text": "Chakrabarti và một trong những đồng tác giả nghiên cứu về subhalo của bà, Stefano Profumo của Đại học California, Santa Cruz, đã xem lại cục vật chất bí ẩn này."
+    },
+    {
+     "t": "p",
+     "text": "Thay vì tìm cách xác định liệu nó có thực sự tồn tại hay không, họ đặt một câu hỏi khác: Nếu nó có thật, nó có thể dạy chúng ta điều gì về vật chất tối – và cần những quan sát nào để tìm ra điều đó?"
+    },
+    {
+     "t": "p",
+     "text": "Đầu mối đầu tiên nằm ở một hạn chế cơ bản trong các phép đo pulsar ban đầu: Tất cả các pulsar được dùng trong phân tích đều nằm ngoài ranh giới mô hình của subhalo được đề xuất."
+    },
+    {
+     "t": "p",
+     "text": "Nhìn từ bên ngoài, những cách phân bố khối lượng rất khác nhau vẫn có thể tạo ra lực hút hấp dẫn giống nhau. Cho dù khối lượng đó tập trung trong một vật thể đặc hay trải rộng khắp một đám mây vật chất tối khổng lồ, các pulsar không thể phân biệt được giữa hai trường hợp này."
+    },
+    {
+     "t": "p",
+     "text": "Và ngay cả khi vật thể đó là một subhalo vật chất tối, các lý thuyết khác nhau dự đoán những cấu trúc bên trong khác nhau. Một số cho rằng vật chất tối sẽ trở nên dày đặc hơn về phía trung tâm; một số khác lại dự đoán một lõi loãng hơn."
+    },
+    {
+     "t": "p",
+     "text": "Những khác biệt đó có thể cung cấp những đầu mối quan trọng về bản chất thực sự của vật chất tối."
+    },
+    {
+     "t": "p",
+     "text": "Vì vậy, thử thách tiếp theo là tìm cách nhìn vào bên trong một thứ không thể nhìn thấy được."
+    },
+    {
+     "t": "p",
+     "text": "Một lựa chọn là tìm thêm các pulsar – lý tưởng nhất là nằm bên trong subhalo được đề xuất. Việc đo thời gian cực kỳ chính xác của chúng có thể hé lộ cách cường độ của trường hấp dẫn thay đổi bên trong cấu trúc này, giúp các nhà nghiên cứu dựng lại được sự phân bố vật chất tối."
+    },
+    {
+     "t": "p",
+     "text": "Trong khi đó, những quan sát khác có thể giúp thu hẹp các khả năng. Hiện tượng thấu kính hấp dẫn (gravitational lensing) – sự bẻ cong ánh sáng do khối lượng gây ra – hoặc bức xạ từ vật chất rơi vào một hố đen có thể giúp xác định một vật thể đặc."
+    },
+    {
+     "t": "p",
+     "text": "Các quan sát tia gamma cũng có thể tìm kiếm những dấu hiệu của các hạt vật chất tối tiêu hủy nhau hoặc phân rã, trong khi dữ liệu từ sứ mệnh Gaia của Cơ quan Vũ trụ châu Âu có thể cho biết liệu có một nhóm sao mờ nào đồng hành cùng khối lượng bí ẩn này hay không."
+    },
+    {
+     "t": "p",
+     "text": "Và tất cả những điều này không chỉ giới hạn ở cấu trúc này. Bản thảo nghiên cứu này đưa ra một lộ trình có thể giúp các nhà thiên văn học tìm hiểu những đốm vật chất tối khác đang nghi là lẩn khuất trong dải Ngân Hà."
+    },
+    {
+     "t": "p",
+     "text": "Hiện tại, quầng vật chất tối nhỏ gần đó vẫn chỉ là một khả năng hấp dẫn chứ chưa được xác nhận là một phát hiện thật. Chúng ta có lẽ sẽ không có câu trả lời nếu không có thêm dữ liệu quan sát mới."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng nếu cục vật chất bí ẩn này hóa ra là thật, nó có thể mang lại cho các nhà thiên văn học một \"phòng thí nghiệm\" ở khoảng cách bất thường gần để nghiên cứu một trong những bí ẩn lớn nhất chưa được giải đáp của Vũ trụ."
+    },
+    {
+     "t": "p",
+     "text": "Bài báo này hiện có trên máy chủ bản thảo arXiv."
+    }
+   ]
+  },
+  {
+   "id": "9054dbc90ba1",
+   "order": 15,
+   "slug": "nam-sinh-gia-lai-lap-ky-luc-tot-nghiep-cua-dai-hoc-bach-khoa",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Nam sinh Gia Lai lập kỷ lục tốt nghiệp của Đại học Bách khoa TPHCM",
+   "sapo": "(Dân trí) - Dương Hồ Nam, quê Gia Lai, trở thành sinh viên đầu tiên tốt nghiệp sớm 1 năm với GPA tuyệt đối 4.0/4.0 tại Trường Đại học Bách khoa TPHCM.",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/giao-duc/nam-sinh-gia-lai-lap-ky-luc-tot-nghiep-cua-dai-hoc-bach-khoa-tphcm-20261130113342927.htm",
+   "published": "2026-11-30T04:48:23+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 1080,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/9054dbc90ba1-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/9054dbc90ba1-0.jpg",
+     "caption": "Dương Hồ Nam, nguyên học sinh Trường THPT Nguyễn Du, Gia Lai, tốt nghiệp cử nhân với điểm tuyệt đối 4.0/4.0, sớm 1 năm (Ảnh: NTCC).",
+     "w": 1020,
+     "h": 679
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Dương Hồ Nam, quê Gia Lai, trở thành sinh viên đầu tiên tốt nghiệp sớm 1 năm với GPA tuyệt đối 4.0/4.0 tại Trường Đại học Bách khoa TPHCM."
+    },
+    {
+     "t": "p",
+     "text": "Trong đợt tốt nghiệp cuối tháng 11, Dương Hồ Nam, chàng trai quê Gia Lai, ngành Khoa học máy tính, gây chú ý khi trở thành sinh viên đầu tiên của Trường Đại học Bách khoa, Đại học Quốc gia TPHCM, tốt nghiệp sớm một năm với điểm trung bình tích lũy (GPA) tuyệt đối 4.0/4.0. Nam còn sở hữu IELTS 7.5 và nhiều công bố nghiên cứu khoa học quốc tế."
+    },
+    {
+     "t": "p",
+     "text": "Trong ấn tượng của PGS.TS Quản Thành Thơ, Trưởng khoa Khoa học và Kỹ thuật máy tính, Dương Hồ Nam là một trong những sinh viên xuất sắc toàn diện nhất mà thầy từng biết."
+    },
+    {
+     "t": "p",
+     "text": "Việc tốt nghiệp sớm một năm với điểm trung bình tích lũy tuyệt đối 4.0/4.0 là thành tích chưa từng có tại Trường Đại học Bách khoa TPHCM kể từ khi trường chuyển sang sử dụng thang điểm 4."
+    },
+    {
+     "t": "p",
+     "text": "Dưới sự hướng dẫn của thầy Thơ, Nam không chỉ học vượt tiến độ mà còn sở hữu bảng thành tích nghiên cứu khoa học nổi bật, trong đó có bài báo là tác giả chính đăng trên Chaos, Solitons & Fractals - tạp chí khoa học thuộc nhóm Q1, chỉ số ảnh hưởng (IF) 5.7, nằm trong top 1,64% tạp chí uy tín nhất chuyên ngành lý thuyết phi tuyến."
+    },
+    {
+     "t": "p",
+     "text": "Lên kế hoạch học vượt từ năm nhất"
+    },
+    {
+     "t": "p",
+     "text": "Chia sẻ về hành trình bứt phá, Dương Hồ Nam cho biết ý định học vượt nhen nhóm từ học kỳ hai của năm nhất. Ban đầu, nam sinh đặt ra cột mốc này như một thử thách tự thân để rèn kỷ luật và sự tập trung, nhưng càng đi sâu, mục tiêu rút ngắn thời gian đào tạo càng trở nên rõ nét."
+    },
+    {
+     "t": "p",
+     "text": "Giai đoạn đầu tăng tốc, Hồ Nam đối mặt với áp lực lớn khi khối lượng kiến thức các môn học phân bổ dày đặc, khiến hạn nộp bài tập và lịch thi dồn vào cùng một thời điểm. Để giải bài toán này, Nam chủ động tìm kiếm nhóm bạn đồng hành có cùng mục tiêu."
+    },
+    {
+     "t": "p",
+     "text": "\"Việc cùng nhau thảo luận, chia sẻ tài liệu và giảng bài cho nhau ở những học phần chung giúp giảm tải đáng kể áp lực, đồng thời giúp em tối ưu quỹ thời gian để chinh phục các môn học khác\", Nam chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Bên cạnh việc học trên giảng đường, Nam sớm tham gia nghiên cứu khoa học sau khi được truyền cảm hứng từ các thế hệ sinh viên đi trước sở hữu nhiều công bố quốc tế."
+    },
+    {
+     "t": "p",
+     "text": "Tham gia nhóm nghiên cứu về Toán ứng dụng và Trí tuệ nhân tạo (AI), nam sinh chọn cách tiếp cận đi từ gốc rễ: không dừng lại ở việc chứng minh công thức hay đọc thuật toán trên giấy mà luôn tự lập trình, hiện thực hóa mô hình từ đầu để quan sát cách dữ liệu vận hành."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Mỗi khi đối mặt với bài toán thực tế có dữ liệu nhiễu hoặc mô hình vận hành chưa tối ưu, Nam lại quay về nền tảng toán học để lý giải và tinh chỉnh. Cách làm việc bài bản này giúp chàng trai Gia Lai liên tiếp gặt hái quả ngọt."
+    },
+    {
+     "t": "p",
+     "text": "Ngoài bài báo trên tạp chí Q1, Nam còn là tác giả chính của công bố xuất bản trên Communications in Computer and Information Science (nhóm Q4) và đồng tác giả một báo cáo khoa học tại hội nghị quốc tế hàng đầu về trí tuệ nhân tạo AAAI. Chàng tân cử nhân cũng trực tiếp tham gia đề tài phát triển chatbot hỗ trợ quy trình khám chữa bệnh cho bệnh nhân tại Bệnh viện Nguyễn Tri Phương."
+    },
+    {
+     "t": "p",
+     "text": "Xóa bỏ rào cản tự ti khi bước ra sân chơi quốc tế"
+    },
+    {
+     "t": "p",
+     "text": "Song song với nghiên cứu, Hồ Nam tích cực thử sức ở các đấu trường học thuật và giao lưu quốc tế. Nam sinh từng giành giải nhì Olympic AI sinh viên khu vực miền Nam và giải khuyến khích toàn quốc năm 2025; đồng thời tham gia chương trình trao đổi học kỳ hè tại Trường Khoa học và Công nghệ máy tính, Đại học Chiết Giang (Trung Quốc)."
+    },
+    {
+     "t": "p",
+     "text": "Theo Nam, việc bước ra khỏi vùng an toàn của giảng đường giúp em nhận ra tri thức thực tế luôn đa chiều và đòi hỏi khả năng thích ứng nhanh."
+    },
+    {
+     "t": "p",
+     "text": "Từng có xuất phát điểm là học sinh Trường THPT Nguyễn Du ở vùng miền núi Gia Lai, những trải nghiệm cọ xát với bạn bè quốc tế giúp nam sinh phá bỏ tâm lý tự ti, rèn sự tự tin khi trình bày ý tưởng bằng ngoại ngữ và biết lắng nghe phản biện."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi nhận ra sinh viên Việt Nam hoàn toàn đủ năng lực cạnh tranh sòng phẳng ở môi trường quốc tế nếu có sự chuẩn bị nghiêm túc và bài bản\", Nam nói."
+    },
+    {
+     "t": "p",
+     "text": "Trái ngược với hình dung của nhiều người về một sinh viên công nghệ chỉ gắn mình với phòng thí nghiệm và những dòng mã, Hồ Nam còn là gương mặt năng nổ trong công tác Đoàn - Hội và hoạt động tình nguyện. Chàng trai 3 năm liền đạt danh hiệu \"Sinh viên 5 tốt\" cấp trường, 2 năm liền đạt danh hiệu cấp Đại học Quốc gia TPHCM và cấp thành phố."
+    },
+    {
+     "t": "p",
+     "text": "Với Nam, hoạt động phong trào chính là mảnh ghép giúp quãng đời sinh viên trọn vẹn, mang lại những kỹ năng mà sách vở khó có thể truyền tải hết như khả năng lãnh đạo, giao tiếp, xử lý khủng hoảng khi tổ chức sự kiện và sự thấu cảm với cộng đồng."
+    },
+    {
+     "t": "p",
+     "text": "Tân thủ khoa gửi gắm thông điệp tới các bạn trẻ đang ấp ủ dự định nghiên cứu khoa học: \"Đừng đợi đến khi cảm thấy mình đủ giỏi mới bắt đầu, hãy bắt đầu để trở nên giỏi hơn\"."
+    },
+    {
+     "t": "p",
+     "text": "Sau khi khép lại hành trình đại học với thành tích nổi bật, Dương Hồ Nam đang hướng đến một mục tiêu mới: tìm kiếm học bổng để tiếp tục học tập, nghiên cứu ở bậc cao hơn trong lĩnh vực liên quan đến Trí tuệ nhân tạo (AI) tại Trung Quốc và một số quốc gia Đông Âu."
+    }
+   ]
+  },
+  {
+   "id": "4d9b5d27760a",
+   "order": 16,
+   "slug": "ha-noi-hai-anh-em-tieu-hoc-gianh-27-huy-chuong-khieu-vu-the",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Hà Nội: Hai anh em tiểu học giành 27 huy chương khiêu vũ thể thao trong một năm",
+   "sapo": "TPO - Với 27 huy chương tại 4 giải khiêu vũ thể thao trong năm 2026, hai anh em Lê Quang Huy và Lê Minh Châu, học sinh Trường Tiểu học I-sắc Niu-tơn (Hà Nội), đã ghi dấu ấn bằng tài năng và sự bền bỉ trong tập luyện.",
+   "author": "Hà Linh",
+   "source_name": "Tiền Phong",
+   "source_url": "https://tienphong.vn/ha-noi-hai-anh-em-tieu-hoc-gianh-27-huy-chuong-khieu-vu-the-thao-trong-mot-nam-post1898346.tpo",
+   "published": "2026-11-29T23:38:44+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 892,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/4d9b5d27760a-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/4d9b5d27760a-0.jpg",
+     "caption": "Em Lê Minh Châu 6 tuổi trong một lần thi đấu",
+     "w": 1280,
+     "h": 854
+    },
+    {
+     "src": "img/2026-12-01/4d9b5d27760a-1.jpg",
+     "caption": "Hai anh em nhận giải thưởng tại giải Vô địch khiêu vũ thể thao và đồng diễn cúp báo Thiếu niên Tiền Phong và Nhi đồng mở rộng năm 2026.",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Chung niềm đam mê chinh phục sàn đấu"
+    },
+    {
+     "t": "p",
+     "text": "Em Lê Minh Châu 6 tuổi, học sinh lớp 1G5 đã thử sức trên nhiều sàn đấu khiêu vũ thể thao cấp quốc gia."
+    },
+    {
+     "t": "p",
+     "text": "Ngay trong lần đầu tiên tham dự Giải Cúp Khiêu vũ thể thao toàn quốc năm 2026, diễn ra từ ngày 12 - 16/11 năm nay, Minh Châu đã giành 2 huy chương đồng."
+    },
+    {
+     "t": "p",
+     "text": "Cũng tại giải đấu này, anh trai của Minh Châu là Lê Quang Huy, học sinh lớp 4G4, học cùng trường cũng có màn thể hiện ấn tượng khi mang về 7 huy chương, gồm 2 huy chương vàng, 3 huy chương bạc và 2 huy chương đồng."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Mới đây, Quang Huy tiếp tục khẳng định năng lực tại Giải Khiêu vũ thể thao Hà Nội mở rộng năm 2026 với 5 huy chương vàng và 1 huy chương đồng."
+    },
+    {
+     "t": "p",
+     "text": "Theo tin từ gia đình của Minh Châu là Lê Quang Huy, trước khi ghi dấu ấn tại giải cấp quốc gia, hai anh em đã có những thành tích đáng chú ý tại giải Dance for Life do Báo Thiếu niên Tiền phong và Nhi đồng tổ chức hồi tháng 10."
+    },
+    {
+     "t": "p",
+     "text": "Quang Huy giành 4 huy chương vàng, trong khi Minh Châu mang về 1 huy chương vàng, 1 huy chương bạc và 3 huy chương đồng."
+    },
+    {
+     "t": "p",
+     "text": "Khả năng thi đấu của Quang Huy còn được thể hiện ở nội dung đôi thiếu nhi tại Giải Vô địch Khiêu vũ thể thao quốc tế mở rộng Thăng Long 2026 (TLOC), với 2 huy chương vàng ở điệu Jive và Samba, 1 huy chương bạc ở điệu Rumba. Như vậy, chỉ trong năm 2026, hai anh em đã thi đấu và mang về 27 huy chương các loại."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Nuôi dưỡng năng khiếu từ tuổi học đường"
+    },
+    {
+     "t": "p",
+     "text": "Gia đình chia sẻ, đằng sau những tấm huy chương là một hành trình nỗ lực tập luyện quên ngày đêm của hai em. Niềm đam mê ấy, được bắt đầu từ niềm yêu thích khiêu vũ của cha mẹ. Sau đó, gia đình khuyến khích Quang Huy bắt đầu tập luyện khi bước vào lớp 1, còn Minh Châu làm quen với những bước nhảy từ năm 4 tuổi."
+    },
+    {
+     "t": "p",
+     "text": "Đến nay, Quang Huy đã có 3 năm gắn bó với khiêu vũ thể thao, còn Minh Châu theo đuổi bộ môn này được khoảng gần hai năm. Song song với việc học văn hóa tại trường, hai anh em kiên trì đều đặn việc tập luyện 4 buổi tập mỗi tuần."
+    },
+    {
+     "t": "p",
+     "text": "\"Có những thời điểm con bị phồng rộp ở lòng bàn chân, xong bị chai lại. Nhiều hôm đi tập về đau quá, con bật khóc nhưng rồi được bố mẹ động viên nên xốc lại tinh thần để tiếp tục tập luyện\", mẹ Huy nói."
+    },
+    {
+     "t": "p",
+     "text": "Dù khác nhau về độ tuổi và kinh nghiệm thi đấu, cả hai có chung niềm yêu thích với âm nhạc và những bước nhảy. Từ những buổi tập thường ngày đến các giải đấu lớn, khiêu vũ thể thao trở thành sợi dây gắn kết đặc biệt, mang đến cho Quang Huy và Minh Châu cơ hội cùng trải nghiệm, chinh phục thử thách."
+    },
+    {
+     "t": "p",
+     "text": "Ngoài việc dành nhiều thời gian luyện tập môn năng khiếu, Huy không lơ là nhiệm vụ học tập. Từ lớp 1 đến lớp 3, nam sinh đều đạt danh hiệu học sinh xuất sắc."
+    },
+    {
+     "t": "p",
+     "text": "Cô Nguyễn Diệu Thuý, huấn luyện viên Trung tâm văn hoá thể thao phường Cầu Giấy chia sẻ, điều đáng quý ở Huy và Minh Châu là sự chăm chỉ, tinh thần cầu tiến và ý chí kiên trì trong suốt quá trình tập luyện."
+    },
+    {
+     "t": "p",
+     "text": "Đối với DanceSport, kỹ thuật luôn là nền tảng quan trọng hàng đầu. Đặc biệt, khi rèn luyện kỹ thuật cho các bạn nhỏ ở lứa tuổi lớp 1, lớp 2 là cả một hành trình không hề đơn giản. Ở độ tuổi này, các con thường thích vận động tự do, thích bay nhảy và khám phá, trong khi DanceSport lại đòi hỏi sự tập trung, tính kỷ luật, sự chính xác và khả năng kiểm soát cơ thể rất cao."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng bằng sự quyết tâm nỗ lực, Huy và Châu đã từng bước tiếp thu những kỹ thuật cơ bản, xây dựng nền tảng chuyên môn và trưởng thành hơn qua từng buổi tập. Mỗi phần thi kéo dài vài phút nhưng thí sinh phải tập luyện nhiều giờ, hoàn thiện từng động tác, làm chủ nhịp điệu và ở nội dung thi đấu đôi, phối hợp ăn ý với bạn nhảy. Việc duy trì lịch tập bên cạnh chương trình học ở trường cũng giúp Quang Huy và Minh Châu rèn luyện tính tự giác, sự tập trung và kỷ luật từ nhỏ."
+    },
+    {
+     "t": "p",
+     "text": "Với Quang Huy và Minh Châu, giá trị của khiêu vũ thể thao không dừng lại ở những tấm huy chương. Từ niềm yêu thích được cha mẹ khơi mở, hai anh em đã tìm thấy một đam mê chung để cùng tập luyện mỗi ngày."
+    },
+    {
+     "t": "h",
+     "text": "Từ múa côn nhị khúc đến hát chầu văn ở Hoa hậu Việt Nam"
+    },
+    {
+     "t": "h",
+     "text": "HLV Trương Minh Sang mạo hiểm khiếu nại, Hải Khang vào chung kết nhảy chống Asiad 20"
+    },
+    {
+     "t": "h",
+     "text": "8 anh trai treo ngược người, đưa ca trù, Tấm Cám lên sân khấu"
+    }
+   ]
+  },
+  {
+   "id": "885456f9ef57",
+   "order": 17,
+   "slug": "chang-trai-hre-khoi-nghiep-tu-san-pham-que-huong-thu-nhap-40",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Chàng trai Hrê khởi nghiệp từ sản phẩm quê hương, thu nhập 40 triệu đồng/tháng",
+   "sapo": "Khởi nghiệp từ việc phát triển các sản phẩm từ cây quế, Đinh Lê Tuấn Anh (người Hrê) không chỉ tạo thu nhập 40 triệu đồng/tháng cho bản thân mà còn mang lại sinh kế cho bà con.",
+   "author": "Thanh Hùng",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/chang-trai-hre-khoi-nghiep-tu-san-pham-que-huong-tao-sinh-ke-cho-nhieu-ba-con-2580183.html",
+   "published": "2026-11-30T14:37:58+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 1145,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/885456f9ef57-lead.jpg",
+     "caption": "",
+     "w": 797,
+     "h": 418
+    },
+    {
+     "src": "img/2026-12-01/885456f9ef57-0.jpg",
+     "caption": "Đinh Lê Tuấn Anh (sinh năm 1992, người Hrê, Gia Lai) khởi nghiệp bằng việc phát triển các sản phẩm từ cây quế, tạo thu nhập cho bản thân và mang lại sinh kế mới cho nhiều bà con dân tộc thiểu số.",
+     "w": 886,
+     "h": 1019
+    },
+    {
+     "src": "img/2026-12-01/885456f9ef57-1.jpg",
+     "caption": "Chàng trai người Hrê Đinh Lê Tuấn Anh được Bộ trưởng Bộ Dân tộc và Tôn giáo tặng Bằng khen vì đã có thành tích xuất sắc, tiêu biểu trong công tác năm 2025.",
+     "w": 1280,
+     "h": 921
+    },
+    {
+     "src": "img/2026-12-01/885456f9ef57-2.jpg",
+     "caption": "Nam sinh người Tày giành giải Nhì quốc gia môn Tiếng Anh, đỗ ĐH Ngoại thương",
+     "w": 1008,
+     "h": 683
+    },
+    {
+     "src": "img/2026-12-01/885456f9ef57-3.jpg",
+     "caption": "Nữ sinh cùng 2 bà nội và ngoại đi thi khởi nghiệp, giành giải Ba toàn quốc",
+     "w": 1192,
+     "h": 794
+    },
+    {
+     "src": "img/2026-12-01/885456f9ef57-4.jpg",
+     "caption": "Cán bộ Đoàn 9X xây nhà cho bà con nghèo không lấy tiền công",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Từng được vinh danh tại Lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số tiêu biểu, xuất sắc qua các năm, nhiều người trẻ đang tiếp tục hành trình cống hiến cho quê hương bằng tri thức, bản lĩnh và tình yêu bản sắc dân tộc. Không chỉ khởi nghiệp, phát triển kinh tế, họ còn góp phần gìn giữ văn hóa, tạo sinh kế, mở ra cơ hội cho cộng đồng. VietNamNet giới thiệu tuyến bài “Khởi nguồn từ bản sắc, lan tỏa giá trị cộng đồng\", chia sẻ những câu chuyện đẹp về khát vọng vươn lên và trách nhiệm với quê hương."
+    },
+    {
+     "t": "h",
+     "text": "Sáng kiến khởi nghiệp từ sản phẩm đặc trưng vùng miền"
+    },
+    {
+     "t": "p",
+     "text": "Năm 2019, khi đang là công chức tư pháp của UBND xã An Hưng (tỉnh Bình Định cũ) với mức lương ổn định, Đinh Lê Tuấn Anh quyết định rẽ hướng. Ở quê hương anh, cây quế từng có thời điểm bị lãng quên. Người dân ngại trồng vì quế lâu năm mới cho thu hoạch, giá bán lại thấp nên không mấy mặn mà."
+    },
+    {
+     "t": "p",
+     "text": "Nhận thấy tiềm năng từ cây quế trên địa bàn, Tuấn Anh dành thời gian đến tỉnh Quảng Ngãi học hỏi nghề làm nhang."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2024, anh mạnh dạn vay ngân hàng 100 triệu đồng, cùng 400 triệu đồng tiền tích lũy đầu tư nhà xưởng, máy móc tại thôn để sản xuất hương, nụ quế."
+    },
+    {
+     "t": "p",
+     "text": "\"Thời gian đầu khởi nghiệp , tôi chỉ cảm thấy tiếc nuối vì thấy nghề quế của cha ông dần bị lãng quên, chứ không chuyên về kinh doanh. Muốn hồi sinh lại nghề với cây quế nên vợ chồng tôi phải phải học lại từ đầu”, Tuấn Anh nói."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nghĩ là làm, vợ chồng Tuấn Anh thành lập Hợp tác xã Dịch vụ và Dược liệu An Lão, phát triển sản phẩm từ vùng nguyên liệu bản địa (quế, sả rừng, cỏ ngọt) gắn với văn hóa ẩm thực và bảo tồn thiên nhiên."
+    },
+    {
+     "t": "p",
+     "text": "“Rời công việc Nhà nước khá ổn định để khởi nghiệp là quyết định không hề dễ dàng, nhưng tôi muốn thử sức với đam mê. Tôi chọn cây quế vì đây là lợi thế của địa phương, vừa giúp bản thân làm ăn vừa tạo đầu ra cho bà con”, anh nói."
+    },
+    {
+     "t": "p",
+     "text": "Từ nỗ lực của chàng trai sinh năm 1992, hương quế tưởng đã “ngủ quên” giữa đại ngàn, dần được đánh thức. Năm 2025, mỗi tháng, cơ sở xuất bán gần 1 tấn sản phẩm."
+    },
+    {
+     "t": "p",
+     "text": "Bên cạnh đó, anh còn phát triển các dòng sản phẩm như muối chấm bột quế, trà quế, vỏ quế khô… để nâng cao giá trị nông sản địa phương. Không chỉ mang về thu nhập cho bản thân, mô hình khởi nghiệp của anh cũng tạo sinh kế cho nhiều bà con người dân tộc thiểu số trên địa bàn."
+    },
+    {
+     "t": "h",
+     "text": "Tạo sinh kế cho bà con dân tộc thiểu số"
+    },
+    {
+     "t": "p",
+     "text": "Hiện nay, mỗi tháng, cơ sở của Tuấn Anh thu mua hơn 600 kg quế thô, sản xuất được nhang quế nụ đạt chuẩn OCOP 3 sao cung cấp cho thị trường, đạt lợi nhuận khoảng 450 triệu đồng/năm. Từ đó, mang về thu nhập cho bản thân gần 40 triệu đồng/tháng và tạo công ăn việc làm cho 10 lao động dân tộc thiểu số với mức lương từ 6 đến gần 10 triệu/tháng. Trong khi trước đây, người dân đi làm keo chỉ có thu nhập khoảng 120 nghìn đồng/ngày công và đạt khoảng 3 triệu đồng/tháng."
+    },
+    {
+     "t": "p",
+     "text": "Với tinh thần khởi nghiệp, chàng trai người Hrê được vinh danh tại lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số xuất sắc, tiêu biểu năm 2025 do Bộ Dân tộc và Tôn giáo tổ chức."
+    },
+    {
+     "t": "p",
+     "text": "Tuấn Anh chia sẻ, sau lễ tuyên dương, bản thân anh có nhiều thay đổi. “Trước đây, tôi chỉ nghĩ đơn giản là bán giúp bà con có thêm sinh kế. Sau khi nhận được sự quan tâm của Nhà nước, tôi cảm thấy trách nhiệm hơn và cũng có định hướng rõ ràng hơn, tầm nhìn xa hơn cho sản phẩm”, Tuấn Anh nói."
+    },
+    {
+     "t": "p",
+     "text": "Đầu năm nay, anh đầu tư khoảng 350 triệu đồng để nâng cấp xưởng, mua thêm máy móc phục vụ sản xuất như máy rọc quế, máy tán bột... Thời gian gần đây, Tuấn Anh tiếp tục mở rộng thị trường qua kênh bán hàng online, thay vì chỉ tập trung vào các kênh truyền thống."
+    },
+    {
+     "t": "p",
+     "text": "Anh cũng định hướng bà con nâng cao chất lượng của cây quế và hoàn thiện vùng trồng để nâng sản lượng lớn, hướng tới thị trường xuất khẩu."
+    },
+    {
+     "t": "p",
+     "text": "“Trước mắt, tôi muốn xây dựng theo hướng đạt chứng chỉ cây trồng hữu cơ và định danh vùng trồng, nhằm nâng giá trị cây quế và cũng là yêu cầu bắt buộc nếu muốn xuất khẩu ra thị trường ngoài nước”, anh nói."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Tuấn Anh đặt mục tiêu nâng cấp, sản xuất được nhang quế nụ đạt chuẩn OCOP 4 sao, có thể cung cấp cho thị trường xuất khẩu."
+    },
+    {
+     "t": "p",
+     "text": "Để thuận lợi hơn cho quá trình kinh doanh, anh đã phát triển mô hình công ty bên trong hợp tác xã với định hướng sản xuất những sản phẩm, mặt hàng từ quế. Tháng 9 vừa qua, Công ty TNHH Hương quế B’rê của gia đình anh nhận Giải thưởng Lương Định Của năm 2026 do T.Ư Đoàn TNCS Hồ Chí Minh trao tặng."
+    },
+    {
+     "t": "p",
+     "text": "Với chàng trai Hrê, niềm vui lớn nhất không chỉ là tạo thu nhập cho bản thân mà còn tạo sinh kế cho bà con dân tộc thiểu số trên địa bàn. Song, điều anh còn trăn trở là có thể nâng thu nhập của người lao động từ 9 triệu lên khoảng 12 triệu đồng/tháng."
+    },
+    {
+     "t": "p",
+     "text": "Anh cũng nhắn nhủ các bạn trẻ người dân tộc thiểu số trên cả nước: “Khi đào sâu vào văn hóa của dân tộc, địa phương mình, sẽ có rất nhiều thứ có thể khai thác và phát triển kinh tế\"."
+    },
+    {
+     "t": "p",
+     "text": "Theo Tuấn Anh, mỗi dân tộc đều có đặc trưng và thế mạnh riêng. Do đó, thay vì nhìn quá xa xôi hay nghĩ rằng phải là những điều to tát, chúng ta hãy nhìn vào bản sắc, văn hóa của dân tộc, địa phương mình để tìm ra những giá trị có thể phát triển thành sản phẩm, mô hình kinh doanh."
+    },
+    {
+     "t": "p",
+     "text": "\"Hãy đi từ những điều gần gũi nhất như món ăn, du lịch trải nghiệm... Khởi nghiệp có nhiều khó khăn nhưng nếu kiên trì và làm bài bản thì cơ hội vẫn rất rộng mở. Điều quan trọng là chúng ta dám nghĩ, dám làm, dám đào sâu tìm hiểu những nét đẹp văn hóa, phong tục của dân tộc”, Tuấn Anh nói."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "img",
+     "i": 5
+    }
+   ]
+  },
+  {
+   "id": "8546d3db6c42",
+   "order": 18,
+   "slug": "nam-thanh-nien-36-tuoi-ke-ve-hanh-trinh-xuyen-viet-keo-dai-3",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Nam thanh niên 36 tuổi kể về hành trình xuyên Việt kéo dài 36 ngày",
+   "sapo": "(Dân trí) - Ở tuổi 36, thay vì tổ chức sinh nhật bằng một buổi tiệc hay chuyến nghỉ dưỡng ngắn ngày, anh Trần Hửu Đức (Khánh Hòa) chọn cách tự thưởng cho",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/nam-thanh-nien-36-tuoi-ke-ve-hanh-trinh-xuyen-viet-keo-dai-36-ngay-20261128160720528.htm",
+   "published": "2026-11-30T14:10:50+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1436,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/8546d3db6c42-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/8546d3db6c42-0.jpg",
+     "caption": "Anh Trần Hửu Đức cùng chiếc ô tô cũ trong hành trình xuyên Việt kéo dài 36 ngày (Ảnh: Nhân vật cung cấp).",
+     "w": 1270,
+     "h": 1906
+    },
+    {
+     "src": "img/2026-12-01/8546d3db6c42-1.jpg",
+     "caption": "Anh Đức tận dụng không gian bên trong xe để nghỉ ngơi sau mỗi ngày di chuyển (Ảnh: Nhân vật cung cấp).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-01/8546d3db6c42-2.jpg",
+     "caption": "Anh Đức tận hưởng khoảng thời gian thư thả giữa thiên nhiên trong hành trình xuyên Việt (Ảnh: Nhân vật cung cấp).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-01/8546d3db6c42-3.jpg",
+     "caption": "Sau mỗi ngày di chuyển, anh Đức thường dừng chân tại những nơi có cảnh đẹp để nấu ăn và nghỉ ngơi (Ảnh: Nhân vật cung cấp).",
+     "w": 1280,
+     "h": 1920
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Ở tuổi 36, thay vì tổ chức sinh nhật bằng một buổi tiệc hay chuyến nghỉ dưỡng ngắn ngày, anh Trần Hửu Đức (Khánh Hòa) chọn cách tự thưởng cho mình một hành trình xuyên Việt kéo dài 36 ngày."
+    },
+    {
+     "t": "p",
+     "text": "Biến xe cũ thành \"nhà di động\""
+    },
+    {
+     "t": "p",
+     "text": "Anh Trần Hửu Đức (36 tuổi, phường Nha Trang, Khánh Hòa) đang làm công việc hỗ trợ người chơi bộ môn lặn tự do. Bởi vậy, anh thường bận rộn vào mùa hè, nên tranh thủ những tháng cuối năm để thực hiện các chuyến đi dài."
+    },
+    {
+     "t": "p",
+     "text": "Năm 35 tuổi, anh đã có chuyến xuyên Việt đầu tiên. Năm nay, anh tiếp tục lái ô tô thực hiện hành trình xuyên Việt trong 36 ngày để mừng sinh nhật tuổi 36."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi nghĩ lấy số tuổi làm số ngày đi xuyên Việt cũng là một cách thú vị để tự mừng sinh nhật và khám phá nơi mình sinh ra, lớn lên\", anh Đức chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Nghĩ là làm, anh Đức \"tân trang\" chiếc ô tô cũ vốn được dùng để chở dụng cụ lặn mỗi khi đi làm, bố trí thêm những vật dụng cần thiết như chăn, gối, túi ngủ, lều, võng, nồi cơm điện... và một trạm điện di động để phục vụ sinh hoạt."
+    },
+    {
+     "t": "p",
+     "text": "\"Xe không quá rộng nhưng được tôi bố trí khá đầy đủ cho hành trình\", anh kể."
+    },
+    {
+     "t": "p",
+     "text": "Ban ngày, khoang phía sau xe là nơi chứa hành lý và các vật dụng cá nhân. Khi đêm xuống, anh Đức gập ghế, kéo những tấm ván gỗ đã chuẩn bị sẵn lại với nhau để tạo thành chỗ nằm dài khoảng 1,8m. Phần ghế lái và ghế phụ cũng được tận dụng để sắp xếp thêm đồ đạc khi xe dừng nghỉ."
+    },
+    {
+     "t": "p",
+     "text": "Suốt hành trình, đa số đêm anh Đức ngủ ngay trên xe, đôi khi dựng lều hoặc mắc võng để ngủ. Khi ghé các quán cà phê, anh tranh thủ sạc lại trạm điện di động để phục vụ sinh hoạt."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Anh Đức cho biết, đối với những chuyến đi đường dài, việc kiểm tra phương tiện rất quan trọng. Người lái nên kiểm tra lốp, áp suất lốp, dầu nhớt, nước làm mát, hệ thống phanh, đèn chiếu sáng và chuẩn bị lốp dự phòng, dụng cụ sửa chữa cơ bản."
+    },
+    {
+     "t": "p",
+     "text": "Đặc biệt, cần tính toán chỗ ngủ sao cho có đủ không gian duỗi người, không cản trở việc lấy đồ và bảo đảm an toàn khi nghỉ qua đêm."
+    },
+    {
+     "t": "p",
+     "text": "“Thời gian qua, chiếc ô tô trở thành \"nhà di động\" của tôi. Ngủ trong xe cũng khá thoải mái, bất tiện nhất trong hành trình có lẽ là tìm chỗ tắm, vệ sinh cá nhân. Tôi thường ghé các cây xăng hoặc quán cà phê có khu vực dành cho tài xế đường dài. Thậm chí có hôm tôi tắm suối”, anh kể."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Sống một mình tại Nha Trang, anh Trần Hửu Đức không có người trông nom chó cưng nếu vắng nhà hơn một tháng. Vì vậy, khi lên kế hoạch xuyên Việt, anh quyết định đưa Lucky, chú chó giống Bull Terrier, đi cùng."
+    },
+    {
+     "t": "p",
+     "text": "Đây cũng là lần đầu Lucky theo chủ đi xa qua nhiều vùng khí hậu khác nhau. Khi đến các tỉnh miền Bắc, thời tiết lạnh khiến chú chó có phần khó thích nghi. Song, Lucky lại chính là \"cầu nối\" để anh Đức có thể kết thêm nhiều bạn mới."
+    },
+    {
+     "t": "p",
+     "text": "“Với ngoại hình đặc trưng, Lucky thường thu hút sự chú ý của những người xung quanh. Nhiều người tò mò đến hỏi thăm, vuốt ve và chơi đùa với chú chó. Nhờ đó, tôi có thêm cơ hội làm quen, trò chuyện với mọi người”, anh Đức chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Những cuộc gặp gỡ đáng nhớ trên hành trình xuyên Việt"
+    },
+    {
+     "t": "p",
+     "text": "Mỗi ngày, anh Đức di chuyển khoảng 150-200km, với tổng quãng đường dự kiến khoảng 6.000km. Dù đã chuẩn bị trước, anh vẫn phải làm quen với thời tiết và đường sá khác nhau khi đi qua nhiều vùng miền. Bên cạnh đó, việc giữ sức khỏe để có thể lái xe mỗi ngày cũng là một thử thách."
+    },
+    {
+     "t": "p",
+     "text": "\"Đi xuyên Việt thực sự không nhàn như nhiều người nghĩ. Khó nhất là phải giữ tỉnh táo để lái xe cả ngày, đến tối lại cần ngủ đủ giấc để hôm sau tiếp tục. Thời tiết thay đổi liên tục, bữa ăn cũng thất thường. Có những nơi đồ ăn không hợp khẩu vị nên tôi phải thay đổi thói quen ăn uống\", anh Đức chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Trên đường đi, chiếc xe cũng gặp một số sự cố. Tại Quảng Trị, xe bị hỏng van lốp, anh phải ghé tiệm sửa chữa ven đường để thay. Đến Lạng Sơn, xe tiếp tục bị thủng lốp. Tuy nhiên, sự cố ở Lạng Sơn lại đem đến cho anh một kỷ niệm đáng nhớ. Lúc loay hoay tìm cách xử lý, anh may mắn gặp một người đàn ông nhiệt tình giúp đỡ."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi và anh ấy hoàn toàn xa lạ, nhưng anh ấy vẫn nhiệt tình giúp đỡ, từ việc cho mượn xe máy đến đồ nghề để đi vá lốp. Sự giúp đỡ ấy khiến tôi cảm thấy ấm lòng và có thêm niềm tin vào những điều tốt đẹp trên đường đi\", anh kể."
+    },
+    {
+     "t": "p",
+     "text": "Trên đường, anh Đức thường dừng lại hỏi đường, mua rau, mua thịt hoặc trò chuyện với người dân. Khi biết anh từ xa đến, nhiều người chủ động giới thiệu những địa điểm đẹp, hướng dẫn các cung đường đáng trải nghiệm."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Trong hành trình, Tuyên Quang là một trong những địa phương để lại nhiều ấn tượng với anh Đức nhất. Anh dành 6 ngày khám phá vùng đất này, đặc biệt yêu thích cung đường đèo Mã Pí Lèng và cảnh sông Nho Quế nhìn từ trên cao."
+    },
+    {
+     "t": "p",
+     "text": "Thời tiết có lúc xuống khoảng 8 độ C khiến việc sinh hoạt trên ô tô không dễ dàng. Dù vậy, cảnh sắc vùng cao vẫn khiến anh say mê và muốn dành thêm thời gian khám phá."
+    },
+    {
+     "t": "p",
+     "text": "Một trải nghiệm khác mà anh Đức chưa từng có trước đây là tận mắt chứng kiến cảnh mây như tràn vào bên trong ô tô khi đi qua khu vực rừng thuộc Vườn quốc gia Phong Nha - Kẻ Bàng."
+    },
+    {
+     "t": "p",
+     "text": "\"Giữa con đường vắng, xung quanh là tán cây rậm rạp, từng đám mây bất ngờ lùa vào xe, tạo nên khung cảnh ấn tượng. Có những đoạn nắng lên, từng tia nắng xuyên qua tán lá rất đẹp. Tiếc là lúc đó tôi không kịp lấy máy ảnh ghi lại. Nếu có dịp quay lại, tôi vẫn muốn đi qua con đường này thêm lần nữa\", anh nói."
+    },
+    {
+     "t": "p",
+     "text": "Anh Đức dự trù khoảng 800.000 đồng mỗi ngày cho các khoản xăng xe, ăn uống và sinh hoạt. Nhờ ngủ lại trên ô tô, anh tiết kiệm được một phần chi phí thuê phòng. Một số điểm tham quan có thu phí khiến ngân sách phát sinh thêm, song đến gần cuối hành trình, tổng chi tiêu vẫn nằm trong dự tính."
+    },
+    {
+     "t": "p",
+     "text": "Theo anh, đi xuyên Việt nhiều ngày cần chuẩn bị đồ đạc vừa đủ, tránh mang quá nhiều khiến xe chật chội, khó tìm kiếm khi cần. Nếu đi qua nhiều vùng khí hậu khác nhau, nên chuẩn bị thêm quần áo ấm, áo mưa để chủ động khi thời tiết thay đổi."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Anh khuyên người có ý định tự nấu ăn trên đường có thể chuẩn bị thêm nồi nhỏ, chén đũa, hộp đựng thực phẩm cùng một số món ăn dễ bảo quản. Việc này giúp chủ động hơn trong ăn uống, nhất là khi dừng chân ở những nơi xa khu dân cư."
+    },
+    {
+     "t": "p",
+     "text": "Theo anh, với những chuyến xuyên Việt kéo dài 20-35 ngày, người đi nên dự trù khoảng 20-35 triệu đồng, tùy lịch trình và nhu cầu chi tiêu."
+    },
+    {
+     "t": "p",
+     "text": "Sau hai lần thực hiện hành trình xuyên Việt gắn với số tuổi, anh Đức đã có dự định tiếp tục lên đường trong dịp sinh nhật lần thứ 37. Chuyến đi tiếp theo dự kiến kéo dài 37 ngày, có thể đổi sang một chiếc xe khác và mở rộng hành trình mới."
+    },
+    {
+     "t": "p",
+     "text": "\"Quan trọng nhất vẫn là thời gian và sự quyết tâm. Khi đã quyết tâm thực hiện, bạn sẽ có động lực để đi đến cùng, thay vì bỏ cuộc giữa chừng. Đất nước ta còn rất nhiều nơi đẹp và mới lạ để chúng ta khám phá\", anh chia sẻ."
+    }
+   ]
+  },
+  {
+   "id": "93bfeb084235",
+   "order": 19,
+   "slug": "nha-phat-minh-dung-sau-cong-nghe-cd-va-dvd-qua-doi",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Nhà phát minh đứng sau công nghệ CD và DVD qua đời",
+   "sapo": "Ông sở hữu khoảng 70 bằng sáng chế, trong đó có công nghệ đọc dữ liệu bằng laser trên đĩa quang như CD và DVD.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/nha-phat-minh-dung-sau-cong-nghe-cd-va-dvd-qua-doi-185261129175257584.htm",
+   "published": "2026-11-30T00:25:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 485,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/93bfeb084235-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-01/93bfeb084235-0.jpg",
+     "caption": "Russell sở hữu 70 bằng sáng chế, đặt nền móng cho CD và DVD",
+     "w": 1100,
+     "h": 619
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Nhà vật lý người Mỹ James Torrance Russell, người có đóng góp quan trọng vào sự phát triển công nghệ ghi và phát lại dữ liệu quang học , đã qua đời ở tuổi 95 tại Bellevue, Washington (Mỹ)."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Trong suốt sự nghiệp kéo dài hơn 70 năm, Russell đã sở hữu khoảng 70 bằng sáng chế, nhiều trong số đó đã được Optical Recording Corporation mua lại và cấp phép cho các công ty điện tử tiêu dùng lớn như Sony và Philips. Tuy nhiên, ông được nhớ đến nhiều nhất với phát minh ra phương pháp đọc dữ liệu kỹ thuật số từ đĩa quang bằng tia laser, thay vì sử dụng bút stylus vật lý."
+    },
+    {
+     "t": "h",
+     "text": "Ít người biết nhà vật lý đứng sau công nghệ CD và DVD"
+    },
+    {
+     "t": "p",
+     "text": "Russell phát minh ra hệ thống này vào năm 1965 khi làm việc tại Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương thuộc Viện Tưởng niệm Battelle ở Richland, Washington. Ông đã nhận được nhiều bằng sáng chế cho các phát minh của mình vào các năm 1966 và 1969, trước khi chế tạo nguyên mẫu hoạt động đầu tiên vào năm 1973. Thiết bị này đã được hơn 100 công ty công nghệ thử nghiệm và đánh giá trong những năm tiếp theo."
+    },
+    {
+     "t": "p",
+     "text": "Sinh ngày 23.2.1931 tại Bremerton, Washington, Russell sớm bộc lộ niềm đam mê với điện tử khi làm việc cùng một thợ điện tại nhà máy sữa của cha mình. Ông bắt đầu sự nghiệp với tư cách là người học việc, kiếm được 7 xu một giờ, và tích lũy kinh nghiệm quý báu cho nghiên cứu sau này. Khi còn học trung học vào cuối những năm 1940, kiến thức về điện tử đã giúp ông có được công việc xây dựng một đài phát thanh ở Port Orchard, Washington."
+    },
+    {
+     "t": "p",
+     "text": "Russell tốt nghiệp cử nhân vật lý tại Reed College năm 1953 và sau đó gia nhập General Electric, nơi ông chế tạo máy hàn chùm tia điện tử đầu tiên trên thế giới tại các phòng thí nghiệm nghiên cứu của công ty ở Richland. Năm 1965, ông chuyển đến Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương thuộc Viện Tưởng niệm Battelle, nơi ông phát minh ra phương pháp ghi dữ liệu lên thiết bị lưu trữ quang học và phát lại bằng tia laser mà không cần tiếp xúc vật lý."
+    },
+    {
+     "t": "p",
+     "text": "Mặc dù Russell được nhiều người coi là người đứng sau cuộc cách mạng về phương tiện quang học trong những năm 1980 và 1990, một số chuyên gia cho rằng công nghệ ghi và phát lại phương tiện quang học ban đầu đã được tiến sĩ David Paul Gregg phát minh vào năm 1958, trước khi được các nhà nghiên cứu người Hà Lan như Pieter Kramer, Klaas Compaan và Gijs Bouwhuis cải tiến khi làm việc tại Philips."
+    }
+   ]
+  },
+  {
+   "id": "93b23710ec1f",
+   "order": 20,
+   "slug": "quan-pho-dung-can-cau-vot-xuong-ham-nuoc-dung-luc-4h-sang",
+   "section": "cuoi-tuan-di-dau",
+   "section_name": "Cuối tuần đi đâu",
+   "emoji": "🎡",
+   "title": "Quán phở dùng cần cẩu vớt xương hầm nước dùng lúc 4h sáng",
+   "sapo": "TP HCM 4h sáng, trong con hẻm thuộc cư xá Hàng không cũ, sọt xương bò được cần cẩu nhấc khỏi nồi nước dùng, trong mẻ khoảng 400 kg xương quán phở Dậu ninh bằng than, củi mỗi ngày.",
+   "author": "Tuấn Anh",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/quan-pho-dung-can-cau-vot-xuong-ham-nuoc-dung-luc-4h-sang-5150062.html",
+   "published": "2026-11-30T03:58:55+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 570,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-01/93b23710ec1f-lead.jpg",
+     "caption": "",
+     "w": 720,
+     "h": 405
+    },
+    {
+     "src": "img/2026-12-01/93b23710ec1f-0.jpg",
+     "caption": "Nhân viên quán dùng cần cẩu để vớt xương khỏi nồi nước dùng. Ảnh: Tuấn Anh",
+     "w": 1020,
+     "h": 682
+    },
+    {
+     "src": "img/2026-12-01/93b23710ec1f-1.jpg",
+     "caption": "Một góc không gian quán phở Dậu. Ảnh: Tuấn Anh",
+     "w": 1020,
+     "h": 682
+    },
+    {
+     "src": "img/2026-12-01/93b23710ec1f-2.jpg",
+     "caption": "Tô phở tái nạm giá 100.000 đồng. Ảnh: Tuấn Anh",
+     "w": 1020,
+     "h": 814
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "TP HCM 4h sáng, trong con hẻm thuộc cư xá Hàng không cũ, sọt xương bò được cần cẩu nhấc khỏi nồi nước dùng, trong mẻ khoảng 400 kg xương quán phở Dậu ninh bằng than, củi mỗi ngày."
+    },
+    {
+     "t": "p",
+     "text": "Quán phở Dậu nằm trên đường Nam Kỳ Khởi Nghĩa, phường Xuân Hòa, mở bán từ năm 1958. Khoảng 20 năm qua, quán lắp cần cẩu để đưa xương bò vào nồi và vớt ra sau khi hầm."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Hệ thống cần cẩu được lắp ở độ cao khoảng 4 m. Người nấu xếp xương bò vào sọt inox, sau đó vận hành cần cẩu để đưa xuống nồi nước dùng. Thiết bị cũng được dùng khi vớt xương sau quá trình hầm."
+    },
+    {
+     "t": "p",
+     "text": "Chủ quán cho biết mỗi ngày quán dùng khoảng 400 kg xương ống bò tươi nhập từ các lò mổ, ninh trong hai nồi nước dùng và chia làm hai đợt. Mỗi đợt xương được hầm khoảng 10 tiếng, đợt cho buổi sáng được vớt ra lúc khoảng 4h để chuẩn bị phục vụ khách."
+    },
+    {
+     "t": "p",
+     "text": "Theo chủ quán, cần cẩu giúp vận chuyển xương gọn gàng, giữ vệ sinh và hạn chế nguy cơ bỏng khi thao tác với nồi nước dùng lớn."
+    },
+    {
+     "t": "p",
+     "text": "Quán lấy tên của người chủ đầu tiên là bà Dậu, người gốc Nam Định, vùng có nghề làm phở truyền thống nổi tiếng đất Bắc, di cư vào Sài Gòn cuối thập niên 1950. Sau hơn 60 năm, quán vẫn nấu bằng than, củi như những ngày đầu và không phục vụ rau thơm, giá đỗ ăn kèm như nhiều quán phở Bắc khác ở TP HCM."
+    },
+    {
+     "t": "p",
+     "text": "Nước dùng được ninh từ xương ống bò cùng thảo quả, gừng nướng, hoa hồi, đinh hương, quế, khi chan vào tô có màu hổ phách trong. Tô phở chỉ có hành hoa và rau mùi. Thực khách có thể nêm thêm nước mắm và chanh, quán không phục vụ tương đen. Trên bàn có chén hành tây thái mỏng, thực khách có thể cho trực tiếp vào tô phở nóng hoặc trộn với nước mắm, thêm chút ớt để ăn như gỏi. Sợi bánh phở có bản nhỏ hơn kiểu truyền thống, theo người bán giúp bánh mềm dai và dễ gắp."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Thịt bò có 8 loại như tái, nạm, vè, gầu, gân, bắp, sụn, thịt chín nhừ, được dùng trong ngày. Quán còn phục vụ nước tiết hột gà và chén tủy. Nước tiết là nước dùng có một chút tiết (huyết), dùng để chần trứng gà, giống món trứng chần ăn kèm phở Bắc. Tủy được lấy từ xương ống bò ninh nhừ, phục vụ trong chén nhỏ."
+    },
+    {
+     "t": "p",
+     "text": "Anh Châu Nghĩa, 40 tuổi, ở phường Tân Định, lần đầu đến quán 10 năm trước và bất ngờ khi thấy hệ thống cần cẩu trong gian bếp. Theo anh, đây là cách làm ít gặp ở các hàng phở, nhất là những quán lâu năm. Anh nhận xét giá phở cao hơn mặt bằng chung nhưng \"tương xứng với sự đầu tư\" về nguyên liệu và quy trình chế biến."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Không gian quán bố trí mở, với bàn ghế dọc con hẻm và hiên căn nhà đối diện, phục vụ khoảng 200 khách cùng lúc. Quán chỉ bán buổi sáng, từ 5h đến gần 12h, giờ đông nhất từ 7h đến 9h. Cuối tuần có thể phải chờ khoảng 20 phút mới có bàn."
+    }
+   ]
+  }
+ ]
+}

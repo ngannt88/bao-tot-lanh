@@ -1,0 +1,3090 @@
+{
+ "date": "2026-12-02",
+ "paper": "LEVEL UP",
+ "tagline": "Mỗi ngày lên một cấp. Đọc hết là xong, hẹn mai nhé!",
+ "generated_at": "2026-12-02T07:30:05+07:00",
+ "sections": [
+  {
+   "id": "the-thao-dep",
+   "name": "Thể thao đẹp",
+   "emoji": "⚽"
+  },
+  {
+   "id": "kham-pha-khoa-hoc",
+   "name": "Khám phá khoa học",
+   "emoji": "🔬"
+  },
+  {
+   "id": "the-gioi-dong-vat",
+   "name": "Thế giới động vật",
+   "emoji": "🦈"
+  },
+  {
+   "id": "sang-tao-kien-truc",
+   "name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨"
+  },
+  {
+   "id": "guong-sang",
+   "name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟"
+  },
+  {
+   "id": "nguoi-va-viec",
+   "name": "Người và Việc",
+   "emoji": "💡"
+  },
+  {
+   "id": "cuoi-tuan-di-dau",
+   "name": "Cuối tuần đi đâu",
+   "emoji": "🎡"
+  },
+  {
+   "id": "kham-pha-the-gioi",
+   "name": "Khám phá thế giới",
+   "emoji": "🌏"
+  }
+ ],
+ "articles": [
+  {
+   "id": "fa3a24daeba3",
+   "order": 1,
+   "slug": "ngam-bau-troi-thang-12-nam-2026-nhung-dieu-can-biet-tu-nasa",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Ngắm bầu trời tháng 12 năm 2026: những điều cần biết từ NASA",
+   "sapo": "Tàu Europa Clipper bay sượt qua Trái Đất, mưa sao băng Geminids đạt cực điểm dưới bầu trời tối đen, và một siêu trăng khép lại năm cũ.",
+   "author": "",
+   "source_name": "NASA",
+   "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "published": "2026-12-01T17:00:05+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 746,
+   "translated": true,
+   "translated_from": "NASA",
+   "title_original": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "images": [
+    {
+     "src": "img/2026-12-02/fa3a24daeba3-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/fa3a24daeba3-0.jpg",
+     "caption": "Hình minh họa tàu vũ trụ Europa Clipper với các cánh pin năng lượng mặt trời dang rộng, bay ngang qua phía trước Trái Đất, có thể thấy Nam Mỹ bên dưới những đám mây xoáy, trên nền trời đen đầy sao.",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-02/fa3a24daeba3-1.jpg",
+     "caption": "Ảnh ghép bầu trời đêm cho thấy nhiều vệt sao băng sáng, thẳng đứng của mưa sao băng Geminids trên nền trời xanh thẫm đầy sao, phía trên một vùng sa mạc tối, những ngọn núi thấp và một tháp nước cũ gỉ sét ở bên trái.",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/fa3a24daeba3-2.jpg",
+     "caption": "Bản đồ sao cho thấy bầu trời đêm phía đông ngày 13 tháng 12 năm 2026, với đường chân trời kéo dài từ đông bắc đến đông nam. Chòm sao Gemini (Song Tử) được viền màu tím gần vị trí trung tâm phía trên, với điểm xuất phát của mưa sao băng Geminids được đánh dấu bên cạnh sao Pollux. Các sao được ghi tên xung quanh gồm Betelgeuse, Procyon và Sirius, trong khi sao Mộc và sao Hỏa xuất hiện xếp chồng thấp ở phía đông, ngay trên đường chân trời.",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-02/fa3a24daeba3-3.jpg",
+     "caption": "Một vầng trăng tròn lớn, sáng rực màu vàng nhạt mọc lên ngay phía sau các mái vòm trắng của một đài quan sát thiên văn, trên đỉnh một dãy núi tối lác đác cây cối, nổi trên nền trời chiều tím xám nhạt.",
+     "w": 1280,
+     "h": 850
+    },
+    {
+     "src": "img/2026-12-02/fa3a24daeba3-4.jpg",
+     "caption": "Hình đồ họa với tiêu đề \"Các tuần trăng tháng 12 năm 2026\" trên nền đen, thể hiện bốn tuần trăng từ trái sang phải kèm ngày tháng bên dưới: Trăng non ngày 8, Trăng bán nguyệt đầu tháng ngày 16, Trăng tròn ngày 23, và Trăng bán nguyệt cuối tháng ngày 30.",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Một chuyến thăm của tàu vũ trụ, một trận mưa sao băng, và một siêu trăng"
+    },
+    {
+     "t": "p",
+     "text": "Tàu Europa Clipper bay sượt qua Trái Đất, mưa sao băng Geminids đạt cực điểm dưới bầu trời tối đen, và một siêu trăng khép lại năm cũ."
+    },
+    {
+     "t": "h",
+     "text": "Những điểm nổi bật khi ngắm bầu trời"
+    },
+    {
+     "t": "li",
+     "text": "Ngày 3 tháng 12: Tàu Europa Clipper bay qua Trái Đất để lấy đà bằng lực hấp dẫn (gravity assist) trên đường đến sao Mộc."
+    },
+    {
+     "t": "li",
+     "text": "Đêm 13-14 tháng 12: Mưa sao băng Geminids đạt cực điểm. Trăng lưỡi liềm lặn sớm, để lại bầu trời tối đen thuận lợi cho việc ngắm sao băng."
+    },
+    {
+     "t": "li",
+     "text": "Ngày 21 tháng 12: Điểm chí (solstice) mang đến đêm dài nhất trong năm cho Bắc bán cầu và ngày dài nhất cho Nam bán cầu."
+    },
+    {
+     "t": "li",
+     "text": "Các buổi tối tháng 12: Hãy dò theo Đai sao Orion xuống tới sao Sirius, rồi tìm sao Betelgeuse và Procyon để vẽ ra hình Tam Giác Mùa Đông."
+    },
+    {
+     "t": "li",
+     "text": "Ngày 23 tháng 12: Hãy nhìn về hướng đông lúc hoàng hôn để ngắm siêu trăng."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "h",
+     "text": "Bản ghi lời bình"
+    },
+    {
+     "t": "p",
+     "text": "Một tàu vũ trụ hướng tới sao Mộc bay sượt qua Trái Đất, một trong những trận mưa sao băng đẹp nhất trong năm thắp sáng màn đêm, và một siêu trăng khép lại năm cũ."
+    },
+    {
+     "t": "p",
+     "text": "Đó là những tin đáng chú ý trong tháng 12."
+    },
+    {
+     "t": "p",
+     "text": "Ngày 3 tháng 12, tàu Europa Clipper của NASA sẽ bay trở lại Trái Đất trên hành trình tới mặt trăng băng giá Europa của Sao Mộc. Tàu sẽ dùng lực hấp dẫn của Trái Đất để đổi hướng bay và tăng tốc, chuẩn bị cho chuyến đi dài tới Sao Mộc."
+    },
+    {
+     "t": "p",
+     "text": "Europa Clipper dự kiến sẽ tới Sao Mộc vào năm 2030. Các em có thể xem công cụ \"Eyes on the Solar System\" của NASA để xem trước sự kiện này hoặc theo dõi trực tiếp theo thời gian thực."
+    },
+    {
+     "t": "p",
+     "text": "Tiếp theo là một trong những trận mưa sao băng đẹp nhất trong năm. Mưa sao băng Geminids đạt cực điểm vào đêm 13 và 14 tháng 12, với nhiều sao băng sáng có thể xuất hiện khắp bầu trời. Các sao băng này trông như xuất phát từ chòm sao Gemini (Song Tử), nhưng các em không cần nhìn thẳng vào chòm sao đó mới thấy được. Chỉ cần tìm một khoảng trời rộng, thoáng là được."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Hầu hết các trận mưa sao băng đến từ mảnh vụn của sao chổi. Nhưng Geminids thì khác. Những hạt bụi nhỏ của nó đến từ một vật thể giống tiểu hành tinh (asteroid). Năm nay, trăng lưỡi liềm sẽ lặn sớm vào buổi tối, để lại bầu trời tối hơn và điều kiện lý tưởng để quan sát mưa sao băng Geminids. Để xem rõ nhất, các em nên tránh xa ánh đèn thành phố, để mắt làm quen với bóng tối khoảng nửa giờ, rồi ngước nhìn lên trời."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Ngày 21 tháng 12, điểm chí mùa đông (winter solstice) sẽ đến. Ở Bắc bán cầu, đây là ngày ngắn nhất và đêm dài nhất trong năm. Ở Nam bán cầu thì ngược lại. Những đêm dài của tháng 12 là thời điểm tuyệt vời để quan sát \"Tam giác mùa đông\" (Winter Triangle), gồm ba ngôi sao sáng: Sirius, Betelgeuse và Procyon."
+    },
+    {
+     "t": "p",
+     "text": "Trước tiên, hãy tìm \"Đai của Orion\" (Orion's Belt). Nhìn theo ba ngôi sao đó hướng xuống đường chân trời để tìm Sirius, ngôi sao sáng nhất trên bầu trời đêm. Sau đó tìm Betelgeuse có màu đỏ ở vị trí \"vai\" của chòm sao Orion, và ngôi Procyon gần đó để hoàn thành hình tam giác."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Tháng 12 còn có một món quà ngắm trời thú vị nữa, đó là siêu trăng (supermoon). Mặt Trăng sẽ tròn đầy vào ngày 23 tháng 12. Siêu trăng xảy ra khi trăng tròn rơi vào lúc Mặt Trăng ở gần điểm gần Trái Đất nhất trên quỹ đạo của nó. Trăng có thể trông to và sáng hơn một chút so với trăng tròn bình thường, dù sự khác biệt này khá nhỏ."
+    },
+    {
+     "t": "p",
+     "text": "Dưới đây là các giai đoạn của Mặt Trăng trong tháng 12:"
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Các em có thể theo dõi tất cả các nhiệm vụ của NASA khám phá hệ Mặt Trời và xa hơn nữa tại trang NASA Science."
+    },
+    {
+     "t": "p",
+     "text": "Tôi là Raquel Villanueva từ Phòng Thí nghiệm Sức đẩy Phản lực (Jet Propulsion Laboratory) của NASA, và đó là nội dung \"What's Up\" tháng này."
+    }
+   ]
+  },
+  {
+   "id": "098c6e59bb76",
+   "order": 2,
+   "slug": "nu-hoang-toc-do-doan-truoc-se-pha-ky-luc-dai-hoi",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "'Nữ hoàng tốc độ' đoán trước sẽ phá kỷ lục Đại hội",
+   "sapo": "TP HCM Chân chạy Lê Thị Cẩm Tú phá kỷ lục tồn tại 16 năm ở nội dung 200m nữ, tại Đại hội Thể thao toàn quốc 2026.",
+   "author": "Đức Đồng",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/nu-hoang-toc-do-doan-truoc-se-pha-ky-luc-dai-hoi-5151089.html",
+   "published": "2026-12-01T09:02:25+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 715,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/098c6e59bb76-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-0.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 753
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-1.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 740
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-2.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 747
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-3.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 798
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-4.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-5.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 730
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-6.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 708
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-7.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 744
+    },
+    {
+     "src": "img/2026-12-02/098c6e59bb76-8.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 744
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "'Nữ hoàng tốc độ' đoán trước sẽ phá kỷ lục Đại hội"
+    },
+    {
+     "t": "p",
+     "text": "TP HCM Chân chạy Lê Thị Cẩm Tú phá kỷ lục tồn tại 16 năm ở nội dung 200m nữ, tại Đại hội Thể thao toàn quốc 2026."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nội dung chung kết 200m nữ diễn ra trưa 1/12 tại sân Thống Nhất với 8 VĐV tranh tài. Trong đó, những ứng viên sáng giá có Lê Thị Cẩm Tú (114 - An Giang), Hà Thị Thu (TP HCM), Phùng Thị Huệ (Hà Nội)..."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Cuộc tranh tài diễn ra hấp dẫn ở 150 m đầu. Nhưng ở 50 m cuối, Cẩm Tú bứt phá mạnh mẽ để vượt qua Phùng Thị Huệ và Hà Thị Thu để cán đích đầu tiên sau 23 giây 16."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Cuộc tranh tài diễn ra hấp dẫn ở 150 m đầu. Nhưng ở 50 m cuối, Cẩm Tú bứt phá mạnh mẽ để vượt qua Phùng Thị Huệ và Hà Thị Thu để cán đích đầu tiên sau 23 giây 16."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Thông số 23 giây 16 không chỉ giúp chân chạy người An Giang giành HC vàng, mà còn phá kỷ lục Đại hội tồn tại 16 năm. Kỷ lục cũ là 23 giây 27 do huyền thoại Vũ Thị Hương lập tại Đại hội năm 2010 ở Đà Nẵng."
+    },
+    {
+     "t": "p",
+     "text": "\"Trước khi xuất phát, tôi nghĩ mình sẽ phá kỷ lục\", Cẩm Tú chia sẻ với VnExpress sau vạch đích. \"Đó là suy nghĩ trong tích tắc thôi, nhưng không ngờ tôi đã thực hiện được\"."
+    },
+    {
+     "t": "p",
+     "text": "Thông số 23 giây 16 không chỉ giúp chân chạy người An Giang giành HC vàng, mà còn phá kỷ lục Đại hội tồn tại 16 năm. Kỷ lục cũ là 23 giây 27 do huyền thoại Vũ Thị Hương lập tại Đại hội năm 2010 ở Đà Nẵng."
+    },
+    {
+     "t": "p",
+     "text": "\"Trước khi xuất phát, tôi nghĩ mình sẽ phá kỷ lục\", Cẩm Tú chia sẻ với VnExpress sau vạch đích. \"Đó là suy nghĩ trong tích tắc thôi, nhưng không ngờ tôi đã thực hiện được\"."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, Cẩm Tú đã giành HC vàng nội dung tốc độ 100m với thời gian 11 giây 60."
+    },
+    {
+     "t": "p",
+     "text": "Với việc thống trị hai nội dung tốc độ, cô được người hâm mộ ví như \"Nữ hoàng tốc độ\" mới của điền kinh Việt Nam sau Lê Tú Chinh, Hà Thị Thu, Hoàng Dư Ý..."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi vui và tự hào với danh xưng Nữ hoàng tốc độ. Tôi sẽ nỗ lực tập luyện nhiều hơn nữa để xứng đáng với sự kỳ vọng của mọi người\", cô nói."
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, Cẩm Tú đã giành HC vàng nội dung tốc độ 100m với thời gian 11 giây 60."
+    },
+    {
+     "t": "p",
+     "text": "Với việc thống trị hai nội dung tốc độ, cô được người hâm mộ ví như \"Nữ hoàng tốc độ\" mới của điền kinh Việt Nam sau Lê Tú Chinh, Hà Thị Thu, Hoàng Dư Ý..."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi vui và tự hào với danh xưng Nữ hoàng tốc độ. Tôi sẽ nỗ lực tập luyện nhiều hơn nữa để xứng đáng với sự kỳ vọng của mọi người\", cô nói."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Cẩm Tú, 21 tuổi, quê An Giang. Gia đình không có ai chơi thể thao nhưng cô lại đam mê và dấn thân vào môn chơi tốc độ này. Cẩm Tú thậm chí mới tập luyện và thi đấu nội dung cự ly ngắn trong 3 năm, giành HC bạc SEA Games 33 năm 2025."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "p",
+     "text": "Ở chung kết 200m nam, Ngần Ngọc Nghĩa (số đeo 145- CAND) đánh tại Tạ Ngọc Tưởng (số đeo 281 - Phú Thọ) để giành HC vàng với thành tích 20 giây 83, phá kỷ lục cũ 21 giây 27 do Nguyễn Thanh Hải lập năm 2002."
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, ở nội dung 100m, Ngọc Nghĩa đã bật khóc khi bị loại vì phạm quy trong lúc xuất phát. Vì vậy, sau khi giành HC vàng 200m, anh đã ăn mừng cuồng nhiệt, có cử chỉ che miệng với hàm ý làm im lặng những chỉ trích."
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "p",
+     "text": "Trước đó, ở nội dung 100m, Ngọc Nghĩa đã bật khóc khi bị loại vì phạm quy trong lúc xuất phát. Vì vậy, sau khi giành HC vàng 200m, anh đã ăn mừng cuồng nhiệt, có cử chỉ che miệng với hàm ý làm im lặng những chỉ trích."
+    }
+   ]
+  },
+  {
+   "id": "f64c1b241beb",
+   "order": 3,
+   "slug": "pha-hai-ky-luc-trong-mot-ngay-van-khong-the-gianh-hc-vang",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Phá hai kỷ lục trong một ngày vẫn không thể giành HC vàng",
+   "sapo": "TP HCM Nguyễn Đức Sơn hai lần phá kỷ lục Đại hội ở nội dung 400m rào nam, nhưng vẫn phải nhận HC bạc, vì thua Lê Quốc Huy tại Đại hội Thể thao toàn quốc 2026.",
+   "author": "Xuân Bình",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/pha-hai-ky-luc-trong-mot-ngay-van-khong-the-gianh-hc-vang-5150832.html",
+   "published": "2026-12-01T02:33:11+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 557,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/f64c1b241beb-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-02/f64c1b241beb-0.jpg",
+     "caption": "Lê Quốc Huy sau khi về nhất chung kết 400m rào nam trên sân Thống Nhất, TP HCM, Đại hội Thể thao Toàn quốc tối 30/11/2026. Ảnh: Quý Lượng",
+     "w": 1020,
+     "h": 680
+    },
+    {
+     "src": "img/2026-12-02/f64c1b241beb-1.jpg",
+     "caption": "Đồ họa: Xuân Bình (AI hỗ trợ)",
+     "w": 1020,
+     "h": 574
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "TP HCM Nguyễn Đức Sơn hai lần phá kỷ lục Đại hội ở nội dung 400m rào nam, nhưng vẫn phải nhận HC bạc, vì thua Lê Quốc Huy tại Đại hội Thể thao toàn quốc 2026."
+    },
+    {
+     "t": "p",
+     "text": "Trên đường chạy sân Thống Nhất sáng 30/11, Nguyễn Đức Sơn (Hà Nội) cán đích sau 51,59 giây ở vòng loại, phá kỷ lục Đại hội cũ 51,76 giây. Đến chung kết buổi chiều, anh tiếp tục cải thiện thông số xuống 51,23 giây, thêm một lần xô đổ kỷ lục do bản thân vừa thiết lập."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, hai lần phá kỷ lục trong cùng một ngày vẫn không đủ giúp Đức Sơn bước lên bục cao nhất. Lê Quốc Huy (Đà Nẵng) giành HC vàng với thành tích 50,97 giây, nhanh hơn đàn anh 0,26 giây. Quốc Huy cũng phá kỷ lục Đại hội của chính Đức Sơn."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Quốc Huy 21 tuổi, nhập cuộc chủ động, duy trì nhịp độ ổn định qua các chướng ngại vật trước khi tăng tốc ở những mét cuối. Trong khi đó, Đức Sơn vẫn trình diễn tốt, nhưng không thể duy trì lợi thế trước sức trẻ của đối thủ. Danh Thanh Toàn (An Giang) về thứ ba với 52,65 giây."
+    },
+    {
+     "t": "p",
+     "text": "Không phải lần đầu hai VĐV tạo nên cuộc đua hấp dẫn. Tại giải điền kinh quốc gia 2024, Đức Sơn từng về nhất nội dung 400m rào nam nhưng bị hủy kết quả do phạm quy kỹ thuật khi vượt rào. Khi đó, Quốc Huy được đôn lên nhận HC vàng với thành tích 51,61 giây. Hai năm sau, họ lại gặp nhau ở một giải đấu lớn. Lần này, Đức Sơn hoàn thành phần thi hợp lệ và hai lần phá kỷ lục, nhưng vẫn phải nhìn đàn em chiến thắng."
+    },
+    {
+     "t": "p",
+     "text": "Ở tuổi 21, Quốc Huy đang cho thấy tiềm năng ở nội dung 400 m rào. Trước khi vô địch quốc gia năm 2024, VĐV quê Quảng Nam (cũ) từng giành HC vàng điền kinh trẻ cùng năm với thành tích 51,11 giây, phá kỷ lục trẻ quốc gia 52,42 giây do chính Đức Sơn lập năm 2018. Tại giải quốc gia 2024, Quốc Huy tiếp tục đăng quang với thông số 51,60 giây."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Ở nội dung 400m rào nữ, Quách Thị Lan mang về HC vàng cho Thanh Hóa với thành tích 57,54 giây. Chân chạy 31 tuổi vượt qua Hà Ngọc Trâm (Cần Thơ), người về nhì với 59,33 giây, và Lê Thị Tuyết Mai (Nghệ An), đạt 59,93 giây."
+    },
+    {
+     "t": "p",
+     "text": "Hai nội dung tiếp sức 4x100m khép lại ngày thi với những kỷ lục mới. Ở chung kết nữ, đội Quân đội gồm Bùi Thị Nguyên, Hoàng Dư Ý, Nguyễn Thị Hồng Vân và Quách Thị Hồng Thúy về nhất với 45,07 giây. Thành tích này giúp họ phá kỷ lục Đại hội. Hà Nội giành HC bạc với 45,57 giây, còn TP HCM nhận HC đồng với 45,74 giây."
+    },
+    {
+     "t": "p",
+     "text": "Tại chung kết nam, đội Công an Nhân dân gồm Đinh Hoàng Quốc Bảo, Ngần Ngọc Nghĩa, Ngô Mậu Quyết và Triệu Thái Sơn giành HC vàng với 39,97 giây. TP HCM về nhì với 40,39 giây, còn Lạng Sơn đứng thứ ba với 40,51 giây. Đáng chú ý, cả ba đội dẫn đầu đều vượt kỷ lục Đại hội cũ 40,55 giây."
+    }
+   ]
+  },
+  {
+   "id": "ea692b8bd33c",
+   "order": 4,
+   "slug": "nhung-buc-anh-dat-giai-tuyet-dep-he-lo-the-gioi-nho-be-an-gi",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Những bức ảnh đạt giải tuyệt đẹp hé lộ thế giới nhỏ bé ẩn giấu",
+   "sapo": "Những bức ảnh thắng giải trong cuộc thi Nikon Small World năm nay đã ghi lại hình ảnh những giọt mực đang bay, một con gấu nước (tardigrade) đang lột xác, một con nhện nhảy đáng yêu và nhiều hơn nữa.",
+   "author": "Allie Skalnik",
+   "source_name": "Science News Explores",
+   "source_url": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
+   "published": "2026-12-01T11:30:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 2102,
+   "translated": true,
+   "translated_from": "Science News Explores",
+   "title_original": "Dazzling award-winning photos reveal tiny hidden worlds",
+   "images": [
+    {
+     "src": "img/2026-12-02/ea692b8bd33c-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-02/ea692b8bd33c-0.jpg",
+     "caption": "Ole Bielfeldt",
+     "w": 306,
+     "h": 382
+    },
+    {
+     "src": "img/2026-12-02/ea692b8bd33c-1.jpg",
+     "caption": "Giấy trên nền đen in chữ \"macro macro ma\"",
+     "w": 306,
+     "h": 382
+    },
+    {
+     "src": "img/2026-12-02/ea692b8bd33c-2.jpg",
+     "caption": "Ole Bielfeldt",
+     "w": 306,
+     "h": 382
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Nằm bên trong một chiếc máy in phun, những giọt mực lơ lửng trên mặt trang giấy. Những giọt mực này có thể nhìn thấy được nhờ kính hiển vi (microscope). Khi được phóng to, chúng cho thấy cách một chiếc máy in phun tạo ra những chữ cái sắc nét, đồng đều. Bức ảnh này đã giành giải nhất trong cuộc thi Nikon Small World năm 2026."
+    },
+    {
+     "t": "p",
+     "text": "Đây là một cuộc thi dành cho những bức ảnh được chụp qua kính hiển vi. Ole Bielfeldt, một sinh viên ngành thiết kế ở thành phố Cologne, nước Đức, là người chụp bức ảnh đoạt giải."
+    },
+    {
+     "t": "p",
+     "text": "Bielfeldt đã chụp ảnh thế giới vi mô được khoảng năm năm nay. Sở thích này bắt đầu như một thú vui trong thời gian đại dịch COVID-19. Đó là lúc anh tìm thấy một chiếc kính hiển vi cũ từ thời học sinh trong gác mái nhà mình. Nó đã cho anh một cách để khám phá dù vẫn phải ở nhà trong thời gian cách ly."
+    },
+    {
+     "t": "p",
+     "text": "Để chụp được bức ảnh đoạt giải năm nay, anh đã tự chế một chiếc máy in đặc biệt. Khác với máy in thông thường, để in chữ trên trang giấy, máy này di chuyển tờ giấy thay vì di chuyển các vòi phun mực. Cách thiết kế này giúp các vòi phun luôn đứng yên và nằm trong tiêu cự của máy ảnh."
+    },
+    {
+     "t": "p",
+     "text": "Bielfeldt ước tính các giọt mực di chuyển với vận tốc gần 20 mét mỗi giây. Tốc độ này quá nhanh, ngay cả chiếc máy ảnh quay chậm tốt nhất của anh cũng không thể ghi lại rõ ràng. Để \"đóng băng\" chuyển động của các giọt mực, Bielfeldt đã làm việc trong bóng tối. Anh chiếu sáng cảnh vật bằng một tia đèn flash chớp sáng duy nhất."
+    },
+    {
+     "t": "p",
+     "text": "Anh lập trình cho máy in của mình để lặp đi lặp lại việc in ra chữ \"macro\". Việc chọn từ này là một cách để nhắc đến tên tài khoản mạng xã hội của anh: @macrofying."
+    },
+    {
+     "t": "h",
+     "text": "\"Macro\" đã trở nên nhỏ bé như thế nào"
+    },
+    {
+     "t": "p",
+     "text": "Chiếc máy in đặc biệt này bắt được những giọt mực đang bay với tốc độ không thể tin được. Ole Bielfeldt đã tạo ra thiết bị này, nó chỉ to hơn đầu anh một chút. Hãy lướt qua để xem chiếc máy in đang in ra chữ gì bằng những giọt mực."
+    },
+    {
+     "t": "li",
+     "text": "Ole Bielfeldt"
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "li",
+     "text": "Ole Bielfeldt"
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Trước khi làm dự án này, một chiếc máy in đối với anh dường như \"giống như phép thuật\", anh nói. Việc chụp ảnh các bộ phận bên trong máy in đã giúp anh hiểu nó hoạt động như thế nào."
+    },
+    {
+     "t": "p",
+     "text": "Bielfeldt không còn xem những gì chiếc máy in \"kỳ diệu\" tạo ra là điều đương nhiên nữa. \"Nó quá, quá tiên tiến về mặt kỹ thuật. Nhưng đồng thời nó lại quá, quá đỗi quen thuộc,\" anh nói."
+    },
+    {
+     "t": "p",
+     "text": "Bức ảnh của anh là một trong 86 bức ảnh được vinh danh trong cuộc thi năm nay. Những người thắng cuộc được công bố vào ngày 21 tháng 10. Dưới đây là một số bức ảnh khác mà chúng tôi yêu thích."
+    },
+    {
+     "t": "h",
+     "text": "Bạn vừa chụp được mặt bên của tôi khi tôi nhảy phải không?"
+    },
+    {
+     "t": "p",
+     "text": "Hãy nhìn vào con nhện nhảy phủ đầy phấn hoa này. Bức ảnh cho ta thấy cận cảnh những chiếc lông tua tủa và tám con mắt của nó. Những chi tiết tinh tế này rất dễ bị bỏ lỡ nếu chỉ nhìn bằng mắt thường."
+    },
+    {
+     "t": "p",
+     "text": "Niềm say mê của John-Oliver Dum với loài nhện bắt đầu từ một nỗi sợ hãi thời thơ bé. Anh từng bị một con nhện cắn rất đau. Nhưng vài năm trước, điều gì đó đã thay đổi. Dum được truyền cảm hứng để nghiên cứu các chuyển động của một con nhện tarantula lông xoăn. Anh nhanh chóng bị cuốn hút bởi việc ghi lại vẻ đẹp của nó."
+    },
+    {
+     "t": "p",
+     "text": "Việc chuẩn bị cho các bức ảnh của anh có thể bắt đầu từ nhiều năm trước khi anh gửi chúng tham dự cuộc thi. Vợ anh trồng những loại cây được chọn vì phấn hoa của chúng. Sau đó Dum dùng những cây này trong các bức ảnh của mình."
+    },
+    {
+     "t": "p",
+     "text": "\"Thử thách lớn nhất là tìm được một con nhện như thế này trên đúng loại cây, với đúng loại phấn hoa dính trên người nó, vào đúng thời điểm trong năm và đúng khoảnh khắc,\" anh nói. \"Bạn cần hiểu không chỉ hành vi của con nhện, mà còn cả đời sống côn trùng và thực vật xung quanh cùng nhịp điệu theo mùa của chúng.\""
+    },
+    {
+     "t": "p",
+     "text": "Dum hy vọng bức ảnh của mình sẽ khiến người xem chú ý hơn. \"Trước tiên chúng ta phải nhìn thấy vẻ đẹp của thế giới hầu như chưa được biết đến này trước khi có thể thực sự hiểu được chúng ta có thể đang phá hủy điều gì,\" ông nói. Bức ảnh của ông giành giải nhì trong cuộc thi."
+    },
+    {
+     "t": "h",
+     "text": "Nhìn mắt chuột theo một cách mới"
+    },
+    {
+     "t": "p",
+     "text": "Đây không phải là một chiếc lá và cũng không phải là một bông hoa. Lát cắt mắt chuột này được bao phủ bởi các mạch máu phân nhánh chằng chịt. Ở đáy mắt, mắt được gắn vào dây thần kinh thị giác."
+    },
+    {
+     "t": "p",
+     "text": "Sinem Karaman và Satu Paavonsalo là các nhà sinh học tế bào tại Đại học Helsinki ở Phần Lan. Ở đó, họ chụp ảnh các mạng lưới mạch máu, chẳng hạn như mạch máu. Việc này giúp họ nghiên cứu cách các mạch máu này hoạt động trong các mô."
+    },
+    {
+     "t": "p",
+     "text": "Cách các mạch máu được sắp xếp có thể cho chúng ta biết những điều quan trọng, Paavonsalo nói. Chẳng hạn, bà cho biết, chúng có thể gợi ý rõ hơn về cách các hệ thống này ngừng hoạt động trong các bệnh như tiểu đường."
+    },
+    {
+     "t": "p",
+     "text": "Paavonsalo và Karaman quyết định chụp ảnh mắt chuột ở dạng 3 chiều (3-D). Để có được bức ảnh này cần nhiều bước. Lát cắt mắt phải được nhuộm thuốc nhuộm để các nhà khoa học có thể nhìn rõ hơn các cấu trúc của nó. Nó cũng phải được gắn lên kính hiển vi rất cẩn thận. Paavonsalo đã phải thử vài lần mới hài lòng với cách mẫu vật được gắn lên. Ngay cả khi đó, bà vẫn không chắc bức ảnh sẽ ra sao."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi phải hy vọng rằng mẫu vật được đặt đúng vị trí và việc nhuộm màu được phát hiện xuyên suốt mẫu vật,\" bà nói. Việc chưa chắc chắn lúc đầu khiến bà càng thêm phấn khích khi nhìn thấy bức ảnh. Bức ảnh này đã giành vị trí thứ 19 trong cuộc thi."
+    },
+    {
+     "t": "h",
+     "text": "Một quả trứng Phục Sinh của gấu nước"
+    },
+    {
+     "t": "p",
+     "text": "Một con gấu nước lột bỏ lớp vỏ ngoài (cuticle) giống như da của nó, và ồ! Vật gì bị bỏ lại đó? Đó là một quả trứng, được bảo vệ bởi lớp da mà mẹ nó đã lột bỏ."
+    },
+    {
+     "t": "p",
+     "text": "Gấu nước, hay còn gọi là tardigrade, nổi tiếng là một trong những sinh vật kiên cường nhất của tự nhiên. Chẳng hạn, chúng có thể sống sót trong không gian vũ trụ bằng cách rơi vào một trạng thái gọi là ngủ đông tạm thời (suspended animation)."
+    },
+    {
+     "t": "p",
+     "text": "Trong ảnh này, một con gấu nước (tardigrade) được chụp lại ngay khi nó vừa chui ra khỏi lớp da cũ của mình. Nó chỉ rộng khoảng gấp hai lần rưỡi độ dày một sợi tóc. Gonzalo Quiroga-Artigas đã chụp được hình ảnh này trong quá trình nghiên cứu những sinh vật nhỏ bé này. Ông là một nhà sinh học phát triển, làm việc tại Đại học Montpellier ở Pháp."
+    },
+    {
+     "t": "p",
+     "text": "Trong vòng đời của gấu nước, \"việc đẻ trứng có liên quan chặt chẽ với việc lột xác,\" Quiroga-Artigas cho biết. Gấu nước có thể đẻ tới khoảng chục trứng mỗi lần. Khoảnh khắc nó lột bỏ lớp vỏ ngoài (cuticle) diễn ra rất nhanh, nên rất dễ bị bỏ lỡ."
+    },
+    {
+     "t": "p",
+     "text": "Để chụp được tấm ảnh này, ông phải gắn mẫu vật và chụp ảnh rất nhiều lần một cách kiên trì. Trong tấm hình này, Quiroga-Artigas nói, \"quả trứng trông gần như một viên ngọc quý được mẹ nó bỏ lại.\" Đó là lý do ông chọn bức ảnh này trong số rất nhiều lần thử. Tấm ảnh giành vị trí thứ 12."
+    },
+    {
+     "t": "h",
+     "text": "Sự vươn dài của nấm nhầy"
+    },
+    {
+     "t": "p",
+     "text": "Bức ảnh này được chụp ngay giữa lòng Brooklyn, New York. Nó cho thấy một loại nấm nhầy (slime mold) đang mọc lên từ một thân gỗ mục trong Công viên Prospect. Bạn có thể thấy những thể quả giống như thạch của nấm nhầy. Chúng phát ra bào tử để sinh sản. Bạn có nhìn thấy những chi tiết trong các cấu trúc mỏng manh này không? Nhiếp ảnh gia Eric Epstein đã ghép 240 tấm ảnh để có được hình ảnh sắc nét như vậy."
+    },
+    {
+     "t": "p",
+     "text": "Đầu tiên, ông tìm kiếm nấm nhầy ở các công viên gần nhà. Sau đó, ông cẩn thận cắt và mang về nhà những miếng gỗ ngấm nước có nấm nhầy mọc trên đó. Ông rất cẩn thận để không làm xáo trộn những \"nhân vật\" mỏng manh của mình. \"Ở trạng thái lỏng như vậy, chỉ một cái chạm nhẹ cũng có thể phá hủy\" các thể quả của chúng, ông nói."
+    },
+    {
+     "t": "p",
+     "text": "Nấm nhầy chứa đầy những điều bất ngờ. Một loài trông giống một cách đáng kinh ngạc với mạng lưới vũ trụ gồm khí và vật chất tối kết nối các thiên hà. Các nhà khoa học đã dùng những sinh vật này để lập bản đồ vũ trụ chính xác hơn. Một loài khác tích trữ một lượng vi khuẩn khi gần chết. Số vi khuẩn này sẽ làm thức ăn cho thế hệ sau."
+    },
+    {
+     "t": "p",
+     "text": "Dù nấm nhầy đã đóng góp rất nhiều cho khoa học, chúng vẫn khó được chú ý nếu không có kính hiển vi hiện đại. Epstein hy vọng bức ảnh của mình gợi lên \"một thế giới hoạt động rộng lớn vượt ngoài khả năng cảm nhận thông thường của chúng ta.\" Bức ảnh của ông giành vị trí thứ sáu trong cuộc thi."
+    },
+    {
+     "t": "h",
+     "text": "Một bộ não đầy sao"
+    },
+    {
+     "t": "p",
+     "text": "Những chùm màu cam trong tấm lưới phức tạp này chính là nhân của các tế bào — và không phải tế bào bình thường. Đó là những tế bào gốc (stem cells) mà các nhà khoa học đã tác động để chúng biến thành tế bào thần kinh, hay nơ-ron (neuron)."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi đã mê tấm ảnh này ngay từ lần đầu nhìn thấy,\" Faith Fernandes chia sẻ. \"Tôi đặt nó làm hình nền máy tính ngay sau khi chụp được.\" Fernandes là sinh viên tại Đại học California, Berkeley. Cô và James Glover, một nhà sinh học tế bào cấu trúc tại Berkeley, đã chụp được bức ảnh này."
+    },
+    {
+     "t": "p",
+     "text": "Hai người đã tạo ra các nơ-ron từ tế bào gốc cảm ứng đa năng (induced pluripotent stem cells) của con người. Đây là loại tế bào có thể biến thành bất kỳ loại tế bào nào trong cơ thể. Các nhà khoa học tạo ra chúng bằng cách lập trình lại các tế bào đã trưởng thành, đưa chúng về giai đoạn sớm hơn trong đời sống — trước khi tế bào trở nên chuyên biệt."
+    },
+    {
+     "t": "p",
+     "text": "Phần màu xanh trong ảnh là các vi ống thần kinh (neurotubule). Giống như đường ray xe lửa, chúng cho phép các phân tử di chuyển đến những vị trí khác nhau trong một nơ-ron. Chúng cũng tạo nên cấu trúc cho các tế bào đó. Những đốm màu cam cho thấy nơi ADN được xếp gọn trong nhân của các nơ-ron."
+    },
+    {
+     "t": "p",
+     "text": "Tế bào gốc có nhiều ứng dụng tiềm năng trong y học tái tạo (regenerative medicine). Lĩnh vực này tập trung vào việc làm tái mọc hoặc thay thế các phần của cơ thể để chữa bệnh cho người bệnh."
+    },
+    {
+     "t": "p",
+     "text": "Fernandes hy vọng việc nghiên cứu những tế bào này sẽ mở ra những cách mới để điều trị bệnh tật. Cô đặc biệt muốn tìm cách chữa bệnh Parkinson, một bệnh ảnh hưởng đến não và hệ thần kinh. Các nhà nghiên cứu đã từng dùng tế bào gốc để làm tái mọc mô mắt, giải quyết tình trạng lão hóa sớm trong các nghiên cứu trên chuột, và nuôi cấy các cơ quan nội tạng. Cuộc thi đã trao cho bức ảnh này giải Hình ảnh xuất sắc (Image of Distinction)."
+    }
+   ]
+  },
+  {
+   "id": "c3f937e88b03",
+   "order": 5,
+   "slug": "cac-nha-khoa-hoc-tim-thay-dau-hieu-cua-mot-khoi-nhiet-khong",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Các nhà khoa học tìm thấy dấu hiệu của một khối nhiệt khổng lồ, bí ẩn bên trong Mặt Trăng",
+   "sapo": "Năm 1972 là lần cuối cùng con người đặt chân lên Mặt Trăng (tính đến nay) – và khi phi hành đoàn Apollo 17 thu dọn hành lý, vượt qua hàng trăm nghìn kilomet không gian để trở về Trái Đất, họ mang theo nhiều thứ hơn là bụi và những kỷ niệm.",
+   "author": "Michelle Starr",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/scientists-find-evidence-of-a-vast-mysterious-blob-of-heat-inside-the-moon",
+   "published": "2026-12-01T06:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 1522,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "Scientists Find Evidence of a Vast, Mysterious Blob of Heat Inside The Moon",
+   "images": [
+    {
+     "src": "img/2026-12-02/c3f937e88b03-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-02/c3f937e88b03-0.jpg",
+     "caption": "Mặt xa của Mặt Trăng, với rất nhiều hố va chạm, được chụp bởi tàu Lunar Reconnaissance Orbiter của NASA, có ít đồng bằng núi lửa tối màu hơn hẳn so với mặt gần. (NASA/Goddard Space Flight Center/Arizona State University)",
+     "w": 1200,
+     "h": 1193
+    },
+    {
+     "src": "img/2026-12-02/c3f937e88b03-1.jpg",
+     "caption": "Bản đồ hàm lượng thorium trên mặt gần của Mặt Trăng, cho thấy ranh giới của vùng Procellarum KREEP Terrane (đường chấm trắng) và vị trí các điểm đổ bộ của Apollo 15, Apollo 17, Chang'e 5 và Blue Ghost. (Nagihara và cộng sự, Sci. Adv., 2026)",
+     "w": 1280,
+     "h": 1280
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Năm 1972 là lần cuối cùng con người đặt chân lên Mặt Trăng (tính đến nay) – và khi phi hành đoàn Apollo 17 thu dọn hành lý, vượt qua hàng trăm nghìn kilomet không gian để trở về Trái Đất, họ mang theo nhiều thứ hơn là bụi và những kỷ niệm."
+    },
+    {
+     "t": "p",
+     "text": "Trong số dữ liệu họ thu thập được ở rìa biển Mặt Trăng Mare Serenitatis có một chi tiết nhỏ mà sau đó trở thành một câu đố khiến các nhà khoa học đau đầu trong nhiều thập kỷ."
+    },
+    {
+     "t": "p",
+     "text": "Có nhiều nhiệt thoát ra từ bên trong Mặt Trăng hơn mức các nhà khoa học có thể dễ dàng giải thích. Lượng nhiệt cao đo được tại điểm đổ bộ Hadley-Apennine của Apollo 15 có thể là do khu vực đó giàu các nguyên tố phóng xạ – nhưng điểm đổ bộ của Apollo 17 lại nằm ngoài khu vực đó."
+    },
+    {
+     "t": "p",
+     "text": "Giờ đây, tàu đổ bộ Blue Ghost của công ty Firefly Aerospace đã cho chúng ta thêm một mảnh ghép của câu đố này – cho thấy một vùng rộng lớn ở mặt gần của Mặt Trăng đang được làm nóng từ bên trong bởi sự phân rã chậm của các nguyên tố phóng xạ ẩn giấu."
+    },
+    {
+     "t": "p",
+     "text": "Đây là phát hiện có thể giúp giải thích một trong những điều bí ẩn kỳ lạ và lâu đời nhất của Mặt Trăng – tại sao mặt gần của nó lại khác biệt rõ rệt so với mặt luôn quay đi, không bao giờ hướng về Trái Đất."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Mặt Mặt Trăng mà chúng ta nhìn thấy từ Trái Đất có đặc điểm là những đồng bằng tối, rộng lớn được gọi là \"maria\", bắt nguồn từ tiếng Latin \"mare\" nghĩa là biển – cách gọi còn sót lại từ thời các nhà thiên văn học nhiều thế kỷ trước, khi họ nghĩ rằng Mặt Trăng có những đại dương."
+    },
+    {
+     "t": "p",
+     "text": "Theo một cách nào đó, nơi này từng đúng là có \"đại dương\" thật – những đại dương dung nham tràn qua Mặt Trăng hàng tỷ năm trước, lấp đầy các hố va chạm khổng lồ rồi nguội lại thành những đồng bằng đá bazan mà chúng ta thấy ngày nay."
+    },
+    {
+     "t": "p",
+     "text": "Phải đến khi tàu vũ trụ Luna 3 của Liên Xô gửi về những hình ảnh đầu tiên về mặt xa của Mặt Trăng vào năm 1959, chúng ta mới biết rằng ở đó có ít đồng bằng kiểu này hơn nhiều. Thay vào đó, mặt xa khá nhạt màu, chủ yếu là các vùng cao nguyên đầy hố va chạm."
+    },
+    {
+     "t": "p",
+     "text": "Điều đó cho thấy có sự mất cân đối trong hoạt động bên trong của Mặt Trăng – thứ gì đó đã thúc đẩy hoạt động núi lửa dữ dội ở mặt gần, trong khi mặt xa lại có rất ít hoạt động như vậy. Tuy nhiên, bản chất của sự mất cân đối này vẫn chưa được làm rõ hoàn toàn."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng dù đó là gì, đây không chỉ là một câu đố thuộc về lịch sử."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2025, các nhà khoa học khi phân tích cách Mặt Trăng biến dạng dưới lực hấp dẫn của Trái Đất đã tìm ra bằng chứng cho thấy lớp manti (mantle) bên dưới mặt gần vẫn nóng hơn khoảng 100 đến 200 độ C so với lớp manti bên dưới mặt xa."
+    },
+    {
+     "t": "p",
+     "text": "Có điều gì đó đang khiến mặt gần của Mặt Trăng ấm hơn mặt xa. Điều gì đó… rất \"KREEPy\"."
+    },
+    {
+     "t": "p",
+     "text": "Ở mặt gần của Mặt Trăng, có một khu vực được miêu tả đúng nhất là \"kỳ lạ về mặt địa hóa học\". Được gọi là vùng Procellarum KREEP Terrane, nơi này giàu một số nguyên tố nhất định: kali (K), các nguyên tố đất hiếm (REE), và phốt pho (P)."
+    },
+    {
+     "t": "p",
+     "text": "Khu vực này cũng giàu các nguyên tố phóng xạ, bao gồm urani và thori, quá trình phân rã chậm của chúng sinh ra nhiệt."
+    },
+    {
+     "t": "p",
+     "text": "Nguồn gốc của nó bắt đầu từ khi Mặt Trăng còn trẻ, được bao phủ bởi một đại dương đá nóng chảy. Khi đại dương đó nguội đi và kết tinh, những nguyên tố không dễ dàng hòa vào các khoáng chất đang hình thành ngày càng tập trung nhiều hơn trong phần dung dịch còn lại - một hỗn hợp nguyên sơ được gọi là urKREEP."
+    },
+    {
+     "t": "p",
+     "text": "Một phần vật chất đó có liên quan đến vùng Procellarum KREEP Terrane - nhưng khu vực này được xác định dựa trên hóa học bề mặt của nó. Việc urKREEP đã lan rộng đến mức nào trong lòng Mặt Trăng khi Mặt Trăng tiến hóa vẫn còn là vấn đề đang được tranh luận."
+    },
+    {
+     "t": "p",
+     "text": "Tàu Apollo 15 đã đổ bộ vào vùng Procellarum KREEP Terrane, vì vậy mức đo dòng nhiệt tương đối cao của nó, 21 miliwatt trên mỗi mét vuông, không phải là điều bất ngờ."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, tàu Apollo 17 lại đổ bộ ở ngoài khu vực này. Mức đo dòng nhiệt của nó là 16 miliwatt trên mỗi mét vuông - thấp hơn so với Apollo 15, nhưng vẫn tương đối cao - khó giải thích hơn nhiều."
+    },
+    {
+     "t": "p",
+     "text": "Đây là lúc tàu Blue Ghost xuất hiện."
+    },
+    {
+     "t": "p",
+     "text": "Tàu đổ bộ xuống Mare Crisium vào tháng 3 năm 2025, còn ở xa hơn về phía đông so với vùng Procellarum KREEP Terrane, xa hơn cả vị trí của Apollo 17."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Trong số các thiết bị tàu mang theo có LISTER (Lunar Instrumentation for Subsurface Thermal Exploration with Rapidity), được thiết kế để khoan một lỗ sâu 3 mét, vừa khoan vừa đo nhiệt."
+    },
+    {
+     "t": "p",
+     "text": "Thiết bị này dùng các tia khí nitơ để thổi bay đất Mặt Trăng khỏi đường đi, và dùng kiểu rung giống chim gõ kiến để vượt qua các vật cản như đá nhỏ."
+    },
+    {
+     "t": "p",
+     "text": "Thế nhưng, dù có những mẹo này, LISTER vẫn không thể khoan đến độ sâu mục tiêu. Có vẻ những tảng đá lớn hơn đã làm nghẹt đáy lỗ khoan, khiến đầu dò kim của thiết bị cuối cùng chỉ xuống được 98,3 cm dưới bề mặt Mặt Trăng."
+    },
+    {
+     "t": "p",
+     "text": "Độ sâu đó chưa đủ để thoát khỏi ảnh hưởng của những biến động nhiệt độ do ánh nắng Mặt Trời làm nóng bề mặt Mặt Trăng. Vì vậy, một nhóm nghiên cứu do nhà khoa học hành tinh Seiichi Nagihara thuộc Đại học Công nghệ Texas (Texas Tech University) dẫn đầu đã dùng một cách tiếp cận khác."
+    },
+    {
+     "t": "p",
+     "text": "Sử dụng nhiều năm dữ liệu quan sát nhiệt độ bề mặt do tàu Lunar Reconnaissance Orbiter của NASA thu thập, các nhà nghiên cứu đã mô phỏng cách nhiệt từ trên và từ dưới lan truyền qua lớp đất Mặt Trăng, rồi so sánh kết quả với các số liệu đo của LISTER."
+    },
+    {
+     "t": "p",
+     "text": "Và sau khi đã loại trừ phần nhiệt do Mặt Trời gây ra, họ thu được một kết quả cuối cùng giúp lý giải được số liệu đo đạc từ tàu Apollo 17."
+    },
+    {
+     "t": "p",
+     "text": "Tại vùng Mare Crisium, nhiệt đang thoát ra từ lòng Mặt Trăng với mức ước tính 14 miliwatt trên mỗi mét vuông – con số rất gần với số liệu đo của Apollo 17, và cao hơn hẳn mức nền dự đoán cho Mặt Trăng nếu không có nhiệt từ phóng xạ."
+    },
+    {
+     "t": "p",
+     "text": "Hơn nữa, có vẻ lớp vỏ ở Mare Crisium không chứa đủ các nguyên tố phóng xạ để tạo ra toàn bộ lượng nhiệt đó. Nguồn nhiệt dường như nằm sâu hơn."
+    },
+    {
+     "t": "p",
+     "text": "Tuy vậy, vị trí của nguồn nhiệt đó có thể được xác định thu hẹp hơn một chút. Nếu một lượng lớn urKREEP đã chìm sâu vào lớp phủ (mantle), thì sức nóng và sự giãn nở của đá do đó gây ra lẽ ra phải tạo một sự phình lên rõ rệt trên bề mặt Mặt Trăng – điều mà các nhà thiên văn chưa từng quan sát thấy."
+    },
+    {
+     "t": "p",
+     "text": "Thay vào đó, các kết quả nghiên cứu ủng hộ những mô hình cho rằng một lớp urKREEP rộng lớn đã sống sót qua các biến động địa chất của Mặt Trăng, vẫn còn tồn tại gần như nguyên vẹn giữa lớp vỏ và lớp phủ của nó."
+    },
+    {
+     "t": "p",
+     "text": "Điều này có thể đồng nghĩa là cả ba địa điểm đổ bộ – cách nhau hàng trăm km – đều nằm trên cùng một vùng vật chất phóng xạ khổng lồ nằm dưới lòng đất, kéo dài từ Oceanus Procellarum ở phía tây đến Mare Crisium ở phía đông."
+    },
+    {
+     "t": "p",
+     "text": "Và lượng nhiệt mà nó sinh ra có thể giúp giải thích tại sao mặt gần của Mặt Trăng từng có hoạt động núi lửa dữ dội như vậy, và tại sao hoạt động đó lại kéo dài lâu đến thế."
+    },
+    {
+     "t": "p",
+     "text": "Tất nhiên, điều này vẫn chưa được xác nhận. Nhưng nếu các phép đo trong tương lai ủng hộ phát hiện này, thì thứ mà chúng ta từng gọi là vùng Procellarum KREEP Terrane có thể hóa ra chỉ giống như một ngọn núi băng trôi – chỉ là phần nhìn thấy được của một cấu trúc lớn hơn nhiều mà phần thân chính vẫn còn ẩn giấu."
+    }
+   ]
+  },
+  {
+   "id": "a8e0410451e9",
+   "order": 6,
+   "slug": "samsung-sap-tung-robot-hinh-nguoi-dau-tien",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Samsung sắp tung robot hình người đầu tiên",
+   "sapo": "Sau buổi trình diễn nội bộ nguyên mẫu có thể cầm nắm vật thể trước hội đồng quản trị, Samsung dự kiến công bố robot hình người hướng tới người tiêu dùng vào tháng tới.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/samsung-sap-tung-robot-hinh-nguoi-dau-tien-185261201111046906.htm",
+   "published": "2026-12-01T09:58:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 353,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/a8e0410451e9-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/a8e0410451e9-0.jpg",
+     "caption": "Samsung sắp ra mắt robot hình người đầu tiên tại CES 2027",
+     "w": 741,
+     "h": 414
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Theo hãng tin Reuters, Samsung Electronics dự kiến ra mắt nguyên mẫu robot hình người đầu tiên tại Triển lãm Điện tử Tiêu dùng (CES 2027), diễn ra từ ngày 6 đến 9.1 năm sau tại Mỹ. Trước đó, hãng trình diễn nội bộ thiết bị này cho hội đồng quản trị tại Hàn Quốc. Nguồn tin am hiểu sự việc cho biết nguyên mẫu có thể nhặt nhiều vật thể và thao tác bằng cánh tay cùng bàn tay."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "h",
+     "text": "Samsung trình diễn nội bộ robot hình người biết cầm nắm trước thềm CES 2027"
+    },
+    {
+     "t": "p",
+     "text": "Động thái này đánh dấu bước chuyển mới khi phần lớn các công ty công nghệ lớn những năm gần đây chủ yếu tập trung vào phần mềm AI và khía cạnh nâng cao năng suất. Vì CES là nơi phô diễn công nghệ mới tới công chúng, mẫu robot của Samsung được kỳ vọng hướng tới người tiêu dùng phổ thông thay vì nhà máy hay doanh nghiệp. Hiện chưa có nhiều thông tin khác về tính năng của thiết bị."
+    },
+    {
+     "t": "p",
+     "text": "Trong vài năm qua, Samsung đã thực hiện nhiều bước đi nhằm đẩy mạnh lĩnh vực robot. Hãng thành lập đơn vị Trải nghiệm Robot (Robotics eXperience - RX) vào tháng 7.2026 để quản lý việc phát triển và thương mại hóa các dự án robot trên toàn tập đoàn, báo cáo trực tiếp cho đồng CEO TM Roh."
+    },
+    {
+     "t": "p",
+     "text": "Trước đó vào năm 2024, Samsung cũng đầu tư vào Rainbow Robotics nhằm đẩy nhanh quá trình phát triển robot hình người. Ngoài ra, hãng từng công bố nhiều nâng cấp cho mẫu robot tiêu dùng không mang hình dáng con người là Ballie trong năm ngoái."
+    },
+    {
+     "t": "p",
+     "text": "Việc Samsung dồn thêm thời gian, công sức và tiền bạc vào robot diễn ra trong bối cảnh biên lợi nhuận từ điện thoại và thiết bị đeo đang thu hẹp. Tuy nhiên, khả năng thành công của hãng ở mảng robot hình người vẫn cần chờ xem, nhất là khi thị trường đòi hỏi phải giúp người tiêu dùng hiểu rõ giá trị sử dụng thực tế trước tiên."
+    }
+   ]
+  },
+  {
+   "id": "d8a72697396f",
+   "order": 7,
+   "slug": "con-nguoi-dang-o-chung-nha-voi-2-100-loai-khach-khong-moi",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Con người đang ở chung nhà với 2.100 loài 'khách không mời'",
+   "sapo": "Nghiên cứu quy mô lớn tại Mỹ và Canada ghi nhận gần 2.100 loài sinh vật sống trong nhà ở, chủ yếu là côn trùng và nhện mà con người ít khi nhận ra.",
+   "author": "ANH THƯ",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/con-nguoi-dang-o-chung-nha-voi-2100-loai-khach-khong-moi-100261201110517728.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 398,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/d8a72697396f-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/d8a72697396f-0.jpg",
+     "caption": "Ảnh minh họa một số loài được tìm thấy trong dự án Never Home Alone - Ảnh: YAHOO NEWS",
+     "w": 1200,
+     "h": 677
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nhóm nghiên cứu sử dụng dữ liệu từ nền tảng khoa học cộng đồng iNaturalist để khởi động dự án khoa học cộng đồng Never Home Alone (tạm dịch là Không bao giờ ở nhà một mình ) thuộc Đại học bang North Carolina (Mỹ)."
+    },
+    {
+     "t": "p",
+     "text": "Ông Bradley Allf, tác giả nghiên cứu, cho biết mục tiêu của nhóm là xem không gian trong nhà, ở quy mô lục địa, như một hệ sinh thái cần khám phá."
+    },
+    {
+     "t": "p",
+     "text": "Nhóm đã phân tích 23.782 ghi nhận về sinh vật hoang dã xuất hiện trong nhà tại Mỹ và Canada trong giai đoạn 1996 - 2024."
+    },
+    {
+     "t": "p",
+     "text": "Phần lớn các loài này được phát hiện trong nhà ở, dù cũng có ghi nhận về việc nhìn thấy chúng ở văn phòng, trường học, sân bay và các công trình khác."
+    },
+    {
+     "t": "p",
+     "text": "Các chuyên gia côn trùng học và động vật học cũng tham gia xác minh danh tính của những loài được ghi nhận."
+    },
+    {
+     "t": "p",
+     "text": "Kết quả xác định gần 2.100 loài sinh vật khác nhau , trong đó côn trùng và nhện chiếm phần lớn, được ghi nhận trong các không gian trong nhà."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, con số thực tế có thể cao hơn nhiều vì 44% quan sát chưa thể xác định chính xác đến cấp độ loài, theo trang IFLScience ngày 30-11."
+    },
+    {
+     "t": "p",
+     "text": "Động vật chân khớp chiếm khoảng 95% số ghi nhận, trong đó côn trùng chiếm 60% và nhện chiếm 30%. Loài xuất hiện phổ biến nhất là bọ rùa châu Á, tiếp theo là bọ xít hôi nâu, một loài xâm lấn có nguồn gốc từ châu Á."
+    },
+    {
+     "t": "p",
+     "text": "Các loài thường gặp khác gồm rết nhà, bọ thảm nhiều màu và một số loài nhện sống trong nhà."
+    },
+    {
+     "t": "p",
+     "text": "Theo các nhà khoa học, mục tiêu nghiên cứu không chỉ là lập danh sách những sinh vật cùng tồn tại với con người, mà còn tìm hiểu vai trò sinh thái của chúng trong môi trường nhân tạo."
+    },
+    {
+     "t": "p",
+     "text": "Chẳng hạn, một số loài dế lạc đà mang vi sinh vật có khả năng phân hủy các sản phẩm giấy, mở ra hướng nghiên cứu ứng dụng sinh học mới."
+    },
+    {
+     "t": "p",
+     "text": "Nghiên cứu, công bố trên tạp chí Ecology , cho thấy nhà ở và các công trình do con người xây dựng cũng là những hệ sinh thái đa dạng, đáng được tìm hiểu như rừng nhiệt đới hay đại dương."
+    }
+   ]
+  },
+  {
+   "id": "f9f1891a4270",
+   "order": 8,
+   "slug": "phat-hien-bi-mat-giao-tiep-cua-chuot-chui-mu-duoi-long-dat",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Phát hiện bí mật giao tiếp của chuột chũi mù dưới lòng đất",
+   "sapo": "Dù sống đơn độc dưới lòng đất, chuột chũi mù vẫn giao tiếp bằng tiếng gõ đầu, thậm chí có nhịp điệu riêng để phân biệt từng cá thể.",
+   "author": "TTXVN",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/phat-hien-bi-mat-giao-tiep-cua-chuot-chui-mu-duoi-long-dat-100261201090146503.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 482,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/f9f1891a4270-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/f9f1891a4270-0.jpg",
+     "caption": "Một con chuột chũi mù đang phát tín hiệu giao tiếp - Ảnh: Weizmann Canada",
+     "w": 1280,
+     "h": 1635
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Phát hiện thú vị về chuột chũi mù được các nhà khoa học thuộc Viện Khoa học Weizmann và Đại học Tel Aviv (Israel) công bố trên tạp chí Current Biology ."
+    },
+    {
+     "t": "p",
+     "text": "Chuột chũi mù dành phần lớn cuộc đời trong những đường hầm tự đào dưới lòng đất. Dù sống đơn độc và có tập tính bảo vệ lãnh thổ, chúng vẫn cần trao đổi thông tin với đồng loại. Trong môi trường thiếu ánh sáng, loài vật này gõ đầu vào vách hang để tạo rung động truyền qua đất."
+    },
+    {
+     "t": "p",
+     "text": "Để tìm hiểu cách thức giao tiếp này, nhóm nghiên cứu xây dựng khu thí nghiệm ngoài trời, cho phép chuột đào hang trong một lồng lưới chôn dưới đất. Hơn 30 thiết bị ghi rung động được bố trí xung quanh. Sau đó, các nhà khoa học đưa một cá thể khác đến gần để hai con cảm nhận sự hiện diện của nhau mà không tiếp xúc trực tiếp."
+    },
+    {
+     "t": "p",
+     "text": "Kết quả cho thấy rung động mạnh nhất luôn hướng về phía cá thể đang tiếp cận. Khi đối phương đổi vị trí, hướng tín hiệu cũng thay đổi theo."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà khoa học cho rằng chuột có thể điều chỉnh tư thế đầu và góc tiếp xúc với vách hang để hướng rung động về phía đồng loại. Tuy nhiên, cơ chế chính xác vẫn chưa được xác định."
+    },
+    {
+     "t": "p",
+     "text": "Một phát hiện đáng chú ý khác là tần suất gõ đầu thay đổi theo giới tính của cá thể tiếp cận. Khi gặp đồng loại cùng giới, chuột trong hang tạo trung bình khoảng 3,5 đợt gõ mỗi phút. Con số này tăng lên khoảng 6,5 đợt mỗi phút khi đối phương khác giới."
+    },
+    {
+     "t": "p",
+     "text": "Kết quả gợi ý tiếng gõ không chỉ phục vụ việc bảo vệ lãnh thổ mà còn có thể liên quan đến hành vi tìm kiếm bạn tình."
+    },
+    {
+     "t": "p",
+     "text": "Sử dụng trí tuệ nhân tạo (AI) để phân tích hàng nghìn tín hiệu rung động, nhóm nghiên cứu còn phát hiện mỗi cá thể có nhịp gõ đặc trưng, được ví như một \"chữ ký\" riêng. Ngay cả khi thay đổi vai trò, từ cá thể ở trong hang sang tiếp cận hang của con khác, chúng vẫn được thuật toán nhận diện qua nhịp gõ này."
+    },
+    {
+     "t": "p",
+     "text": "Dù vậy, các nhà khoa học chưa xác định được liệu chuột chũi mù có thực sự sử dụng những khác biệt về nhịp gõ để nhận diện đồng loại hay không."
+    },
+    {
+     "t": "p",
+     "text": "Theo giáo sư Yossi Yovel thuộc Đại học Tel Aviv, phát hiện cho thấy ngay cả những loài vật sống phần lớn thời gian đơn độc dưới lòng đất vẫn cần giao tiếp xã hội. Nghiên cứu mở ra hướng tìm hiểu cách động vật xử lý tín hiệu xã hội và điều chỉnh hành vi, từ né tránh, gây hấn đến tìm kiếm bạn tình."
+    }
+   ]
+  },
+  {
+   "id": "c874773be95e",
+   "order": 9,
+   "slug": "chim-nhan-bay-rop-canh-dong-chuan-bi-sa-lua-o-dong-thap",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Chim nhạn bay rợp cánh đồng chuẩn bị sạ lúa ở Đồng Tháp",
+   "sapo": "Những ngày này, trên các cánh đồng ở miền Tây, hình ảnh từng đàn chim nhạn bay lượn, sà xuống mặt ruộng tìm kiếm thức ăn tạo nên khung cảnh sinh động, thanh bình của vùng quê vào thời điểm trước vụ gieo sạ mới.",
+   "author": "ĐẶNG TUYẾT",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/chim-nhan-bay-rop-canh-dong-chuan-bi-sa-lua-o-dong-thap-100261201112708364.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 326,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/c874773be95e-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/c874773be95e-0.jpg",
+     "caption": "Nông dân tất bật cày xới, chuẩn bị gieo sạ vụ mới - Ảnh: ĐẶNG TUYẾT",
+     "w": 1280,
+     "h": 847
+    },
+    {
+     "src": "img/2026-12-02/c874773be95e-1.jpg",
+     "caption": "Nhạn xuất hiện nhiều trên cánh đồng xã Phú Thọ, tỉnh Đồng Tháp - Ảnh: ĐẶNG TUYẾT",
+     "w": 960,
+     "h": 602
+    },
+    {
+     "src": "img/2026-12-02/c874773be95e-2.jpg",
+     "caption": "Từng đàn nhạn chao liệng kiếm ăn trên đồng - Ảnh: ĐẶNG TUYẾT",
+     "w": 870,
+     "h": 489
+    },
+    {
+     "src": "img/2026-12-02/c874773be95e-3.jpg",
+     "caption": "Nhạn bay rợp cánh đồng - Ảnh: ĐẶNG TUYẾT",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Sáng 1-12, Tuổi Trẻ ghi nhận trên nhiều cánh đồng xã Phú Thọ, Tam Nông, Phú Cường, tỉnh Đồng Tháp , nông dân tất bật cày xới, làm đất chuẩn bị gieo sạ."
+    },
+    {
+     "t": "p",
+     "text": "Đặc biệt, trên cánh đồng, từng đàn nhạn chao liệng xuống ruộng kiếm ăn, tạo nên khung cảnh sinh động của vùng quê."
+    },
+    {
+     "t": "p",
+     "text": "Bởi thời điểm này sau mùa nước nổi, nước dần rút hết, đàn nhạn bay về kiếm cá, tép sót lại trên ruộng, còn nông dân tất bật cày xới, làm đất, tháo nước để chuẩn bị xuống giống vụ đông xuân."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Ông Lê Thành Nhân - nông dân xã Phú Thọ, tỉnh Đồng Tháp - cho biết khoảng 3 ngày nay, nhạn tập trung về cánh đồng kiếm ăn rất nhiều."
+    },
+    {
+     "t": "p",
+     "text": "\"Những đàn chim nhạn bay lượn trên không rồi sà thấp xuống mặt ruộng để tìm bắt cá, tép. Nông dân làm ruộng cũng rất bất ngờ khi có nhiều nhạn về kiếm ăn, những mùa trước thì cò tập trung nhiều. Chúng nó dạn lắm, có khi bay sượt ngang qua mặt mình luôn\", ông Nhân nói."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Không chỉ làm phong phú thêm cảnh sắc làng quê, sự xuất hiện của các đàn chim nhạn còn góp phần tạo nên sự cân bằng trong hệ sinh thái đồng ruộng. Các loài chim còn tìm ăn côn trùng cùng một số sinh vật gây hại."
+    },
+    {
+     "t": "p",
+     "text": "Theo người dân, hình ảnh chim nhạn bay về còn dự báo về vụ lúa thắng lợi."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Sở Nông nghiệp và Môi trường tỉnh Đồng Tháp cho biết vụ đông xuân 2026-2027 kế hoạch xuống giống gần 230.000ha, mục tiêu đạt sản lượng 1,6 triệu tấn."
+    },
+    {
+     "t": "p",
+     "text": "Hiện toàn tỉnh đã xuống giống hơn 100.000ha lúa đông xuân sớm để né hạn mặn, tập trung ở các xã phường khu vực Đồng Tháp Mười và vùng ngọt hóa Gò Công; các diện tích còn lại sẽ xuống giống đến tháng 1-2027 thì hoàn tất."
+    }
+   ]
+  },
+  {
+   "id": "4593d3438e29",
+   "order": 10,
+   "slug": "nguoi-phat-minh-bo-do-choi-erector-tin-rang-do-choi-co-the-l",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Người phát minh bộ đồ chơi Erector tin rằng đồ chơi có thể làm thay đổi con người",
+   "sapo": "Alfred C. Gilbert, người sáng chế bộ đồ chơi Erector Set, đã thành lập một công ty đồ chơi trở thành biểu tượng của việc làm cho khoa học và kỹ thuật trở nên thú vị.",
+   "author": "Allison Marsh",
+   "source_name": "IEEE Spectrum",
+   "source_url": "https://spectrum.ieee.org/erector-set-inventor",
+   "published": "2026-12-01T15:00:01+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 1919,
+   "translated": true,
+   "translated_from": "IEEE Spectrum",
+   "title_original": "The Inventor of the Erector Set Believed Toys Were Transformative",
+   "images": [
+    {
+     "src": "img/2026-12-02/4593d3438e29-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 600
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Alfred Carlton Gilbert là một doanh nhân và nhà sáng chế mà công ty đồ chơi của ông đã trở thành biểu tượng của việc làm cho khoa học và kỹ thuật trở nên thú vị. Năm 1913, Gilbert giới thiệu sản phẩm giúp công ty nổi tiếng: bộ đồ chơi Erector Set. Bộ kit này gồm các thanh kim loại nhỏ, bánh răng, dây ròng rọc và nhiều chi tiết khác có thể lắp ráp và tháo ra lắp lại thành vô số công trình khác nhau."
+    },
+    {
+     "t": "p",
+     "text": "Trong vài thập niên tiếp theo, danh mục sản phẩm của công ty A.C. Gilbert Co. mở rộng thêm nhiều bộ kit giáo dục dạy các nguyên lý khoa học - điện, lực và chuyển động, ánh sáng, từ tính, máy đơn giản. Năm 1922, công ty bắt đầu bán các bộ kit hóa học; bộ Gilbert U-238 Atomic Energy Lab năm 1950 còn có bốn lọ nhỏ chứa quặng urani!"
+    },
+    {
+     "t": "p",
+     "text": "Năm 1938, công ty bắt đầu bán tàu hỏa mô hình với thương hiệu American Flyer. Theo Bảo tàng Di sản Mỹ (Museum of American Heritage), đến năm 1941 đây là nhà sản xuất đồ chơi lớn nhất thế giới. Để đa dạng hóa dòng sản phẩm, công ty còn sản xuất các thiết bị gia dụng nhỏ không phải đồ chơi, như quạt điện Polar Cub và máy trộn điện Whirlbeater."
+    },
+    {
+     "t": "h",
+     "text": "Công nghệ đằng sau sản phẩm Gilbert Electric Eye"
+    },
+    {
+     "t": "p",
+     "text": "Gilbert không chỉ là một ông chủ ngành đồ chơi. Ông còn rất yêu thích ảo thuật. Thật vậy, trước khi trở thành doanh nhân, ông từng làm ảo thuật gia bán thời gian khi đang học y khoa tại Đại học Yale. Tốt nghiệp năm 1909, ông chọn không trở thành bác sĩ mà thành lập công ty Mysto Manufacturing Co. để bán các bộ đồ chơi ảo thuật. (Công ty được đổi tên thành A.C. Gilbert Co. vào năm 1916.)"
+    },
+    {
+     "t": "p",
+     "text": "Vào thập niên 1930, Gilbert trở lại với cội nguồn ảo thuật của mình qua sản phẩm Gilbert Electric Eye, quảng cáo đây là \"điều kỳ diệu khoa học khiến ai cũng phải ngạc nhiên\". Dĩ nhiên không có phép thuật nào ở đây cả. \"Con mắt điện\" này thực chất là một bộ cảm biến ánh sáng bằng selen (selenium photodetector); khi kết hợp với một số rơ-le, nó có thể điều khiển đèn, chuông cửa và tàu hỏa mô hình mà không cần chạm vào chúng. Chỉ cần vẫy tay trước \"con mắt\" để làm gián đoạn mạch điện đơn giản, và thế là phép màu của điện năng được thể hiện."
+    },
+    {
+     "t": "p",
+     "text": "`Sản phẩm Gilbert Electric Eye có một bộ cảm biến ánh sáng có thể dùng để điều khiển một mạch điện đơn giản. Ảnh: Science History Institute"
+    },
+    {
+     "t": "p",
+     "text": "Tôi nghĩ Gilbert lẽ ra đã muốn gọi sản phẩm của mình là \"Magic Eye\", nhưng vì công ty General Electric đã có một dòng sản phẩm quang điện mang tên đó rồi. Các tế bào quang điện (photoelectric cells) đang ngày càng được ứng dụng rộng rãi trong sản xuất, kiến trúc và hệ thống an ninh. Năm 1926, tạp chí Journal of the A.I.E.E. đưa tin về một máy phân loại xì gà sử dụng bộ cảm biến quang điện để đánh giá và phân loại xì gà theo màu sắc với tốc độ 60 điếu mỗi phút. Số tháng 2 năm 1931 của tạp chí Popular Mechanics gọi tế bào quang điện là \"con mắt thần kỳ\" của khoa học, một lợi ích lớn cho nhân viên phục vụ nhà hàng vì nó có thể mở cửa bếp ngay cả khi tay họ đang bận bê đầy đĩa."
+    },
+    {
+     "t": "p",
+     "text": "Trong những phân đoạn mở đầu của bộ phim Jewel Robbery năm 1932, một nhân vật tên Giáo sư Bauman đến một tiệm trang sức để trình diễn hệ thống chống trộm kỳ diệu mới của mình dựa trên bộ cảm biến ánh sáng - \"thiết bị hoàn hảo và độc đáo nhất mà khoa học hiện đại từng thiết kế.\" Nhưng trước khi hệ thống kịp được thử nghiệm, một nhân viên tiết lộ rằng cửa hàng đã bị trộm từ trước đó."
+    },
+    {
+     "t": "h",
+     "text": "Lễ khai mạc Gilbert Hall of Science"
+    },
+    {
+     "t": "p",
+     "text": "Nhà trưng bày Gilbert Hall of Science ở thành phố New York bày bán đồ chơi của công ty. Bill Waterson/Alamy"
+    },
+    {
+     "t": "p",
+     "text": "Gilbert có đầu óc kinh doanh và tài tiếp thị bẩm sinh. Ông đã phát triển công ty từ doanh thu chưa đến 10.000 đô la Mỹ (tương đương 370.000 đô la ngày nay) trong năm đầu tiên, lên tới 20 triệu đô la (tương đương 252 triệu đô la ngày nay) vào năm 1953. Ngày 17 tháng 9 năm 1941, ông khai trương Gilbert Hall of Science tại góc đường 5th Avenue và 25th Street ở thành phố New York, và dành tặng nơi này cho \"các chàng trai nước Mỹ\". (Xin lỗi các bạn gái, Gilbert là người của thời đại ông sống.) Trong ngày khai trương, nhân viên đã chào đón khoảng 1.500 trẻ em."
+    },
+    {
+     "t": "p",
+     "text": "Hall of Science không phải là một viện bảo tàng. Đó là một cửa hàng lớn theo phong cách Art Deco, được thiết kế để trưng bày sản phẩm của công ty và khiến trẻ em nài nỉ cha mẹ mua những món đồ kỳ diệu được bày ra. Các thiết bị gia dụng nhỏ được bán ở tầng bốn, nhưng để lên đó, cha mẹ phải kéo con mình đi qua những đoàn tàu mô hình American Flyer chạy qua các mô hình tiểu cảnh công kỳ, những vòng đu quay làm từ bộ Erector Set, và tất cả những bộ đồ chơi khoa học kỳ diệu được mở ra để khoe nội dung bên trong."
+    },
+    {
+     "t": "p",
+     "text": "Công ty A.C. Gilbert được biết đến nhiều nhất với tư cách là nhà sản xuất bộ Erector Set. Alamy"
+    },
+    {
+     "t": "p",
+     "text": "Công ty còn mở thêm các nhà trưng bày Hall of Science ở Chicago, Miami, Washington, D.C., và New Haven, Connecticut, nơi đặt trụ sở của A.C. Gilbert. Các cửa hàng bách hóa cũng được khuyến khích đặt một phiên bản thu nhỏ của Gilbert Hall of Science ngay trong khu đồ chơi của mình. Một tập sách quảng cáo tuyên bố: \"Có sự thần kỳ trong doanh số từ những từ 'Gilbert Hall of Science'\" (lại nhắc đến từ thần kỳ). Với những nhà bán lẻ chấp nhận ý tưởng này, Gilbert bán cho họ các giá kệ và tủ trưng bày, kèm theo những gợi ý khéo léo về cách bày sản phẩm."
+    },
+    {
+     "t": "h",
+     "text": "Alfred Gilbert là một người đa tài kiểu Phục Hưng"
+    },
+    {
+     "t": "p",
+     "text": "Một trong những điểm đặc biệt của cuộc đời Gilbert là ông quan tâm đến rất nhiều lĩnh vực khác nhau, và ông dường như sẵn sàng thử sức với tất cả. Ngoài việc là một doanh nhân thành đạt, ông còn là một nhà phát minh đầy sáng tạo, với hơn 150 bằng sáng chế đứng tên mình. Ông nằm trong danh sách ngày càng dài những người được đào tạo làm bác sĩ nhưng sau đó lại quyết định theo đuổi ngành kỹ thuật (hoặc một lĩnh vực gần với kỹ thuật); hiện danh sách này của tôi gồm có Luigi Galvani, Rune Elmqvist, và William Snow Harris. Và tất nhiên, ông còn là một nhà ảo thuật."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng điều bất ngờ nhất tôi phát hiện ra về Gilbert là: ông từng là một người đi đầu trong môn nhảy sào, hai lần giữ kỷ lục thế giới, và là nhà vô địch Olympic."
+    },
+    {
+     "t": "p",
+     "text": "Alfred Gilbert tham gia thi nhảy sào tại Olympic London năm 1908. Ông bị cấm sử dụng chiếc sào tre dẻo của mình trong thi đấu nhưng vẫn giành được huy chương vàng. Trái: Eli Whitney Museum & Workshop; Phải: S&G/PA Images/Getty Images"
+    },
+    {
+     "t": "p",
+     "text": "Khi Gilbert bắt đầu tập nhảy sào, nhiều đối thủ sử dụng sào làm từ gỗ cứng như gỗ tần bì hoặc gỗ hickory, có đầu nhọn bằng kim loại dài 15 xăng-ti-mét. Gilbert lại ưa dùng một chiếc sào tre dẻo hơn và cho rằng đầu nhọn kim loại đó nguy hiểm. Thay vào đó, ông đào một hố nhỏ trên mặt đất để cắm sào xuống, và vô tình đã sáng tạo ra hộp cắm sào nhảy ngày nay. Nhưng khi thi đấu tại Olympic London năm 1908, các quan chức không chấp nhận thiết bị của ông và buộc ông phải dùng sào truyền thống, không có hố cắm. Gilbert vẫn vượt qua được mức xà 3,7 mét (tương đương 12 feet 2 inch) ở vòng chung kết để giành huy chương vàng."
+    },
+    {
+     "t": "p",
+     "text": "Là một giáo sư đại học, tôi thường thấy mình phải trấn an sinh viên rằng những môn học họ chọn hay ngành học họ theo đuổi không nhất thiết phải quyết định cả cuộc đời còn lại của họ. Alfred Gilbert là một minh chứng tuyệt vời cho thấy bạn có thể ôm trọn nhiều khía cạnh khác nhau trong tính cách của mình để đạt được thành công lớn. Và việc rắc thêm một chút phép màu cũng không có hại gì."
+    },
+    {
+     "t": "p",
+     "text": "Đây là một phần trong chuỗi bài viết dài kỳ tìm hiểu về những hiện vật lịch sử thể hiện tiềm năng vô hạn của công nghệ."
+    },
+    {
+     "t": "p",
+     "text": "Một phiên bản rút gọn của bài viết này xuất hiện trên số in tháng 12 năm 2026 với tên \"Bí ẩn của điện đã được hé lộ\"."
+    },
+    {
+     "t": "h",
+     "text": "Tài liệu tham khảo"
+    },
+    {
+     "t": "p",
+     "text": "Bảo tàng Eli Whitney ở Hamden, Connecticut, có một bộ sưu tập lớn các tài liệu liên quan đến công ty A.C. Gilbert, bao gồm các bản sao số hóa các ca-ta-lô của công ty từ năm 1937 đến 1955 và Bộ lưu trữ Jantzer gồm các tập ảnh dán từ những năm cuối cùng của công ty. Một phiên bản lưu trữ của trang web bảo tàng có đăng bài viết xuất sắc của Steven D. Goldberg mang tên \"A.C. Gilbert: Sự suy tàn của công ty A.C. Gilbert\"."
+    },
+    {
+     "t": "p",
+     "text": "Dale Smith quản lý trang web American Flyer Displays & History. Mặc dù chủ yếu tập trung vào các mô hình tàu hỏa của Gilbert, trang web này cũng có rất nhiều hình ảnh về các Phòng trưng bày Khoa học Gilbert, các màn trưng bày quảng cáo, và nhiều khía cạnh khác của công ty A.C. Gilbert."
+    },
+    {
+     "t": "p",
+     "text": "Nếu bạn đang tìm một bộ phim mùa lễ có yếu tố kỹ thuật, The Man Who Saved Christmas được dựa trên câu chuyện về A.C. Gilbert và việc sản xuất đồ chơi của công ty ông trong Thế chiến thứ nhất. Vào thời điểm đó, chính phủ Mỹ đang xem xét việc yêu cầu các nhà sản xuất đồ chơi chuyển sang sản xuất quân sự; một chiến dịch kêu gọi người Mỹ \"mua công trái, không mua đồ chơi\" cũng đang được chuẩn bị. Gilbert đã vận động thành công để chống lại những động thái này. Tuy nhiên, bộ phim không phải là phim tài liệu, và nó có một số điểm sai khác so với ghi chép lịch sử."
+    },
+    {
+     "t": "li",
+     "text": "Chiếc bếp điện đồ chơi này nguy hiểm một cách đáng ngạc nhiên vì quá giống thật ›"
+    },
+    {
+     "t": "li",
+     "text": "Cung thiên văn để bàn của nghệ sĩ dương cầm phím gỗ (marimba) tài hoa ›"
+    },
+    {
+     "t": "li",
+     "text": "Vui chơi - và cả uranium - cho cả gia đình trong bộ kit khoa học thập niên 1950 này ›"
+    },
+    {
+     "t": "li",
+     "text": "A.C. Gilbert – Hội Di sản A.C. Gilbert ›"
+    }
+   ]
+  },
+  {
+   "id": "b3d8d84338e4",
+   "order": 11,
+   "slug": "ben-trong-lo-luyen-dau-vat-kieu-my-duy-nhat-o-viet-nam",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam",
+   "sapo": "(Dân trí) - Tại một câu lạc bộ ở TPHCM, hàng chục đấu sĩ đã nhiều năm đều đặn tập luyện, lên sàn biểu diễn những màn đấu vật theo phong cách WWE.",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/the-thao/ben-trong-lo-luyen-dau-vat-kieu-my-duy-nhat-o-viet-nam-20261201004326119.htm",
+   "published": "2026-11-30T23:00:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1203,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-0.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 1",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-1.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 2",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-2.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 3",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-3.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 4",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-4.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 5",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-5.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 6",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-6.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 7",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-7.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 8",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-8.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 9",
+     "w": 1280,
+     "h": 1920
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-9.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 10",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-10.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 11",
+     "w": 1280,
+     "h": 1920
+    },
+    {
+     "src": "img/2026-12-02/b3d8d84338e4-11.jpg",
+     "caption": "Bên trong “lò luyện” đấu vật kiểu Mỹ duy nhất ở Việt Nam - 12",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 0
+    },
+    {
+     "t": "p",
+     "text": "Tại Việt Nam, đấu vật biểu diễn thường chỉ được biết đến qua các chương trình WWE của Mỹ. Tuy nhiên, ít ai biết rằng tại TPHCM, một câu lạc bộ đã âm thầm duy trì và phát triển bộ môn đặc biệt này suốt nhiều năm qua, quy tụ hàng chục đấu sĩ đam mê."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "“Đại bản doanh” của các đấu sĩ thuộc CLB Vietnam Pro Wrestling chỉ là một căn phòng vỏn vẹn 30m2 (phường Tân Hưng, TPHCM). Giữa căn phòng khiêm tốn ấy là một võ đài, thành quả mà cả nhóm phải tích góp nhiều năm mới có thể mua được."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Hiện tại, Vietnam Pro Wrestling là câu lạc bộ đấu vật biểu diễn duy nhất tại Việt Nam. Đây cũng là nỗi trăn trở của anh Huỳnh Công Hùng (32 tuổi) - người sáng lập CLB."
+    },
+    {
+     "t": "p",
+     "text": "“Chỉ có một mình tụi mình hoạt động thì khó có thể phát triển mạnh. Môn này ở Việt Nam còn kén người tham gia, kén khán giả và kén cả doanh thu”, anh Hùng chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Nhớ lại thời điểm thành lập CLB vào năm 2018, anh Hùng vẫn không khỏi bất ngờ trước sự phát triển của nhóm. Khi ấy, CLB chỉ có vài tấm thảm tập, phải đi mượn, đi thuê chỗ tập và chỉ có lác đác vài thành viên."
+    },
+    {
+     "t": "p",
+     "text": "“Mình mê môn này, ghiền xem từ lúc nhỏ. Lớn lên mới lập nhóm từ những người cùng xem, rồi tự tập theo trên mạng thôi”, anh Hùng hồi tưởng."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Khác với các chương trình hoành tráng của Mỹ, khán giả trong những show diễn hiếm hoi của CLB khá khiêm tốn. Số lượng thành viên đông nhất của nhóm cũng chỉ khoảng 30 người. Trang phục, chi phí hoạt động đều do cả nhóm tự xoay xở. Anh Hùng cho biết, sau mỗi show diễn, đủ tiền hòa vốn đã là một niềm vui lớn."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Bản chất của đấu vật biểu diễn không phải là cuộc so tài thực sự mà là sự phối hợp giữa hai người theo kịch bản, kết hợp kỹ thuật, thể lực và khả năng diễn xuất để tạo nên một trận đấu kịch tính."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Người ra đòn phải biết cách thực hiện, người đón đòn phải phối hợp chính xác để cả hai cùng hoàn thành động tác. Do đó, đằng sau mỗi show diễn là những buổi tập luyện hàng giờ với nhiều kỹ thuật phức tạp."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "p",
+     "text": "Anh Phạm Quốc Triệu Phong (31 tuổi), thành viên của nhóm, cho biết ngoài các đòn tấn công đẹp mắt, họ còn phải tập cách ngã, cách đánh ra tiếng lớn…"
+    },
+    {
+     "t": "p",
+     "text": "“Một cú ngã xuống sàn đơn giản nếu sai tư thế có thể khiến người tập chấn thương. Những động tác như khóa tay, nhấc bổng, quật ngã đều phải được chúng tôi luyện nhiều lần”, anh Phong chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "p",
+     "text": "Trong buổi tập giữa cái nóng hầm hập, tiếng bịch, rầm liên tục vang lên từ một góc phòng. Trên tấm thảm lót tạm, hai chàng trai đang ghì vai, khóa tay rồi bất ngờ quật đối phương ngã xuống sàn. Nhìn những động tác ra đòn quyết liệt nhưng thực chất họ không dùng lực khiến đối thủ đau."
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "img",
+     "i": 10
+    },
+    {
+     "t": "p",
+     "text": "Khi lên sàn đấu, các võ sĩ không dùng tên thật mà có biệt danh riêng. Như anh Phong được biết đến với nhân vật Ares, anh Hùng còn gọi là Rocky Huỳnh… các đấu sĩ sẽ dùng biểu cảm, cách ra đòn và âm thanh để thể hiện tính cách của từng nhân vật."
+    },
+    {
+     "t": "img",
+     "i": 11
+    },
+    {
+     "t": "p",
+     "text": "Linh hồn của một show diễn đấu vật chính là kịch bản. Tại CLB Vietnam Pro Wrestling, nhiệm vụ này được giao cho chuyên gia nước ngoài Carey Wass."
+    },
+    {
+     "t": "p",
+     "text": "“Tôi sẽ là người viết, giao nhiệm vụ, vai ác, vai thiện… tùy theo sở trường của mỗi thành viên. Kịch bản không cần phải cứng nhắc vì yếu tố tiên quyết của chúng tôi là đem lại cảm xúc thật nhất cho người xem”, ông Carey Wass nói."
+    },
+    {
+     "t": "p",
+     "text": "Một trong những khó khăn lớn nhất của nhóm là thiếu sân khấu để biểu diễn. Có thời điểm, các thành viên mất dần động lực vì không có cơ hội gặp khán giả. Họ quyết định tổ chức các buổi diễn miễn phí, tự kêu gọi người xem. Dần dần, khán giả đã lên tới con số hàng trăm, doanh thu cũng đủ để cả nhóm trang trải cho show tiếp theo."
+    },
+    {
+     "t": "p",
+     "text": "Trước giờ biểu diễn, không khí trong nhóm trở nên tất bật. Các thành viên kiểm tra trang phục, giày, phụ kiện và trao đổi lại những tình huống đã thống nhất."
+    },
+    {
+     "t": "p",
+     "text": "Dù là môn thi đấu có nguồn gốc từ nước ngoài, nhưng anh Huỳnh và các thành viên vẫn tuân theo truyền thống sân khấu nước nhà như thắp nhang, và hạn chế nói những điều không hay trước khi lên sàn."
+    },
+    {
+     "t": "p",
+     "text": "Khi chương trình bắt đầu, những người vừa tập luyện trong căn phòng nhỏ bước ra trước khán giả với một diện mạo khác. Trang phục, cách di chuyển, biểu cảm được đấu sĩ thể hiện, phối hợp cùng nhau để đẩy màn đối đầu lên cao trào."
+    },
+    {
+     "t": "p",
+     "text": "Hiện tại có khoảng 30 thành viên đang tập ở CLB, song theo anh Hùng không phải tất cả đều có thể trình diễn."
+    },
+    {
+     "t": "p",
+     "text": "“Có người tập tầm một năm là đủ kỹ năng để lên võ đài, nhưng cũng có người do yếu tố thể chất, biểu cảm vẫn chưa thể đánh được. Mình cố gắng bố trí anh em làm các công việc hậu đài, trọng tài… để làm quen dần”, anh Hùng chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Để thu hút khán giả quốc tế đến xem show, người dẫn chương trình của nhóm cũng được chọn từ một thành viên nước ngoài."
+    },
+    {
+     "t": "p",
+     "text": "“Vì kinh phí không nhiều nên chủ yếu nhóm bố trí người theo hướng cây nhà lá vườn. Mình cố gắng tiết kiệm nhất có thể để duy trì các buổi tập và show đều đặn”, anh Hùng giải thích."
+    },
+    {
+     "t": "p",
+     "text": "Để duy trì việc tập luyện, mỗi thành viên phải tự sắp xếp cuộc sống riêng và có nhiều người vẫn còn nặng gánh mưu sinh. Như anh Hùng từng chạy xe công nghệ để kiếm thêm tiền mua giày biểu diễn và góp chi phí thuê phòng tập. Còn anh Phong sau giờ tập vẫn cần mẫn với công việc kỹ thuật tại một công ty công nghệ."
+    },
+    {
+     "t": "p",
+     "text": "Đấu vật theo phong cách WWE ( World Wrestling Entertainment ) là loại hình giải trí thể thao, kết hợp giữa thi đấu thể lực, nhào lộn mạo hiểm và nghệ thuật kể chuyện kịch tính. Trong đó, kết quả trận đấu và các mâu thuẫn được đội ngũ biên kịch sắp đặt trước, nhưng những cú va chạm, thể lực và rủi ro chấn thương của đô vật trên võ đài là hoàn toàn có thật."
+    },
+    {
+     "t": "p",
+     "text": "Đấu vật theo phong cách WWE được định hình thành phong cách hiện đại tại Mỹ bởi Vince McMahon. Ông biến đấu vật thành một chương trình đại chúng kết hợp âm nhạc, ánh sáng, cốt truyện truyền hình và xây dựng hình tượng siêu sao."
+    }
+   ]
+  },
+  {
+   "id": "138820a95ad9",
+   "order": 12,
+   "slug": "do-an-cua-nam-thu-khoa-dai-hoc-kien-truc-tp-hcm-gianh-giai-x",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Đồ án của nam thủ khoa Đại học Kiến trúc TP.HCM giành giải xuất sắc tại Nga",
+   "sapo": "Nguyễn Gia Huy, sinh viên vừa tốt nghiệp ngành kiến trúc Trường đại học Kiến trúc TP.HCM, giành giải Winner tại Golden Trezzini Awards 2026, hạng mục đồ án công trình kiến trúc xuất sắc nhất của sinh viên.",
+   "author": "TRẦN HUỲNH",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/do-an-cua-nam-thu-khoa-dai-hoc-kien-truc-tphcm-gianh-giai-xuat-sac-tai-nga-100261201091806152.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 802,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/138820a95ad9-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/138820a95ad9-0.jpg",
+     "caption": "Nguyễn Gia Huy (sinh viên lớp KT21/A4, Trường đại học Kiến trúc TP.HCM) xuất sắc giành giải Winner tại Golden Trezzini Awards 2026 - Ảnh NVCC",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/138820a95ad9-1.jpg",
+     "caption": "Nguyễn Gia Huy với giải thưởng Winner tại Golden Trezzini Awards 2026 - Ảnh: NVCC",
+     "w": 1280,
+     "h": 832
+    },
+    {
+     "src": "img/2026-12-02/138820a95ad9-2.jpg",
+     "caption": "Đồ án \"THOUSAND LAYERS - Bảo tàng Văn hóa sông Cửu Long\" của Nguyễn Gia Huy",
+     "w": 1280,
+     "h": 724
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Vượt qua 268 đồ án dự thi cùng hạng mục đến từ nhiều quốc gia, công trình của Nguyễn Gia Huy (sinh viên lớp KT21/A4, Trường đại học Kiến trúc TP.HCM ) xuất sắc giành giải Winner tại Golden Trezzini Awards 2026, hạng mục \"Best Project of Building or Facility by Student\" (đồ án công trình kiến trúc xuất sắc nhất của sinh viên), với đồ án \"THOUSAND LAYERS - Bảo tàng Văn hóa sông Cửu Long\"."
+    },
+    {
+     "t": "h",
+     "text": "Đưa văn hóa sông nước miền Tây vào kiến trúc đương đại"
+    },
+    {
+     "t": "p",
+     "text": "Lễ trao giải Golden Trezzini Awards 2026 vừa diễn ra tại thành phố Saint Petersburg, Liên bang Nga. Mùa giải năm nay thu hút 1.520 tác phẩm đến từ 49 quốc gia và vùng lãnh thổ."
+    },
+    {
+     "t": "p",
+     "text": "Công trình của Nguyễn Gia Huy là đồ án duy nhất đến từ Việt Nam được trao giải Winner tại Golden Trezzini Awards năm nay. Thiết kế lấy cảm hứng từ văn hóa sông nước miền Tây, đặt vấn đề bảo tồn tri thức bản địa trước những biến đổi về môi trường và đời sống tại Đồng bằng sông Cửu Long."
+    },
+    {
+     "t": "p",
+     "text": "Đồ án được Gia Huy phát triển từ mối quan tâm đến những biến đổi về môi trường và văn hóa tại Đồng bằng sông Cửu Long, đặc biệt là tình trạng sạt lở, suy giảm nguồn phù sa, xâm nhập mặn và sự mai một của các tập quán sinh hoạt gắn với mùa nước nổi."
+    },
+    {
+     "t": "p",
+     "text": "Từ thực tế đó, đồ án đặt ra vấn đề về khả năng kiến trúc đương đại tiếp nối tri thức bản địa, góp phần bảo tồn văn hóa và thích ứng với những thách thức môi trường đang diễn ra."
+    },
+    {
+     "t": "p",
+     "text": "Chia sẻ về quá trình hình thành ý tưởng, Gia Huy cho biết: \"Trong quá trình nghiên cứu, tôi nhận thấy cha ông mình đã tích lũy nhiều kinh nghiệm trong việc thích nghi và chung sống với dòng nước. Điều tôi trăn trở là làm thế nào để kiến trúc đương đại có thể kế thừa những tri thức ấy nhằm giải quyết các vấn đề của hiện tại."
+    },
+    {
+     "t": "p",
+     "text": "Thông qua thiết kế bảo tàng, đồ án hướng đến việc lưu giữ và giới thiệu những giá trị văn hóa đặc trưng của vùng sông nước, đồng thời gợi mở mối liên hệ giữa kiến trúc, con người và môi trường tự nhiên\"."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "h",
+     "text": "Chàng thủ khoa kiến trúc với loạt giải thưởng quốc tế"
+    },
+    {
+     "t": "p",
+     "text": "Giải thưởng tại Nga tiếp tục nối dài thành tích học tập và sáng tạo của Nguyễn Gia Huy. Chàng sinh viên \"dân kiến\" này là thủ khoa toàn khóa khoa kiến trúc với điểm trung bình tích lũy 3,72/4,00, đồng thời đạt thủ khoa đồ án tốt nghiệp kiến trúc sư năm 2026 với số điểm 9,6/10."
+    },
+    {
+     "t": "p",
+     "text": "Đồ án \"THOUSAND LAYERS - Bảo tàng Văn hóa sông Cửu Long\" được thực hiện dưới sự hướng dẫn của TS.KTS Phạm Phú Cường."
+    },
+    {
+     "t": "p",
+     "text": "Trước khi được vinh danh tại Golden Trezzini Awards 2026, đồ án đã đoạt giải Best of Best & Winner tại Architecture MasterPrize 2026 ở hệ giải thưởng dành cho sinh viên, giải khuyến khích giải thưởng Loa Thành 2026 và được tuyển chọn đại diện Việt Nam tham dự ARCASIA Thesis of the Year 2026 tại Ấn Độ."
+    },
+    {
+     "t": "p",
+     "text": "Trong quá trình học tập tại Trường đại học Kiến trúc TP.HCM, Gia Huy ghi dấu ấn với nhiều đồ án khác như Merit Award tại FuturArc Prize 2024 với đồ án \"REVIVING MINES - The Tan Cang Ecosystem\"; giải dự án Tương lai của năm tại Ashui Awards 2024; giải nhất AYDA Awards Vietnam 2024/25 ở hạng mục kiến trúc và đại diện Việt Nam tham dự vòng chung kết quốc tế tại Tokyo (Nhật Bản)."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2026, Nguyễn Gia Huy tiếp tục giành giải bạc tại ARCASIA Students’ Architectural Design Competition ở Ấn Độ."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "h",
+     "text": "Giải thưởng kiến trúc quốc tế quy tụ chuyên gia từ 35 quốc gia"
+    },
+    {
+     "t": "p",
+     "text": "Golden Trezzini là giải thưởng kiến trúc và thiết kế quốc tế được tổ chức thường niên từ năm 2018, mang tên kiến trúc sư Domenico Trezzini, người có dấu ấn trong lịch sử kiến trúc thánh phố Saint Petersburg (Nga)."
+    },
+    {
+     "t": "p",
+     "text": "Giải thưởng do Worldwide St. Petersburg Club tổ chức với khẩu hiệu \"Kiến trúc như một tác phẩm nghệ thuật\", nhằm tôn vinh các dự án kiến trúc và thiết kế có giá trị nghệ thuật."
+    },
+    {
+     "t": "p",
+     "text": "Hội đồng giám khảo gồm hơn 200 chuyên gia đến từ 35 quốc gia, trong đó có các kiến trúc sư, nhà phục chế, nhà thiết kế, nhà ngoại giao và nhân vật công chúng. Giải thưởng được Bảo tàng Quốc gia Hermitage bảo trợ, đồng thời các tác phẩm đoạt giải được lưu giữ tại Bảo tàng Lịch sử Quốc gia Saint Petersburg."
+    }
+   ]
+  },
+  {
+   "id": "cc71e6641d28",
+   "order": 13,
+   "slug": "nu-sinh-dan-toc-san-diu-lam-san-pham-tam-tri-rom-tu-la-vuon",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Nữ sinh dân tộc Sán Dìu làm sản phẩm tắm trị rôm từ lá vườn nhà",
+   "sapo": "Từ những loại lá quen thuộc trong vườn nhà, nữ sinh dân tộc Sán Dìu khi còn học lớp 11, đã mày mò nghiên cứu sản phẩm tắm thảo dược cho trẻ nhỏ bị rôm sảy.",
+   "author": "Thúy Nga",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/nu-sinh-dan-toc-san-diu-lam-san-pham-tam-tri-rom-tu-la-vuon-nha-2580025.html",
+   "published": "2026-12-01T06:30:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 1167,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/cc71e6641d28-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 670
+    },
+    {
+     "src": "img/2026-12-02/cc71e6641d28-0.jpg",
+     "caption": "Mạc Phương Dung làm sản phẩm tắm trị rôm từ lá vườn nhà. Ảnh: NVCC",
+     "w": 1280,
+     "h": 940
+    },
+    {
+     "src": "img/2026-12-02/cc71e6641d28-1.jpg",
+     "caption": "Dung và Trà tại Lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số xuất sắc, tiêu biểu toàn quốc. Ảnh: NVCC",
+     "w": 1238,
+     "h": 824
+    },
+    {
+     "src": "img/2026-12-02/cc71e6641d28-2.jpg",
+     "caption": "Từng nghỉ học một năm chữa bệnh, nữ sinh Lạng Sơn viết tiếp ước mơ làm cô giáo",
+     "w": 766,
+     "h": 511
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Từng được vinh danh tại Lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số tiêu biểu, xuất sắc qua các năm, nhiều người trẻ đang tiếp tục hành trình cống hiến cho quê hương bằng tri thức, bản lĩnh và tình yêu bản sắc dân tộc. Không chỉ khởi nghiệp, phát triển kinh tế, họ còn góp phần gìn giữ văn hóa, tạo sinh kế, mở ra cơ hội cho cộng đồng. VietNamNet giới thiệu tuyến bài “Khởi nguồn từ bản sắc, lan tỏa giá trị cộng đồng\", chia sẻ những câu chuyện đẹp về khát vọng vươn lên và trách nhiệm với quê hương."
+    },
+    {
+     "t": "h",
+     "text": "Từ những chiếc lá trong vườn đến sản phẩm tắm thảo dược"
+    },
+    {
+     "t": "p",
+     "text": "Mạc Phương Dung (sinh năm 2008), dân tộc Sán Dìu, sinh ra ở Thái Nguyên (tỉnh Bắc Kạn cũ). Lớn lên trong gia đình làm nông, Dung sớm rèn được tính tự lập, chịu khó, có thói quen quan sát những điều gần gũi xung quanh."
+    },
+    {
+     "t": "p",
+     "text": "Ý tưởng làm sản phẩm tắm thảo dược cho trẻ nhỏ xuất phát từ chính những gì Dung nhìn thấy ở quê nhà. Vào mùa hè, trẻ nhỏ, đặc biệt ở độ tuổi 1-2, thường bị rôm sảy, nổi mẩn ngứa, khó chịu. Dù là bệnh ngoài da phổ biến, rôm sảy có thể khiến trẻ quấy khóc, ngủ không ngon, bỏ ăn, thậm chí gãi nhiều dẫn đến trầy xước, viêm da."
+    },
+    {
+     "t": "p",
+     "text": "Người dân địa phương thường hái các loại lá trong vườn, đun nước tắm cho trẻ. Tuy nhiên, cách làm này mất thời gian và khó căn chỉnh liều lượng an toàn."
+    },
+    {
+     "t": "p",
+     "text": "Từ thực tế đó, khi đang học lớp 11 Trường THPT Phủ Thông, Dung cùng bạn học là Hà Hương Trà đã nảy ra ý tưởng chiết xuất các loại lá thảo dược sẵn có trong vườn nhà thành sản phẩm tắm tiện lợi, an toàn cho trẻ em. Ý tưởng được cô giáo chủ nhiệm, đồng thời là giáo viên Sinh học Ngô Thị Hiền ủng hộ và hướng dẫn."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Vì chưa có kiến thức chuyên sâu về nghiên cứu, hai nữ sinh vừa tìm tài liệu, vừa làm theo hướng dẫn chuyên môn của cô Hiền, từ khâu lựa chọn nguyên liệu, thử nghiệm tỷ lệ đến chiết xuất. Những mẻ đầu tiên liên tục thất bại, khi sản phẩm quá đặc, màu sắc hoặc mùi chưa đạt và nhanh hỏng. Nhiều lần, cả hai phải đổ bỏ, làm lại từ đầu."
+    },
+    {
+     "t": "p",
+     "text": "Việc nghiên cứu cũng không tránh khỏi áp lực khi cả hai vẫn phải đảm bảo bài vở trên lớp. Có lúc Dung và Trà nản lòng, nhưng nhờ cô giáo động viên, các em tiếp tục thử nghiệm cho đến khi tìm được công thức phù hợp."
+    },
+    {
+     "t": "p",
+     "text": "Sau nhiều lần điều chỉnh, hai nữ sinh quyết định dùng 5 loại gồm mướp đắng, tía tô, sả, hương nhu và lá vối, phối trộn theo tỷ lệ 1:1:1:1:1. Nguyên liệu được chọn từ lá tươi, ưu tiên phần lá bánh tẻ, không quá già hoặc quá non. Sả được bóc bỏ lớp ngoài, mướp đắng chọn quả vừa, không sâu. Các nguyên liệu sau sơ chế sạch được sấy khô, nghiền nhỏ và chia vào túi lọc theo liều lượng."
+    },
+    {
+     "t": "p",
+     "text": "Sản phẩm hoàn thiện được đem thử nghiệm và nhận phản hồi tích cực. Từ sự khích lệ đó, hai nữ sinh mạnh dạn đăng ký tham gia các cuộc thi sáng tạo."
+    },
+    {
+     "t": "p",
+     "text": "Sản phẩm thảo dược tắm cho trẻ phòng và trị rôm sảy của hai nữ sinh sau đó giành giải Khuyến khích tại cuộc thi ý tưởng khoa học, khởi nghiệp dành cho học sinh THPT, đồng thời là một trong 47 sản phẩm tham gia Liên hoan Tuổi trẻ sáng tạo toàn quốc."
+    },
+    {
+     "t": "p",
+     "text": "Đáng chú ý, sản phẩm còn được đưa đi kiểm nghiệm tại Trung tâm Kiểm nghiệm thuốc, mỹ phẩm, thực phẩm thuộc Sở Y tế tỉnh Bắc Kạn. Theo kết quả kiểm nghiệm, mẫu thảo dược tắm gội phòng và trị rôm cho trẻ đạt yêu cầu chất lượng đối với các chỉ tiêu đã thử theo tiêu chuẩn ASEAN."
+    },
+    {
+     "t": "p",
+     "text": "Với Dung, giải thưởng và kết quả kiểm nghiệm là sự ghi nhận lớn cho nỗ lực của ba cô trò. Điều khiến nữ sinh tự hào nhất là khi nhận phản hồi tốt từ phụ huynh dùng thử cho con."
+    },
+    {
+     "t": "h",
+     "text": "Muốn đưa thảo dược vườn nhà đi xa hơn"
+    },
+    {
+     "t": "p",
+     "text": "Sau cuộc thi, Dung và Hương Trà quyết định thử sức với kinh doanh. Hai em tính toán giá thành, xây dựng sản phẩm và mở kênh TikTok để giới thiệu, bán hàng."
+    },
+    {
+     "t": "p",
+     "text": "Với giá 60.000 đồng/gói, sản phẩm nhận được phản hồi tích cực từ khách hàng, tạo động lực để hai nữ sinh tiếp tục khai thác các loại lá quen thuộc."
+    },
+    {
+     "t": "p",
+     "text": "Khi bước vào giai đoạn ôn thi tốt nghiệp THPT và chuẩn bị lên đại học, cả hai phải ưu tiên việc học nên tạm dừng sản xuất, kinh doanh. Tuy vậy, Dung vẫn xem việc tận dụng nguồn thảo dược quê nhà là hướng đi có thể tiếp tục trong tương lai."
+    },
+    {
+     "t": "p",
+     "text": "“Em thấy cây thuốc và thảo dược ở địa phương hoàn toàn có tiềm năng kinh tế nếu được chế biến sạch, có quy trình và kiểm định bài bản, thay vì chỉ sử dụng theo cách truyền thống. Nếu có điều kiện triển khai lại, em muốn chuẩn hóa nguồn nguyên liệu tại địa phương, cải tiến bao bì, mẫu mã để sản phẩm chuyên nghiệp hơn”, Dung chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Nhờ những kết quả ấn tượng, Dung và Trà đã được vinh danh tại Lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số xuất sắc, tiêu biểu toàn quốc. Sự ghi nhận ấy giúp Dung tự tin hơn, không còn quá mặc cảm về xuất phát điểm ở một địa phương miền núi. Nữ sinh nhận ra những ý tưởng, nỗ lực của mình có giá trị và bản thân hoàn toàn có thể thử sức ở những môi trường rộng lớn hơn."
+    },
+    {
+     "t": "p",
+     "text": "Tốt nghiệp THPT, Dung lựa chọn ngành Ngôn ngữ Trung Quốc tại Đại học Thái Nguyên. Với nữ sinh, học ngoại ngữ bài bản là bước chuẩn bị cho kế hoạch dài hạn, mở ra cơ hội săn học bổng, trao đổi hoặc du học trong tương lai."
+    },
+    {
+     "t": "p",
+     "text": "Kinh nghiệm làm dự án từ thời phổ thông giúp Dung có thêm kỹ năng tìm kiếm tài liệu, làm việc nhóm và thuyết trình. Ở đại học, nữ sinh hiện đảm nhiệm vai trò bí thư lớp, tích cực tham gia các hoạt động đoàn thể, ngoại khóa để tiếp tục rèn luyện bản thân."
+    },
+    {
+     "t": "p",
+     "text": "Trong 5 năm tới, nữ sinh đặt mục tiêu học tốt chuyên ngành, có công việc ổn định và sử dụng những kiến thức, kỹ năng của mình để hỗ trợ quảng bá sản phẩm hoặc đồng hành cùng các bạn trẻ ở quê hương."
+    },
+    {
+     "t": "img",
+     "i": 3
+    }
+   ]
+  },
+  {
+   "id": "cde73728038b",
+   "order": 14,
+   "slug": "nong-dan-9x-xu-quang-che-xe-hut-dinh-bo-tien-va-duong",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Nông dân 9X xứ Quảng chế xe hút đinh, bỏ tiền vá đường",
+   "sapo": "Từ những lần xót xa nhìn người đi đường dắt bộ vì thủng lốp, anh Lương Văn Dang (xã Thăng Phú, TP Đà Nẵng) chế xe nam châm đi hút đinh, miệt mài vá ổ gà, ổ voi, dọn rác trên nhiều cung đường để giữ bình yên cho mọi người dân.",
+   "author": "THÚY HIỀN",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/nong-dan-9x-xu-quang-che-xe-hut-dinh-bo-tien-va-duong-100261201142439189.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 881,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/cde73728038b-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/cde73728038b-0.jpg",
+     "caption": "Hình ảnh chàng trai 9X bên chiếc xe hút đinh rong ruổi qua nhiều cung đường Đà Nẵng, lặng lẽ dọn dẹp đường phố - Ảnh: NVCC",
+     "w": 1280,
+     "h": 1092
+    },
+    {
+     "src": "img/2026-12-02/cde73728038b-1.jpg",
+     "caption": "Đinh và nhiều vật sắc nhọn được thu gom nhờ chiếc xe tự chế của anh Dang - Ảnh: THÚY HIỀN",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/cde73728038b-2.jpg",
+     "caption": "Chiếc xe tự chế hút đầy đinh, vật nhọn đã đồng hành cùng anh Dang trên những hành trình vì cộng đồng - Ảnh: THÚY HIỀN",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/cde73728038b-3.jpg",
+     "caption": "Một đoạn đường hư hỏng nặng được anh Dang tự nguyện vá sửa, hạn chế nguy cơ tai nạn - Ảnh: NVCC",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/cde73728038b-4.jpg",
+     "caption": "Anh Lương Văn Dang (đứng giữa) được Ủy ban Mặt trận Tổ quốc Việt Nam xã Thăng Phú biểu dương, khen thưởng vì những việc làm ý nghĩa - Ảnh: NVCC",
+     "w": 927,
+     "h": 644
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Những ngày cuối năm, trên nhiều tuyến quốc lộ và đường liên xã từ Thăng Phú ra các phố phường Đà Nẵng , người dân đã quen thuộc với hình ảnh chàng thanh niên 35 tuổi trên chiếc xe hút đinh tự chế rong ruổi không quản nắng mưa. Công việc thầm lặng của anh giúp hàng ngàn lượt xe tránh khỏi cảnh thủng lốp giữa đường."
+    },
+    {
+     "t": "h",
+     "text": "Miệt mài “hút đinh” trên những cung đường dài"
+    },
+    {
+     "t": "p",
+     "text": "Là một thanh niên thuần nông sinh ra từ vùng quê Bình Xá (xã Bình Quế, huyện Thăng Bình, tỉnh Quảng Nam cũ), anh Dang quanh năm gắn bó với đồng ruộng và nghề đúc trụ bê tông."
+    },
+    {
+     "t": "p",
+     "text": "Ý tưởng chế xe đi “hút đinh ” đến với chàng trai sinh năm 1991 từ chính những lần bản thân bị thủng lốp xe và chứng kiến nhiều người dân phải dắt bộ hàng cây số dưới trời nắng gắt hay mưa gió vì cán phải vật sắc nhọn."
+    },
+    {
+     "t": "p",
+     "text": "Tận dụng những ngày nông nhàn, anh Dang tự mua vật liệu, nghiên cứu lắp đặt thanh nam châm cách mặt đường khoảng 2 - 3cm phía sau xe máy để vừa chạy xe vừa hút đinh."
+    },
+    {
+     "t": "p",
+     "text": "Chỉ sau hơn 20 ngày triển khai, chiếc xe tự chế của anh đã thu gom được lượng lớn đinh, ốc vít, mảnh kim loại sắc nhọn rơi vãi trên các tuyến đường ở Thăng Bình, Tam Kỳ, Phú Ninh, Núi Thành, Hòa Vang, Hòa Xuân, Hòa Khánh..."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Không có khung giờ cố định, hễ xong việc đồng áng hoặc nhận được tin báo từ người dân qua mạng xã hội về đoạn đường nào nhiều vật sắc nhọn, anh lại nổ máy lên đường. Có những hôm chàng trai xứ Quảng ấy rong ruổi từ sáng sớm đến 17 - 18h mới về tới nhà, thậm chí đi xa 2 - 3 ngày liên tục."
+    },
+    {
+     "t": "p",
+     "text": "Chia sẻ về những chuyến đi hút đinh của mình, anh Dang bộc bạch: “Qua thực tế nhiều ngày đi hút đinh, mình thấy đinh và vật sắc nhọn trên đường đa phần là do bà con, thợ công trình vô tình làm rơi rớt, chứ không ai cố tình rải. Mình quay video đăng lên Facebook cũng chỉ mong mọi người thấy vậy mà cẩn thận hơn khi chở vật liệu, đừng để rơi rớt ra đường gây thủng xe, tai nạn cho người khác”."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "h",
+     "text": "Từ vá ổ gà đến xóa “điểm đen” rác thải"
+    },
+    {
+     "t": "p",
+     "text": "Trước khi nổi tiếng với chiếc xe hút đinh, suốt gần 4 tháng qua, anh Lương Văn Dang đã được bà con địa phương biết đến qua hàng loạt việc làm vì cộng đồng. Từng bị té ngã do sập ổ gà ngập nước vào mùa mưa, anh quyết định tự bỏ tiền túi mua vật liệu đi vá lại những đoạn đường hư hỏng, sụt lún quanh xã. Mỗi khi làm việc, anh đều cẩn thận đặt biển cảnh báo từ xa để người đi đường chú ý an toàn."
+    },
+    {
+     "t": "p",
+     "text": "Thấy việc làm của anh thiết thực, nhiều nhà hảo tâm và người dân đã chủ động hỗ trợ thêm tiền xăng xe, nguyên vật liệu dù anh chưa bao giờ lên tiếng kêu gọi."
+    },
+    {
+     "t": "p",
+     "text": "Nhờ nguồn lực tiếp sức này, chàng trai Bình Xá đã mở rộng việc vá đường thôn xóm sang các tuyến lớn hơn, đồng thời chủ động phát quang bụi rậm che khuất tầm nhìn tại các ngã ba, ngã tư, khu vực gần trường học để các em học sinh đi lại thuận tiện, tránh tai nạn."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Bên cạnh đó, nhận thấy tại khu vực cầu Bình Quế và giáp ranh các thôn xuất hiện nhiều “ điểm đen ” rác thải tự phát gây ô nhiễm, anh Dang đã âm thầm thu gom, dọn sạch sẽ rồi xin chính quyền địa phương cắm biển cấm đổ rác. Từ sự kiên trì của anh, chính quyền xã Thăng Phú đã lắp đặt thêm hệ thống camera giám sát, giúp tình trạng vứt rác bừa bãi tại khu vực này gần như chấm dứt."
+    },
+    {
+     "t": "p",
+     "text": "Nhận xét về những đóng góp ý nghĩa này, ông Nguyễn Văn Ba, Bí thư Chi bộ thôn Bình Xá, chia sẻ: “Tất cả đều xuất phát từ cái tâm, anh Dang tự nguyện bỏ công sức đi hút đinh, vá đường, phát quang bụi rậm và dọn sạch các điểm đen rác thải. Hành động thiết thực của anh không chỉ cải thiện cảnh quan môi trường ở thôn Bình Xá mà còn giúp nâng cao ý thức cộng đồng, rất đáng để biểu dương và lan tỏa”."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Ông Đặng Tấn Dục, Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam xã Thăng Phú, cho biết: “Anh Lương Văn Dang là một thanh niên có tinh thần trách nhiệm, luôn tự giác làm những việc có ích cho cộng đồng. Những việc làm của anh đã góp phần xóa các điểm đen về rác thải, bảo đảm an toàn giao thông và lan tỏa ý thức giữ gìn môi trường trong khu dân cư."
+    },
+    {
+     "t": "p",
+     "text": "Dịp Ngày hội Đại đoàn kết toàn dân tộc 18-11 vừa qua, Mặt trận xã đã biểu dương, khen thưởng anh và mong muốn tinh thần này tiếp tục được nhân rộng”."
+    }
+   ]
+  },
+  {
+   "id": "4f39472632fa",
+   "order": 15,
+   "slug": "co-gai-muong-khoi-nghiep-tu-dac-san-que-huong-tao-viec-lam-c",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Cô gái Mường khởi nghiệp từ đặc sản quê hương, tạo việc làm cho hơn 100 người",
+   "sapo": "Quyết định khởi nghiệp với món ăn truyền thống của quê hương, Nguyễn Thị Thu Hoa (dân tộc Mường) có thu nhập và tạo công ăn việc làm cho hơn 100 lao động.",
+   "author": "Thanh Hùng",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/co-gai-muong-khoi-nghiep-tu-dac-san-que-huong-tao-viec-lam-cho-hon-100-nguoi-2580613.html",
+   "published": "2026-12-01T22:30:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1020,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/4f39472632fa-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 681
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-0.jpg",
+     "caption": "Nguyễn Thị Thu Hoa từng được vinh danh tại Lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số xuất sắc, tiêu biểu năm 2023. Ảnh: NVCC",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-1.jpg",
+     "caption": "Cô gái Mường tạo công ăn việc làm cho hơn 100 lao động, trong đó có 40% là bà con người dân tộc thiểu số. Ảnh: NVCC",
+     "w": 1280,
+     "h": 852
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-2.jpg",
+     "caption": "\"Hoa thịt chua\" bên các sản phẩm của công ty mình sản xuất, phân phối tới gần 10.000 điểm bán khắp các tỉnh, thành. Ảnh: NVCC",
+     "w": 1280,
+     "h": 1538
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-3.jpg",
+     "caption": "Cô gái Mường thành công từ đặc sản vùng miền, quê hương. Ảnh: NVCC",
+     "w": 1280,
+     "h": 1280
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-4.jpg",
+     "caption": "Chàng trai Hrê khởi nghiệp từ sản phẩm quê hương, thu nhập 40 triệu đồng/tháng",
+     "w": 804,
+     "h": 536
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-5.jpg",
+     "caption": "Nam sinh người Tày giành giải Nhì quốc gia môn Tiếng Anh, đỗ ĐH Ngoại thương",
+     "w": 1008,
+     "h": 683
+    },
+    {
+     "src": "img/2026-12-02/4f39472632fa-6.jpg",
+     "caption": "Nữ sinh người Thái đạt 29,5 điểm thi đại học và khát vọng 'thắp sáng' bản làng",
+     "w": 1280,
+     "h": 871
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Từng được vinh danh tại Lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số tiêu biểu, xuất sắc qua các năm, nhiều người trẻ đang tiếp tục hành trình cống hiến cho quê hương bằng tri thức, bản lĩnh và tình yêu bản sắc dân tộc. Không chỉ khởi nghiệp, phát triển kinh tế, họ còn góp phần gìn giữ văn hóa, tạo sinh kế, mở ra cơ hội cho cộng đồng. VietNamNet giới thiệu tuyến bài “Khởi nguồn từ bản sắc, lan tỏa giá trị cộng đồng\", chia sẻ những câu chuyện đẹp về khát vọng vươn lên và trách nhiệm với quê hương."
+    },
+    {
+     "t": "h",
+     "text": "Khởi nghiệp từ món ăn của quê hương"
+    },
+    {
+     "t": "p",
+     "text": "Cách đây 16 năm, sau khi tốt nghiệp THPT, Nguyễn Thị Thu Hoa (sinh năm 1992, quê Phú Thọ) bắt đầu làm thịt chua với mong muốn có thu nhập trang trải cuộc sống."
+    },
+    {
+     "t": "p",
+     "text": "“Tôi thấy người Mường ở Thanh Sơn (Phú Thọ) có món thịt chua khá hấp dẫn nhưng chưa nhiều người biết đến. Lúc đó, tôi cũng chỉ nghĩ đơn giản là làm để mưu sinh như mọi nhà”, Hoa chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Thịt chua là món ăn truyền thống lâu đời của người Mường. Trước đây, món ăn này chủ yếu được sản xuất nhỏ lẻ, chưa có công thức chuẩn mà phần lớn dựa vào kinh nghiệm và cách ước lượng của người làm."
+    },
+    {
+     "t": "p",
+     "text": "Khi Hoa bắt đầu khởi nghiệp , trên địa bàn đã có nhiều hộ sản xuất và bán thịt chua. Có hộ tiêu thụ tới 200 kg thịt, tương đương 800-1000 hộp mỗi ngày. Hoa mong muốn có thể phát triển quy mô tương tự. Tuy nhiên, thời gian đầu, cô chỉ làm thủ công, bán lẻ 20-30 hộp/ngày."
+    },
+    {
+     "t": "p",
+     "text": "Khi mới 18 tuổi, Hoa dành gần một năm tìm tòi, thử nghiệm để hoàn thiện công thức sản xuất hàng loạt mà vẫn giữ được hương vị đặc trưng. Với số vốn ít ỏi, mỗi lần cô chỉ mua 1-2 kg thịt để thử nghiệm, liên tục điều chỉnh tỷ lệ nguyên liệu, thời gian và nhiệt độ ủ. Có những mẻ tưởng chừng thành công nhưng cuối cùng vẫn bị hỏng, buộc cô phải bắt đầu lại."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Tìm ra công thức đã khó, đưa sản phẩm ra thị trường còn khó hơn bởi thịt chua vẫn là món ăn xa lạ với nhiều người. Thời gian đầu, Hoa phải dành nhiều thời gian giải thích về sản phẩm. “Khó nhất là làm sao để khách hàng tin tưởng vào độ an toàn và nhớ đến thương hiệu của mình”, cô kể."
+    },
+    {
+     "t": "p",
+     "text": "Để mở rộng thị trường, Hoa nhận thấy nếu chỉ bán hàng một mình, quy mô kinh doanh sẽ khó phát triển. Vì vậy, cô chuyển hướng sang xây dựng mạng lưới phân phối, thu hút thêm nhà phân phối và thương lái bằng mức chiết khấu 20-30% doanh thu."
+    },
+    {
+     "t": "p",
+     "text": "“Khi đó, tôi nghĩ nếu chỉ bán một mình, dù có giỏi đến mấy, mỗi ngày cũng chỉ bán được 200-400 hộp. Vì vậy, tôi thay đổi cách bán hàng, mời thêm nhiều nhà phân phối, thương lái cùng tham gia. Tôi đưa ra mức chiết khấu 20-30% doanh thu để khuyến khích họ”, cô cho biết."
+    },
+    {
+     "t": "p",
+     "text": "Cô cũng sớm chú trọng xây dựng hình ảnh sản phẩm. Hoa là người đầu tiên trong “làng thịt chua” in tem màu dán lên hộp để tạo sự bắt mắt. Cô còn đặt biển quảng cáo tại các điểm bán, đại lý và là một trong những người đầu tiên đưa thông tin về thịt chua lên mạng, giúp khách hàng dễ dàng tìm hiểu, tiếp cận sản phẩm."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Năm 2015, Công ty sản xuất và thương mại Trường Foods do Hoa làm giám đốc chính thức thành lập. Cùng với việc mở rộng quy mô sản xuất, Hoa đăng ký tem truy xuất nguồn gốc nhằm giúp người tiêu dùng có thể dễ dàng biết được nguồn gốc, xuất xứ, thành phần và thêm tin tưởng."
+    },
+    {
+     "t": "p",
+     "text": "Tính đến tháng 9/2023, Trường Foods bán ra thị trường khoảng 2,5 triệu sản phẩm."
+    },
+    {
+     "t": "p",
+     "text": "Cũng năm 2023, Hoa được vinh danh tại lễ tuyên dương học sinh, sinh viên, thanh niên dân tộc thiểu số xuất sắc, tiêu biểu."
+    },
+    {
+     "t": "h",
+     "text": "Có gần 10.000 điểm bán thịt chua trên cả nước, tạo việc làm cho hơn 100 lao động"
+    },
+    {
+     "t": "p",
+     "text": "Hoa cho biết, sau lễ tuyên dương, cô và doanh nghiệp có thêm động lực để tiếp tục phát triển. Doanh thu và lợi nhuận của công ty duy trì mức tăng trưởng 20-25% mỗi năm. “Tôi cũng cảm thấy trách nhiệm hơn. Sự tuyên dương không phải là điểm dừng mà là động lực để tôi tiếp tục phấn đấu, không chỉ vì bản thân mà còn vì bà con”, Hoa nói."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Hiện Trường Foods tạo việc làm ổn định cho hơn 100 lao động, trong đó khoảng 40% là người dân tộc thiểu số. Doanh nghiệp còn góp phần tạo đầu ra cho người dân địa phương thông qua hoạt động thu mua nguyên liệu và phát triển mạng lưới phân phối."
+    },
+    {
+     "t": "p",
+     "text": "Đến nay, sản phẩm của công ty có mặt tại gần 10.000 điểm bán trên cả nước, chiếm khoảng 50% thị phần thịt chua tại Phú Thọ."
+    },
+    {
+     "t": "p",
+     "text": "Từ câu chuyện của mình, Hoa cho rằng khởi nghiệp không nhất thiết phải bắt đầu bằng ý tưởng lớn hay nguồn vốn dồi dào. Công ty của cô khởi đầu chỉ với vài kg thịt. Điều quan trọng là dám bắt tay vào làm, kiên trì với mục tiêu và không ngại thất bại. “Đúng sẽ có kết quả, sai cũng có được những bài học cho hành trình tiếp theo”, chị nhắn nhủ các bạn trẻ."
+    },
+    {
+     "t": "p",
+     "text": "Ngoài thịt chua, công ty hiện phát triển thêm nhiều sản phẩm như nem chua, lạp xưởng, thịt lợn sấy... Thời gian tới, Hoa đặt mục tiêu mở rộng các dòng đặc sản địa phương, sản phẩm thuộc nhóm hàng tiêu dùng nhanh và bộ quà tặng đặc sản, qua đó tạo thêm việc làm, tăng thu nhập cho người dân."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "img",
+     "i": 7
+    }
+   ]
+  },
+  {
+   "id": "d39bd0dbfe25",
+   "order": 16,
+   "slug": "nu-phi-cong-trung-quoc-bay-vong-quanh-the-gioi-chinh-thuc-th",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Nữ phi công Trung Quốc bay vòng quanh thế giới, chính thức thành cơ trưởng",
+   "sapo": "(Dân trí) - Từng bỏ nghề quảng cáo ở tuổi 37 để theo đuổi giấc mơ bay, mới đây nữ phi công người Trung Quốc chính thức trở thành cơ trưởng tại hãng hàng",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/nu-phi-cong-trung-quoc-bay-vong-quanh-the-gioi-chinh-thuc-thanh-co-truong-20261201144401902.htm",
+   "published": "2026-12-01T08:56:15+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 898,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/d39bd0dbfe25-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/d39bd0dbfe25-0.jpg",
+     "caption": "Nữ phi công người Trung Quốc bắt đầu học bay từ năm 37 tuổi (Ảnh: News).",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/d39bd0dbfe25-1.jpg",
+     "caption": "Cô từng bay vòng quanh thế giới (Ảnh: News).",
+     "w": 638,
+     "h": 638
+    },
+    {
+     "src": "img/2026-12-02/d39bd0dbfe25-2.jpg",
+     "caption": "Với cô, được bay trên bầu trời là ước mơ thuở nhỏ (Ảnh: News).",
+     "w": 1133,
+     "h": 850
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Từng bỏ nghề quảng cáo ở tuổi 37 để theo đuổi giấc mơ bay, mới đây nữ phi công người Trung Quốc chính thức trở thành cơ trưởng tại hãng hàng không American Airlines của Mỹ."
+    },
+    {
+     "t": "p",
+     "text": "Cuối tháng 11 vừa qua, nữ phi công người Trung Quốc Vương Tranh chia sẻ niềm vui khi chính thức trở thành cơ trưởng tại hãng hàng không American Airlines của Mỹ."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Trong bài chia sẻ của mình, cô nhắc lại hành trình đặc biệt khi từng một mình lái máy bay một động cơ vòng quanh thế giới cách đây 10 năm, tới thời điểm hiện tại khi đảm nhận vị trí cơ trưởng của hãng bay lớn."
+    },
+    {
+     "t": "p",
+     "text": "Bỏ nghề quảng cáo ở tuổi 37, theo đuổi giấc mơ bay"
+    },
+    {
+     "t": "p",
+     "text": "Vương Tranh sinh ra tại thành phố Trùng Khánh, Trung Quốc. Khi mới hơn một tuổi, cô theo cha mẹ chuyển tới Cáp Nhĩ Tân, tỉnh Hắc Long Giang. Cha mẹ cô đều là giáo sư tại Đại học Công nghiệp Cáp Nhĩ Tân, ngôi trường có thế mạnh về lĩnh vực công nghiệp và hàng không vũ trụ."
+    },
+    {
+     "t": "p",
+     "text": "Lớn lên trong môi trường có nhiều nhà khoa học, kỹ sư, Vương Tranh sớm quan tâm đến bầu trời và từng mơ trở thành phi công, thậm chí là nhà du hành vũ trụ. Tuy nhiên, con đường học tập và công việc sau đó đưa cô rẽ sang một hướng khác."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Cô theo học tại Đại học Hạ Môn, sau đó làm việc trong ngành quảng cáo quốc tế. Trong khoảng 17 năm, Vương Tranh từng bước phát triển sự nghiệp, đảm nhận vị trí quản lý tại các công ty quảng cáo lớn."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2010, khi cùng gia đình chuyển tới Mỹ, cô bắt đầu suy nghĩ lại về tương lai. Cuộc trò chuyện tình cờ với một vị cơ trưởng đã khơi dậy ước mơ thời thơ ấu của Vương Tranh. Theo vị cơ trưởng, tại Mỹ, việc học lái máy bay dân dụng có những điều kiện tiếp cận thuận lợi hơn."
+    },
+    {
+     "t": "p",
+     "text": "Ở tuổi 37, Vương Tranh quyết định rời bỏ công việc quảng cáo và đăng ký chương trình đào tạo phi công tại Mỹ. Năm 2011, cô lấy bằng phi công tư nhân, sau đó tiếp tục học để đạt các chứng chỉ chuyên môn, trong đó có chứng chỉ phi công thương mại và huấn luyện bay."
+    },
+    {
+     "t": "p",
+     "text": "Theo Hiệp hội Chủ sở hữu và Phi công máy bay Mỹ (AOPA), trước chuyến bay vòng quanh thế giới năm 2016, Vương Tranh đã có khoảng 1.600 giờ bay. Cô từng đảm nhiệm vai trò huấn luyện viên trưởng tại một trường đào tạo phi công ở bang Florida."
+    },
+    {
+     "t": "p",
+     "text": "Một mình vượt Thái Bình Dương và Đại Tây Dương"
+    },
+    {
+     "t": "p",
+     "text": "Vào tháng 8/2016, từ bang Texas (Mỹ) trên chiếc máy bay một động cơ Cirrus SR22, Vương Tranh bắt đầu hành trình vòng quanh thế giới. Máy bay được tháo hết ghế hành khách để lắp thêm thùng nhiên liệu."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Cô bay qua Thái Bình Dương đến Hawaii, quần đảo Marshall, Micronesia, Guam và Philippines rồi hạ cánh xuống Hải Khẩu (Trung Quốc)."
+    },
+    {
+     "t": "p",
+     "text": "Theo AOPA, chặng bay dài nhất của cô có quãng đường gần 4.000km. Chặng bay kéo dài 13,8 tiếng liên tục trên không trung. Trước khi thực hiện chặng vượt Thái Bình Dương, Vương Tranh phải dừng tại California để lắp đặt hệ thống nhiên liệu và hoàn tất các thủ tục phê duyệt của Cục Hàng không Liên bang Mỹ (FAA)."
+    },
+    {
+     "t": "p",
+     "text": "Sau đó, hành trình tiếp tục bay qua Việt Nam, Lào, Thái Lan, Ấn Độ, Trung Đông, Địa Trung Hải, Bồ Đào Nha, quần đảo Azores và Canada."
+    },
+    {
+     "t": "p",
+     "text": "Tổng cộng, Vương Tranh đã bay khoảng 155 giờ. Tổng chiều dài quãng đường gần 38.500km. Nữ phi công bay qua hoặc hạ cánh tại 24 quốc gia. Theo các chuyên gia hàng không, hơn 60% hành trình của cô là bay trên biển, nên thử thách và rủi ro là rất lớn."
+    },
+    {
+     "t": "p",
+     "text": "Chia sẻ với truyền thông thời điểm đó, nữ phi công cho biết, cô từng bay đêm đi qua những cơn giông trên Địa Trung Hải, xuyên qua các khoảng trống giữa những vùng mây dông khi bay qua Ấn Độ và đối mặt với những đám mây tích mưa nhiệt đới trên Thái Bình Dương."
+    },
+    {
+     "t": "p",
+     "text": "Một lần hạ cánh tại Philippines, Vương Tranh gặp mưa dông. Các chuyến bay phải hủy hoặc thay đổi kế hoạch. Nữ phi công phải quan sát tình trạng mây, đánh giá hướng gió và lựa chọn phương án tiếp cận phù hợp."
+    },
+    {
+     "t": "p",
+     "text": "Cô cũng từng bị say nắng sau khi hạ cánh tại Thái Lan. Sau đó, cô quyết định dành thêm thời gian để cơ thể phục hồi, uống nhiều nước và nghỉ ngơi trước khi tiếp tục."
+    },
+    {
+     "t": "p",
+     "text": "Ngày 19/9, khi máy bay trở lại Dallas (Mỹ), Vương Tranh đã hoàn thành hành trình mà cô ấp ủ từ lâu. Cô lặng lẽ hôn chiếc máy bay sau khi hạ cánh như lời chia tay với người bạn đồng hành trong suốt chuyến đi."
+    },
+    {
+     "t": "p",
+     "text": "Theo đơn vị tổ chức chuyến bay, Vương Tranh là người phụ nữ thứ 9 trên thế giới một mình bay vòng quanh thế giới. Mới đây, việc được thăng chức cơ trưởng tại American Airlines đánh dấu bước tiến mới trong sự nghiệp của cô."
+    }
+   ]
+  },
+  {
+   "id": "834983d78ae8",
+   "order": 17,
+   "slug": "tu-nhan-vien-ban-giay-den-hlv-cua-hien-tuong-serie-a",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Từ nhân viên bán giày đến HLV của hiện tượng Serie A",
+   "sapo": "Italy Massimiliano Alvini - HLV đang gây chú ý khi đưa tân binh Frosinone lên thứ sáu Serie A bằng lối đá tấn công - từng lên lịch đi bán giày để tranh thủ xem Antonio Conte hay Maurizio Sarri huấn luyện.",
+   "author": "Hồng Duy",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/tu-nhan-vien-ban-giay-den-hlv-cua-hien-tuong-serie-a-5150898.html",
+   "published": "2026-12-01T08:23:15+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1420,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/834983d78ae8-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-02/834983d78ae8-0.jpg",
+     "caption": "HLV Massimiliano Alvini với vệt đỏ trên má hưởng ứng chiến dịch thường niên chống bạo lực và ngược đãi phụ nữ, trong trận Frosinone gặp Milan ở Serie A trên sân San Siro, Italy, ngày 22/11/2026. Ảnh: Reuters",
+     "w": 1020,
+     "h": 705
+    },
+    {
+     "src": "img/2026-12-02/834983d78ae8-1.jpg",
+     "caption": "Các cầu thủ Frosinone ăn mừng sau trận thắng Como ở Serie A, trên sân Benito Stirpe, Italy, ngày 20/9/2026. Ảnh: Reuters",
+     "w": 1020,
+     "h": 658
+    },
+    {
+     "src": "img/2026-12-02/834983d78ae8-2.jpg",
+     "caption": "HLV Massimiliano Alvini bắt tay đồng nghiệp Cesc Fabregas trước trận Frosinone thắng Como 2-0 ở Serie A trên sân Benito Stirpe, Italy, ngày 20/9/2026. Ảnh: Reuters",
+     "w": 1020,
+     "h": 697
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Italy Massimiliano Alvini - HLV đang gây chú ý khi đưa tân binh Frosinone lên thứ sáu Serie A bằng lối đá tấn công - từng lên lịch đi bán giày để tranh thủ xem Antonio Conte hay Maurizio Sarri huấn luyện."
+    },
+    {
+     "t": "p",
+     "text": "Những buổi tập ở Signa bắt đầu lúc 20h30, trên khoảnh sân chừng 40 x 30 m. Cả sân chỉ có một ngọn đèn, khi sáng khi tắt. Có hôm, đội bóng nghiệp dư ở Tuscany phải dùng đèn pha ôtô đỗ cạnh sân để tập. Massimiliano Alvini từng chơi cho Signa. Khi chuyển sang cầm quân ở đây, ông vẫn nhận khoảng 335 USD mỗi tháng theo tỷ giá thời đó, bằng mức lương thời cầu thủ."
+    },
+    {
+     "t": "p",
+     "text": "Công việc chính của Alvini khi ấy là bán đế giày cho doanh nghiệp gia đình. Ông đi khắp Tuscany và thường tính đường gặp khách sao cho có thể ghé xem những HLV giỏi nhất vùng làm việc. Đó là Maurizio Sarri và Daniele Baldini ở Empoli, Antonio Conte ở Arezzo, Gian Piero Ventura ở Pisa hay Marco Giampaolo ở Siena."
+    },
+    {
+     "t": "p",
+     "text": "\"Họ đều là những bậc thầy\", Alvini kể với La Repubblica . Sau này, khi học lấy bằng UEFA Pro ở Coverciano, ông chọn đề tài về cách chuẩn bị cho một trận đấu gặp Napoli của Sarri."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Người để lại dấu ấn sâu nhất với Alvini là Corrado Orrico. Năm 1991, ông từng dừng lại xem Orrico cho cầu thủ Lucchese tập trong một khu vực quây kín. Hơn ba thập niên sau, Alvini vẫn dùng một phiên bản của bài tập ấy ở Frosinone, với những rào chắn thấp."
+    },
+    {
+     "t": "p",
+     "text": "Ở Tuttocuoio, Alvini có khi giảng chiến thuật lúc cầu thủ đang tắm. Một học trò cũ kể với La Gazzetta dello Sport rằng sau buổi tập sáng thứ Bảy, ông vào phòng thay đồ, lấy những chai dầu gội và sữa tắm để minh họa cách đối phương sẽ chơi hôm sau. Theo Andrea Bagnoli, người đại diện theo sát Alvini từ năm 2010, có thứ Năm ông lái xe hai, ba tiếng chỉ để xem trước mặt sân mà đội sẽ thi đấu vào Chủ nhật. Ông còn hẹn cầu thủ có mặt lúc 14h29, vì cho rằng giờ hẹn lẻ dễ nhớ hơn 14h30."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2010, Tuttocuoio của Alvini đoạt ba danh hiệu cấp nghiệp dư, gồm chức vô địch Eccellenza, Cup Tuscany và Cup Italy nghiệp dư. Trong bảy mùa ở CLB, ông đưa đội từ giải Promozione của vùng lên Serie C. Đến năm 2013, Alvini mới thôi bán đế giày để làm HLV toàn thời gian."
+    },
+    {
+     "t": "p",
+     "text": "Lần đầu lên Serie A, Alvini chỉ trụ được 18 trận. Ông nhận lời dẫn dắt Cremonese năm 2022 rồi bị sa thải khi chưa thắng trận nào. Điều khiến ông tiếc nhất là đã quá thận trọng. \"Nhìn lại, tôi nghĩ mình chưa đủ can đảm để theo đuổi ý tưởng của mình\", Alvini nói. \"Người ta hay nói đến may mắn, nhưng tôi không tin có chuyện đó\". Mùa 2024-2025, Cosenza sa thải ông vào cuối tháng 2, mời trở lại vào cuối tháng 3, rồi vẫn xuống Serie C."
+    },
+    {
+     "t": "p",
+     "text": "Hè 2025, Frosinone bổ nhiệm Alvini và Giám đốc thể thao Renzo Castagnini cùng ngày. Alvini tiếp quản đội hình trẻ nhất Serie B, với tuổi trung bình 23,4. Xuất phát từ sơ đồ 4-3-3 có thể chuyển thành 4-2-3-1, Frosinone dâng cao áp sát, tìm cách đoạt bóng trên phần sân đối phương và đưa nhiều cầu thủ vào vòng cấm. Đến vòng cuối gặp Mantova, họ chỉ cần hòa để thăng hạng, nhưng đội thắng 5-0."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Lần thứ hai ở Serie A. Sau một phần ba mùa giải, sự chú ý của Serie A dồn về Rome. Cả hai đội bóng thủ đô đều bất bại. Lazio của Gennaro Gattuso thắng Torino 2-1 để giữ đỉnh bảng, còn Roma hạ Monza 4-0, duy trì cách biệt hai điểm. Đó là cảnh hiếm thấy ở giải đấu lâu nay do các CLB thành Milan và Turin thống trị. Lazio và Roma mới có tổng cộng năm chức vô địch Italy, ít hơn số danh hiệu mà mỗi thành phố Genoa, Bologna hay Vercelli từng giành được."
+    },
+    {
+     "t": "p",
+     "text": "Cách Rome khoảng 80 km về phía nam, một đội bóng khác của vùng Lazio cũng đang gây bất ngờ. Frosinone lên thứ sáu sau khi thắng Parma 3-0, với 23 điểm qua 13 vòng. Trong lần thứ hai cầm quân ở Serie A, Alvini giữ nhịp độ cao, áp sát quyết liệt và chuyển trạng thái nhanh như ở Serie B. Frosinone đã hòa 4-4, thắng 4-2, thắng 5-1 và cũng có lần thua 1-5. Chỉ Lazio, Roma và Inter ghi nhiều bàn hơn họ."
+    },
+    {
+     "t": "p",
+     "text": "Alvini có điều kiện duy trì lối chơi nhờ bộ khung được giữ lại sau khi thăng hạng. Tháng 7, nhóm đầu tư có trụ sở tại Mỹ Clara Vista tiếp quản CLB. Chủ cũ Maurizio Stirpe giữ 20% cổ phần và tiếp tục làm chủ tịch ít nhất hai năm. Clara Vista cũng sở hữu cổ phần ở Ipswich và cho biết đang thẩm định khả năng mua cổ phần chi phối tại một CLB lâu đời của Tây Ban Nha. Với Frosinone, nguồn vốn mới giúp Castagnini bổ sung đội hình mà không phải bán trụ cột. Trong số những người ở lại có Fares Ghedjemis, cầu thủ chạy cánh người Algeria đã có bốn kiến tạo mùa này và được các CLB dự cúp châu Âu để mắt."
+    },
+    {
+     "t": "p",
+     "text": "Frosinone hai lần phá kỷ lục chuyển nhượng CLB trong hè. Họ trả khoảng 9,2 triệu USD chưa kể phụ phí để mua tiền vệ tấn công người Áo Romano Schmid từ Werder Bremen, rồi chi 11,6 triệu USD cùng các khoản bổ sung để lấy tiền đạo Slovakia Tomas Bobcek từ Lechia Gdansk. Tổng phí cố định của hai thương vụ vẫn chưa bằng một nửa phí chuyển nhượng Randal Kolo Muani."
+    },
+    {
+     "t": "p",
+     "text": "Bobcek là vua phá lưới giải vô địch Ba Lan mùa trước, nhưng phải mổ nội soi đầu gối trong hè. Trong lúc anh hồi phục, Alvini dựa vào Antonio Raimondo, tiền đạo 22 tuổi được Bologna cho mượn mùa thứ hai liên tiếp. Sau khi ghi 11 bàn ở Serie B mùa trước, Raimondo ghi tám bàn trong 10 trận đầu mùa này. HLV Roberto Mancini được cho là đã cân nhắc gọi anh lên tuyển Italy, trước khi tiền đạo này chấn thương mắt cá trái ở trận gặp Torino đầu tháng 11."
+    },
+    {
+     "t": "p",
+     "text": "Frosinone thua hai trận kế tiếp trước Cagliari và Milan. Đến trận gặp Parma ngày 28/11, Raimondo trở lại danh sách thi đấu nhưng ngồi dự bị. Alvini lần đầu xếp Bobcek đá chính ở Serie A, khi tiền đạo Slovakia mới có 65 phút thi đấu tại giải."
+    },
+    {
+     "t": "p",
+     "text": "Bobcek đá bồi mở tỷ số ở phút 54. Bảy phút sau, Schmid bấm bóng qua hành lang phải cho Patrizio Masini, rồi tiền vệ này chạm bóng ngay để Bobcek tung người vô-lê. Tiền đạo Slovakia hoàn tất hat-trick ở phút 78, khi đánh bại thủ môn trong pha đối mặt. Hơn 13.000 khán giả trên sân Benito Stirpe ăn mừng chiến thắng 3-0. Còn Alvini nhắc đến những người đã kiên nhẫn giúp Bobcek hồi phục và chuẩn bị cho anh ra sân đúng lúc."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Một cầu thủ khác chơi hay dưới tay Alvini là Giacomo Calo. Ở tuổi 29, Calo mới lần đầu thi đấu tại Serie A sau nhiều năm qua các CLB hạng dưới. Anh đã ghi năm bàn từ tuyến giữa và chơi nổi bật trong trận thắng Como của Cesc Fabregas với tỷ số 2-0. Phong độ ấy khiến một số tờ báo Italy đặt câu hỏi khi Mancini không triệu tập anh trong tháng 11."
+    },
+    {
+     "t": "p",
+     "text": "Đây là lần thứ tư Frosinone lên Serie A trong 11 năm. Cả ba lần trước, họ đều xuống hạng ngay sau một mùa. Sau trận thắng Parma, Alvini nói ông vui khi thấy đội đứng thứ sáu, nhưng vẫn nhìn vào những đội xếp sau để tính số điểm còn thiếu cho mục tiêu trụ hạng."
+    },
+    {
+     "t": "p",
+     "text": "\"Ở Serie A, bạn có thể dễ dàng thua ba hoặc bốn trận liên tiếp\", Alvini nói. \"Trước hết, bạn phải xác định rõ mình muốn đạt điều gì trong mùa giải. Sau đó, điều quan trọng là chơi bóng, khơi dậy ham muốn thi đấu và giúp cầu thủ tin vào giá trị của mình\"."
+    },
+    {
+     "t": "p",
+     "text": "Hồng Duy (theo The Guardian )"
+    }
+   ]
+  },
+  {
+   "id": "8b96339f5d2e",
+   "order": 18,
+   "slug": "rung-cay-la-do-quang-tri-dep-nhu-troi-au-khach-ha-noi-voi-ba",
+   "section": "cuoi-tuan-di-dau",
+   "section_name": "Cuối tuần đi đâu",
+   "emoji": "🎡",
+   "title": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in",
+   "sapo": "(Dân trí) - Những vạt rừng phong hương nhuộm sắc vàng, đỏ, soi bóng xuống mặt hồ trong xanh ở Quảng Trị khiến nhiều du khách ví von đẹp như mùa thu châu Âu.",
+   "author": "Linh Trang",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/rung-cay-la-do-quang-tri-dep-nhu-troi-au-khach-ha-noi-voi-bay-vao-check-in-20261130210129063.htm",
+   "published": "2026-12-01T04:13:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 864,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-0.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 1",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-1.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 2",
+     "w": 948,
+     "h": 1280
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-2.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 3",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-3.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 4",
+     "w": 1152,
+     "h": 2048
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-4.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 5",
+     "w": 1152,
+     "h": 2048
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-5.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 6",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-6.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 7",
+     "w": 1280,
+     "h": 1920
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-7.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 8",
+     "w": 946,
+     "h": 1280
+    },
+    {
+     "src": "img/2026-12-02/8b96339f5d2e-8.jpg",
+     "caption": "Rừng cây lá đỏ Quảng Trị đẹp như trời Âu, khách Hà Nội vội bay vào check-in - 9",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Cuối tuần qua, chị Nguyễn Hồng Thu Trang (Hà Nội) cùng bạn bay vào Quảng Trị để \"săn\" mùa lá vàng, lá ở rừng phong hương thuộc xã Hướng Phùng."
+    },
+    {
+     "t": "p",
+     "text": "Từ lâu, nữ du khách đã ấn tượng với hình ảnh những cánh rừng chuyển màu giữa núi non trùng điệp của vùng đất phía Tây Quảng Trị nhưng chưa có dịp ghé thăm. Hay tin năm nay sắc lá rực rỡ, thời tiết thuận lợi nên ngay khi thu xếp được công việc, chị đặt vé máy bay vào Quảng Trị. Từ sân bay, nữ du khách di chuyển thêm hơn 2 tiếng bằng ô tô để tới rừng phong hương."
+    },
+    {
+     "t": "p",
+     "text": "Đến nơi, chị Trang bất ngờ trước vẻ đẹp của những vạt rừng nhuộm sắc vàng, đỏ, soi bóng xuống mặt hồ thủy điện Rào Quán trong xanh. Cảnh sắc thiên nhiên nơi đây còn đẹp hơn những gì chị thấy qua ảnh."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Vốn yêu thích cảnh sắc mùa thu, chị Trang từng có những chuyến đi xa, ngắm mùa lá vàng, lá đỏ ở Bắc Kinh, Thượng Hải, Tây Tứ Xuyên (Trung Quốc) và thung lũng Hunza (Pakistan)."
+    },
+    {
+     "t": "p",
+     "text": "Dù không có quy mô rộng lớn như những cánh rừng lá đỏ từng ghé thăm ở nước ngoài, rừng phong hương ở Quảng Trị hấp dẫn chị Trang bởi cảnh quan hoang sơ, còn ít dấu ấn của các công trình, dịch vụ du lịch."
+    },
+    {
+     "t": "p",
+     "text": "\"Nhắc đến Quảng Trị, nhiều người thường nghĩ tới những địa danh lịch sử, dấu tích chiến tranh. Chuyến đi lần này, tôi muốn khám phá một Quảng Trị ở góc nhìn khác, với những cánh rừng phong hương rực rỡ sắc màu, những đồi cà phê xanh mướt, những cung đường quanh co ẩn hiện trong sương và vẻ đẹp hoang sơ của đại ngàn Trường Sơn\", chị Trang chia sẻ."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Từ giữa tháng 11, rừng phong hương ở xã Hướng Phùng bắt đầu bước vào mùa thay lá. Theo chị Lành Lành, một người làm du lịch tại địa phương, nhờ điều kiện thời tiết thuận lợi, phong hương năm nay chuyển màu sớm và giữ được sắc lá lâu hơn những năm trước."
+    },
+    {
+     "t": "p",
+     "text": "Chị Lành dự đoán thời điểm đẹp nhất để chiêm ngưỡng rừng phong hương năm nay kéo dài từ đầu đến cuối tháng 12. Đây cũng là khoảng thời gian thuận lợi để du khách tham gia các hoạt động trải nghiệm ngoài trời."
+    },
+    {
+     "t": "p",
+     "text": "Cây phong hương còn được biết đến với tên gọi sau sau hay bạch giao hương. Loài cây này có thân cao, thẳng, lớp vỏ màu trắng đục xen những vệt loang màu ghi. Khi lá dần rụng, những thân cây hiện rõ giữa núi rừng, gợi liên tưởng đến các cánh rừng bạch dương ở phương Tây (Ảnh: Hà Lê)."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Từng nhiều lần ghé thăm rừng phong hương, nhiếp ảnh gia Hà Lê (Quảng Trị) đặc biệt ấn tượng với sự biến đổi của cảnh quan nơi đây vào những tháng cuối năm."
+    },
+    {
+     "t": "p",
+     "text": "Theo anh Hà, bình minh và hoàng hôn là hai thời điểm lý tưởng để chụp ảnh. Ánh nắng dịu nhẹ xuyên qua những tán cây, làm nổi bật sắc lá vàng, đỏ, trong khi mặt hồ phản chiếu khung cảnh núi rừng, tạo nên những góc máy đầy chất thơ (Ảnh: Hà Lê)."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "p",
+     "text": "Theo chia sẻ của chị Lành, so với những năm trước, lượng khách tìm hiểu thông tin và đổ đến rừng phong hương năm nay tăng rõ rệt. Chị Lành khuyên những du khách có thể chủ động sắp xếp lịch trình nên lựa chọn đi vào ngày trong tuần để có trải nghiệm thong thả, thoải mái hơn."
+    },
+    {
+     "t": "p",
+     "text": "Ngoài ngắm cảnh, chụp ảnh ven rừng, du khách có thể tổ chức các buổi dã ngoại, cắm trại qua đêm."
+    },
+    {
+     "t": "p",
+     "text": "Du khách nên theo dõi dự báo thời tiết, lựa chọn những ngày khô ráo, có nắng nhẹ để thuận tiện cho các hoạt động ngoài trời."
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "p",
+     "text": "Hiện nay, một số đơn vị du lịch địa phương xây dựng các chương trình khám phá rừng phong hương kéo dài từ 1 đến 3 ngày, kết hợp tham quan nhiều điểm đến ở Hướng Phùng và Khe Sanh."
+    },
+    {
+     "t": "p",
+     "text": "Với hành trình 2 ngày 1 đêm, du khách có thể trải nghiệm du lịch nông nghiệp tại các đồi cà phê Khe Sanh, khám phá rừng phong hương, cắm trại, săn mây tại khu vực có những trụ điện gió, thưởng thức ẩm thực của đồng bào Vân Kiều và tìm hiểu các địa danh lịch sử trên tuyến đường Hồ Chí Minh. Chi phí tour trong ngày từ 650.000 đồng/người, tour 2 ngày 1 đêm từ 1,35 triệu đồng/người."
+    },
+    {
+     "t": "p",
+     "text": "Công xã Hướng Phùng thông tin, việc chở khách bằng thuyền tại lòng hồ tiềm ẩn nguy cơ mất an toàn nếu phương tiện và chèo thuyền không đáp ứng các điều kiện theo quy định. Để bảo đảm an toàn tính mạng, tài sản của người dân và du khách, công an xã khuyến cáo các tổ chức, cá nhân chấp hành nghiêm quy định pháp luật khi tổ chức hoạt động tham quan, du lịch tại khu vực này."
+    }
+   ]
+  },
+  {
+   "id": "3da93c775595",
+   "order": 19,
+   "slug": "chuyen-chua-biet-ve-dia-dao-bi-mat-o-ha-noi-duoi-ngoi-chua-g",
+   "section": "cuoi-tuan-di-dau",
+   "section_name": "Cuối tuần đi đâu",
+   "emoji": "🎡",
+   "title": "Chuyện chưa biết về địa đạo bí mật ở Hà Nội dưới ngôi chùa gần 700 năm tuổi",
+   "sapo": "(Dân trí) - Một đoạn địa đạo từng được người dân xã Tam Hưng (Hà Nội) dùng trong những năm kháng chiến vẫn được giữ gìn và đang thu hút khách tham quan.",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/chuyen-chua-biet-ve-dia-dao-bi-mat-o-ha-noi-duoi-ngoi-chua-gan-700-nam-tuoi-20261201094217124.htm",
+   "published": "2026-12-01T02:53:09+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 985,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/3da93c775595-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/3da93c775595-0.jpg",
+     "caption": "Vợ chồng chị Cúc cùng đại gia đình từ Pháp sang (Ảnh: Nhân vật cung cấp).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/3da93c775595-1.jpg",
+     "caption": "Các hiện vật được sưu tầm, trưng bày dưới lòng địa đạo (Ảnh: Trần Thành Công).",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/3da93c775595-2.jpg",
+     "caption": "Lối đi trong địa đạo đã được xây dựng chắc chắn để phục vụ khách tham quan (Ảnh: Trần Thành Công).",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/3da93c775595-3.jpg",
+     "caption": "Bí thư Chi bộ thôn Song Khê giới thiệu về địa đạo (Ảnh: Trần Thành Công).",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "src": "img/2026-12-02/3da93c775595-4.jpg",
+     "caption": "Chùa Bối Khê đến nay gần 700 năm tuổi (Ảnh: Trần Thành Công).",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Một đoạn địa đạo từng được người dân xã Tam Hưng (Hà Nội) dùng trong những năm kháng chiến vẫn được giữ gìn và đang thu hút khách tham quan."
+    },
+    {
+     "t": "p",
+     "text": "Địa đạo nằm dưới ngôi chùa cổ kính"
+    },
+    {
+     "t": "p",
+     "text": "Chiều cuối tuần, chị Nguyễn Thị Cúc cùng chồng và 9 người thân từ Pháp trở về thăm quê hương ở xã Tam Hưng. Chuyến đi là cơ hội để chị giới thiệu với gia đình chồng về mảnh đất giàu truyền thống văn hoá, trước khi lễ cưới diễn ra vào ngày 4/12 tại Hà Nội."
+    },
+    {
+     "t": "p",
+     "text": "Trong hành trình tham quan chùa Bối Khê, đoàn khách Pháp được trải nghiệm hệ thống địa đạo từng được người dân sử dụng trong những năm tháng kháng chiến."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Men theo những lối đi nhỏ hẹp dưới lòng đất, chồng chị Cúc không giấu được sự xúc động. Không gian của đường hầm giúp anh hình dung được những gian khổ mà người dân Việt Nam từng trải qua."
+    },
+    {
+     "t": "p",
+     "text": "Chị Cúc hiện là giáo viên tiếng Pháp của Trường Đại học Giao thông Vận tải Hà Nội. Chuyện tình của hai người bắt đầu từ cuộc gặp gỡ tại một lễ hội văn hóa Việt Nam được tổ chức ở Pháp. Sau 3 năm tìm hiểu, cặp đôi quyết định kết hôn."
+    },
+    {
+     "t": "p",
+     "text": "\"Tôi muốn dành thời gian giới thiệu với mọi người về ngôi làng gắn bó với tuổi thơ mình, giúp gia đình chồng hiểu thêm về lịch sử, văn hóa và con người nơi đây\", cô dâu nói."
+    },
+    {
+     "t": "p",
+     "text": "Không gian cổ kính của chùa Bối Khê đã được giới thiệu từ lâu. Tuy nhiên, ít ai biết phía sau di tích này có một đoạn địa đạo dài khoảng 70m còn tồn tại đến ngày nay."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Trao đổi với phóng viên Dân trí , đồng chí Nguyễn Văn Kiên, Bí thư Chi bộ thôn Song Khê, cho biết, hệ thống địa đạo tại xã Tam Hưng xưa bắt đầu được xây dựng từ năm 1948."
+    },
+    {
+     "t": "p",
+     "text": "Thời điểm đó, tổng chiều dài hệ thống địa đạo trên địa bàn xã Tam Hưng lên tới hơn 4,7km phân bố tại nhiều thôn. Trong đó, thôn Song Khê có 4 cửa hầm với tổng chiều dài đường hầm là 1,2km. Toàn bộ hệ thống địa đạo được người dân đào thủ công."
+    },
+    {
+     "t": "p",
+     "text": "Lối xuống địa đạo nằm trong khuôn viên chùa Bối Khê ở độ sâu khoảng 3m so với mặt đất. Để vào được lòng địa đạo, du khách phải cúi thấp người, luồn qua một cửa hẹp, có đoạn cao chưa đến 1m."
+    },
+    {
+     "t": "p",
+     "text": "Trong không gian nhỏ dưới lòng đất, những hình ảnh và tư liệu lịch sử được trưng bày ở vị trí trang trọng. Các hiện vật giúp du khách hình dung cuộc sống gian khổ và tinh thần chiến đấu kiên cường chống ngoại xâm của người dân làng Song Khê năm xưa."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Trải qua hàng chục năm, nhiều đoạn địa đạo bị sụt lún, vùi lấp hoặc nằm dưới các công trình nhà dân. Cửa hầm trong khuôn viên chùa Bối Khê là một trong những dấu tích hiếm hoi còn tồn tại đến ngày nay."
+    },
+    {
+     "t": "p",
+     "text": "Trước đây, đường hầm này có hai ngách, một ngách thông đến nhà thờ Lưỡng quốc Trạng nguyên Nguyễn Trực, ngách còn lại thông đến khu vực điện thờ. Gắn với hệ thống địa đạo là nhiều câu chuyện về tinh thần chiến đấu kiên cường của quân và dân làng kháng chiến Tam Hưng."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Theo Bí thư Chi bộ thôn Song Khê, để tránh bị địch phát hiện, công việc đào hầm được tiến hành cả vào ban đêm. Mỗi người mang theo bao tải, vận chuyển đất từ dưới lòng đất lên, đổ xuống các ao quanh làng."
+    },
+    {
+     "t": "p",
+     "text": "\"Sau nhiều tháng ròng rã, hệ thống địa đạo chằng chịt dưới lòng đất được hoàn thành, trở thành nơi che chở cho cán bộ, dân quân, du kích, đồng thời phục vụ các hoạt động chiến đấu, bảo vệ quê hương\", ông Kiên nói."
+    },
+    {
+     "t": "p",
+     "text": "Năm 2019, địa đạo được tu bổ, gia cố bằng bê tông nhằm bảo tồn dấu tích lịch sử, phục vụ khách tham quan."
+    },
+    {
+     "t": "p",
+     "text": "Nhiều kiến trúc cổ trong chùa"
+    },
+    {
+     "t": "p",
+     "text": "Theo các tư liệu lịch sử được địa phương nghiên cứu, chùa Bối Khê được khởi dựng năm 1338, dưới triều vua Trần Hiến Tông. Chùa tọa lạc theo hướng Tây, gồm nhiều hạng mục như đền Đức Ông, vườn tháp, cổng ngũ môn, tam quan, chùa Phật, điện Thánh."
+    },
+    {
+     "t": "p",
+     "text": "Giá trị đặc biệt của chùa Bối Khê nằm ở những dấu tích kiến trúc cổ được bảo tồn qua hàng trăm năm. Đây là một trong số ít di tích ở Việt Nam còn lưu giữ được kiến trúc gỗ thời Trần. Trải qua nhiều thế kỷ cùng các đợt trùng tu, ngôi chùa mang dấu ấn nghệ thuật của nhiều triều đại như Lý, Trần, Mạc, Lê Trung Hưng và Nguyễn."
+    },
+    {
+     "t": "p",
+     "text": "Những lớp kiến trúc đan xen phản ánh quá trình tồn tại, phát triển của di tích qua các giai đoạn lịch sử."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "\"Mỗi triều đại đều để lại những dấu ấn riêng tại ngôi chùa. Trải qua nhiều lần trùng tu, các cấu kiện kiến trúc cổ vẫn được chú trọng gìn giữ\", ông Kiên cho biết."
+    },
+    {
+     "t": "p",
+     "text": "Chùa Bối Khê được xây dựng theo lối kiến trúc \"nội công ngoại quốc\", mang đặc trưng \"tiền Phật, hậu Thánh\". Khu vực thờ Phật gồm tiền đường, thiêu hương và thượng điện. Phía sau là không gian thờ Đức Thánh Bối. Ngài được lưu truyền là có công giúp dân, phù trợ triều đình đánh giặc, bảo vệ đất nước."
+    },
+    {
+     "t": "p",
+     "text": "Với những giá trị về lịch sử, kiến trúc và nghệ thuật điêu khắc, chùa Bối Khê không chỉ thu hút khách tham quan mà còn là điểm đến của nhiều chuyên gia, nhà nghiên cứu văn hóa."
+    }
+   ]
+  },
+  {
+   "id": "bc05238c86bf",
+   "order": 20,
+   "slug": "thi-tran-ky-la-co-duong-bien-gioi-xuyen-quan-ca-phe-nha-nam",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Thị trấn kỳ lạ có đường biên giới xuyên quán cà phê, nhà nằm ở 2 quốc gia",
+   "sapo": "(Dân trí) - Tại thị trấn Baarle nằm giữ Bỉ và Hà Lan, chỉ cần bước vài bước chân, du khách có thể đi từ quốc gia này sang quốc gia khác.",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/thi-tran-ky-la-co-duong-bien-gioi-xuyen-quan-ca-phe-nha-nam-o-2-quoc-gia-20261201180806403.htm",
+   "published": "2026-12-01T13:00:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 987,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-02/bc05238c86bf-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-02/bc05238c86bf-0.jpg",
+     "caption": "Thị trấn Baarle nằm giữa Bỉ và Hà Lan, nổi tiếng với đường biên giới chạy xuyên qua đường phố, cửa hàng và nhà ở (Ảnh: Places Of Charm).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-02/bc05238c86bf-1.jpg",
+     "caption": "Ký hiệu B (Bỉ) và NL (Hà Lan) được sơn trên mặt đường để du khách nhận biết ranh giới giữa hai quốc gia (Ảnh: Places Of Charm).",
+     "w": 886,
+     "h": 886
+    },
+    {
+     "src": "img/2026-12-02/bc05238c86bf-2.jpg",
+     "caption": "Quán cà phê Den Engel là một trong những địa điểm được du khách chú ý nhờ vị trí đặc biệt nằm trên đường biên giới hai nước (Ảnh: Places Of Charm).",
+     "w": 972,
+     "h": 1270
+    },
+    {
+     "src": "img/2026-12-02/bc05238c86bf-3.jpg",
+     "caption": "Đường ranh giới được đánh dấu ngay trên sàn một cửa hàng tại thị trấn Baarle (Ảnh: Places Of Charm).",
+     "w": 888,
+     "h": 978
+    },
+    {
+     "src": "img/2026-12-02/bc05238c86bf-4.jpg",
+     "caption": "Ngôi nhà có hai địa chỉ thuộc Bỉ và Hà Lan do đường biên giới chạy xuyên qua công trình (Ảnh: Places Of Charm).",
+     "w": 974,
+     "h": 1298
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Tại thị trấn Baarle nằm giữ Bỉ và Hà Lan, chỉ cần bước vài bước chân, du khách có thể đi từ quốc gia này sang quốc gia khác."
+    },
+    {
+     "t": "p",
+     "text": "Baarle là tên gọi chung của hai khu dân cư nằm sát nhau, gồm Baarle-Nassau thuộc Hà Lan và Baarle-Hertog thuộc Bỉ. Điều khiến nơi này trở nên đặc biệt là đường biên giới giữa hai quốc gia không chạy theo một đường thẳng hay ranh giới liền mạch, mà chia cắt khu vực thành nhiều mảnh đất đan xen nhau."
+    },
+    {
+     "t": "p",
+     "text": "Ở đây, đường biên giới chạy len lỏi qua đường phố, cửa hàng, quán cà phê, thậm chí cắt ngang một ngôi nhà."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nguồn gốc của cách phân chia này bắt đầu từ những cuộc chuyển nhượng đất đai giữa các lãnh chúa thời phong kiến. Khi Bỉ và Hà Lan trở thành hai quốc gia riêng biệt vào thế kỷ XIX, những ranh giới cũ được giữ lại, tạo nên bản đồ lãnh thổ đặc biệt như ngày nay."
+    },
+    {
+     "t": "p",
+     "text": "Trong đó, Baarle-Hertog của Bỉ có nhiều phần đất nằm lọt bên trong lãnh thổ Hà Lan. Có những khu đất nhỏ đến mức chỉ bao quanh một ngôi nhà hoặc một công trình. Chính cách phân chia đặc biệt này đã biến Baarle thành một trong những thị trấn có đường biên giới kỳ lạ nhất châu Âu."
+    },
+    {
+     "t": "p",
+     "text": "Dù vậy, việc đi lại giữa Bỉ và Hà Lan tại đây khá thuận tiện. Cả hai nước đều thuộc Liên minh châu Âu (EU) và khu vực Schengen (khu vực tự do đi lại gồm 29 quốc gia châu Âu) nên người dân, du khách không phải làm thủ tục xuất nhập cảnh khi qua lại giữa hai bên."
+    },
+    {
+     "t": "p",
+     "text": "Để mọi người dễ nhận biết mình đang đứng ở đâu, chính quyền địa phương đánh dấu đường biên giới ngay trên vỉa hè và lòng đường. Các ký hiệu B (Belgium - Bỉ) và NL ( Netherlands - Hà Lan) được sơn dọc theo ranh giới. Nhờ vậy, du khách có thể dễ dàng nhận ra mình vừa bước sang một quốc gia khác chỉ sau vài bước chân."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Ngồi uống cà phê trên đường biên giới"
+    },
+    {
+     "t": "p",
+     "text": "Khu vực Singel được xem là trung tâm sinh hoạt và mua sắm của Baarle, tập trung nhiều cửa hàng, quán ăn và địa điểm phục vụ du khách."
+    },
+    {
+     "t": "p",
+     "text": "Một trong những nơi gây chú ý là quán cà phê Den Engel, vừa phục vụ cà phê vừa có dịch vụ lưu trú. Điểm đặc biệt của quán nằm ở khu vực sân hiên, nơi đường biên giới giữa Bỉ và Hà Lan chạy xuyên qua các bàn ăn."
+    },
+    {
+     "t": "p",
+     "text": "Du khách có thể chọn một chiếc bàn nằm ngay trên đường biên giới, với một nửa thuộc Bỉ và nửa còn lại thuộc Hà Lan. Như vậy, trong lúc thưởng thức cà phê, chỉ cần dịch chuyển chỗ ngồi, vị trí của khách đã thay đổi từ nước này sang nước khác."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Không chỉ quán cà phê, một số cửa hàng ở Baarle cũng có vị trí đặc biệt không kém. Tại cửa hàng De Biergrens trên đường Molenstraat, đường biên giới chạy xuyên qua một phần tòa nhà. Đáng chú ý, một phần cửa hàng nằm trong mảnh đất nhỏ nhất thuộc Hà Lan."
+    },
+    {
+     "t": "p",
+     "text": "Để khách dễ nhận biết, chủ cửa hàng kẻ một đường phân chia ngay trên sàn nhà, bên cạnh là quốc kỳ Bỉ và Hà Lan. Một cửa hàng quần áo của thương hiệu Zeeman trên đường Stationsstraat cũng có đường biên giới chạy ngang bên trong. Hai lá cờ được đặt trên sàn để đánh dấu phần diện tích thuộc mỗi quốc gia."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Những hình ảnh này khiến việc mua sắm ở Baarle trở nên thú vị hơn. Du khách có thể bước vào một cửa hàng nhưng lại đang đứng trên phần đất của hai quốc gia khác nhau."
+    },
+    {
+     "t": "p",
+     "text": "Ngôi nhà có hai địa chỉ ở hai quốc gia"
+    },
+    {
+     "t": "p",
+     "text": "Một trong những điểm đặc biệt nhất tại Baarle là ngôi nhà nằm trên khu đất nhỏ thuộc Bỉ, sát với phần lãnh thổ của Hà Lan. Công trình này có đến hai địa chỉ: Loveren 2, Baarle-Hertog (Bỉ) và Loveren 19, Baarle-Nassau (Hà Lan)."
+    },
+    {
+     "t": "p",
+     "text": "Sở dĩ có điều này là đường biên giới chạy xuyên qua ngôi nhà, thậm chí đi qua cả khu vực cửa ra vào. Vì vậy, một phần công trình thuộc Bỉ, phần còn lại nằm trên đất Hà Lan."
+    },
+    {
+     "t": "p",
+     "text": "Tại Baarle, vị trí cửa chính có vai trò quan trọng trong việc xác định ngôi nhà thuộc địa chỉ hành chính và cơ quan thuế của quốc gia nào. Vì thế, từng có những trường hợp người dân thay đổi vị trí cửa ra vào để ngôi nhà được thuộc về quốc gia mình mong muốn."
+    },
+    {
+     "t": "p",
+     "text": "Câu chuyện nghe có vẻ khó tin nhưng lại phản ánh một phần cuộc sống thường ngày của cư dân nơi đây. Với họ, đường biên giới không chỉ xuất hiện trên bản đồ mà còn liên quan trực tiếp đến địa chỉ nhà ở và những thủ tục hành chính."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Với diện tích không quá lớn, Baarle là điểm đến thích hợp để khám phá bằng cách đi bộ. Du khách có thể thong thả dạo quanh những con phố nhỏ, chụp ảnh bên các ký hiệu B và NL trên mặt đường, hoặc ghé những quán cà phê, cửa hàng nằm ngay trên đường biên giới."
+    },
+    {
+     "t": "p",
+     "text": "Điều thú vị là chỉ với một hành trình đi bộ ngắn, du khách có thể nhiều lần qua lại giữa Bỉ và Hà Lan mà không cần hộ chiếu hay làm thủ tục xuất nhập cảnh. Chính cách hai vùng lãnh thổ đan xen ngay trong đời sống thường ngày đã tạo nên nét độc đáo, khiến Baarle trở thành điểm đến khác biệt giữa lòng châu Âu."
+    },
+    {
+     "t": "p",
+     "text": "Theo www.placesofcharm.com"
+    }
+   ]
+  }
+ ]
+}
