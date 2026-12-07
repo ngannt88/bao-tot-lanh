@@ -1,0 +1,2574 @@
+{
+ "date": "2026-12-07",
+ "paper": "LEVEL UP",
+ "tagline": "Mỗi ngày lên một cấp. Đọc hết là xong, hẹn mai nhé!",
+ "generated_at": "2026-12-07T07:30:04+07:00",
+ "sections": [
+  {
+   "id": "nguoi-va-viec",
+   "name": "Người và Việc",
+   "emoji": "💡"
+  },
+  {
+   "id": "cuoi-tuan-di-dau",
+   "name": "Cuối tuần đi đâu",
+   "emoji": "🎡"
+  },
+  {
+   "id": "kham-pha-the-gioi",
+   "name": "Khám phá thế giới",
+   "emoji": "🌏"
+  },
+  {
+   "id": "the-thao-dep",
+   "name": "Thể thao đẹp",
+   "emoji": "⚽"
+  },
+  {
+   "id": "kham-pha-khoa-hoc",
+   "name": "Khám phá khoa học",
+   "emoji": "🔬"
+  },
+  {
+   "id": "the-gioi-dong-vat",
+   "name": "Thế giới động vật",
+   "emoji": "🦈"
+  },
+  {
+   "id": "sang-tao-kien-truc",
+   "name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨"
+  },
+  {
+   "id": "guong-sang",
+   "name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟"
+  }
+ ],
+ "articles": [
+  {
+   "id": "f165e4acef77",
+   "order": 1,
+   "slug": "3-nam-sinh-17-tuoi-bien-dam-me-ai-thanh-cong-cu-ho-tro-tre-t",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "3 nam sinh 17 tuổi biến đam mê AI thành công cụ hỗ trợ trẻ tiểu học mắc chứng khó viết",
+   "sapo": "Từ nỗi trăn trở trước những em nhỏ bị hiểu lầm là lười biếng chỉ vì nét chữ nguệch ngoạc, 3 nam sinh lớp 11 chuyên Tin tại TP.HCM đã phát triển hệ thống trí tuệ nhân tạo đa phương thức giúp sàng lọc sớm chứng khó viết (Dysgraphia).",
+   "author": "QUỲNH TRÂM",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/3-nam-sinh-17-tuoi-bien-dam-me-ai-thanh-cong-cu-ho-tro-tre-tieu-hoc-mac-chung-kho-viet-100261205140413539.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 9,
+   "words": 1199,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/f165e4acef77-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-0.jpg",
+     "caption": "Nhóm học sinh TP.HCM gồm (từ trái sang phải) Phan Xuân Khoa, Cao Tùng Lâm (cùng học lớp 11 Tin, Trường Phổ thông Năng khiếu, ĐHQG TP.HCM) và Nguyễn Trần Gia Bảo (lớp 11 Chuyên Tin, Trường THPT chuyên Trần Đại Nghĩa) với dự án AI sàng lọc sớm chứng khó viết cho trẻ tiểu học, đạt giải Ba Bảng B tại vòng Chung kết toàn quốc Cuộc thi Sáng tạo trẻ quốc gia trong lĩnh vực Trí tuệ nhân tạo năm 2026 - Ảnh: QUỲNH TRÂM",
+     "w": 1280,
+     "h": 864
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-1.jpg",
+     "caption": "Trưởng nhóm Phan Xuân Khoa (học sinh lớp 11 Tin, Trường Phổ thông Năng khiếu, ĐHQG TP.HCM), người đảm nhiệm nhánh ứng dụng mạng học sâu nhận diện các bất thường về cấu trúc và bố cục nét chữ trên giấy - Ảnh: QUỲNH TRÂM",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-2.jpg",
+     "caption": "Hệ thống AI do nhóm phát triển kết hợp phân tích hình ảnh chữ viết tay và theo dõi 21 điểm mốc trên các đốt ngón tay theo thời gian thực, có thể vận hành mượt mà trên máy tính phổ thông với thời gian xử lý khoảng 36,3 mili-giây mỗi mẫu - Ảnh: QUỲNH TRÂM",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-3.jpg",
+     "caption": "Em Cao Tùng Lâm (học sinh lớp 11 Tin, Trường Phổ thông Năng khiếu, ĐHQG TP.HCM), thành viên phụ trách nhánh thị giác máy tính theo dõi chuyển động bàn tay và trích xuất các dấu hiệu như độ rung, độ giật khi trẻ viết - Ảnh: QUỲNH TRÂM",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-4.jpg",
+     "caption": "Em Nguyễn Trần Gia Bảo (học sinh lớp 11 Chuyên Tin, Trường THPT chuyên Trần Đại Nghĩa, TP.HCM) thành viên phụ trách chuẩn hóa dữ liệu đầu vào, hoàn thiện báo cáo khoa học và sáng lập cộng đồng học tập The High School AI Quest Project - Ảnh: QUỲNH TRÂM",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-5.jpg",
+     "caption": "Dự án AI sàng lọc sớm chứng khó viết cho trẻ tiểu học của nhóm học sinh đạt giải Ba Bảng B tại vòng Chung kết toàn quốc Cuộc thi Sáng tạo trẻ quốc gia trong lĩnh vực Trí tuệ nhân tạo năm 2026 - Ảnh: NVCC",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-6.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-7.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/f165e4acef77-8.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Dự án AI sàng lọc sớm chứng khó viết cho trẻ tiểu học xuất sắc giành giải Ba Bảng B (THPT) tại vòng Chung kết toàn quốc Cuộc thi Sáng tạo trẻ quốc gia trong lĩnh vực Trí tuệ nhân tạo năm 2026 do Trung ương Đoàn tổ chức."
+    },
+    {
+     "t": "p",
+     "text": "Nhóm tác giả đứng sau đề tài \"Phân tích AI đa phương thức về chữ viết tay và các kiểu vận động để phát hiện chứng khó viết (sàng lọc sớm cho học sinh tiểu học)\" gồm ba gương mặt trẻ: Phan Xuân Khoa (trưởng nhóm) và Cao Tùng Lâm cùng học lớp 11 Tin, Trường Phổ thông Năng khiếu (ĐHQG TP.HCM) và Nguyễn Trần Gia Bảo, học sinh lớp 11 Chuyên Tin, Trường THPT chuyên Trần Đại Nghĩa (TP.HCM)."
+    },
+    {
+     "t": "h",
+     "text": "Cuộc gặp gỡ trên diễn đàn mạng của ba nam sinh mê AI"
+    },
+    {
+     "t": "p",
+     "text": "Nhớ lại khoảnh khắc thôi thúc mình bắt tay vào nghiên cứu, Khoa kể: \"Em từng gặp một em nhỏ có nét chữ rất khó đọc và cử động bàn tay khi cầm bút thiếu tự nhiên. Tìm hiểu thêm, em mới biết đó là biểu hiện của hội chứng khó viết (Dysgraphia), một rối loạn ảnh hưởng đến khoảng 7-15% trẻ em nhưng tại Việt Nam vẫn chưa được quan tâm đúng mức. Nhiều em vì viết chậm, chữ nguệch ngoạc mà dễ bị hiểu nhầm là lười biếng.Từ đó, em nảy ra ý tưởng dùng AI tạo một công cụ sàng lọc sớm, dễ tiếp cận để giáo viên và phụ huynh kịp thời nhận ra khó khăn của trẻ\"."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Đội hình ăn ý này kết nối nhau từ một diễn đàn học thuật trên mạng xã hội. Cao Tùng Lâm và Phan Xuân Khoa vốn là đôi bạn thân cùng lớp, sớm bén duyên với AI từ cuối cấp hai. Lâm kể bước ngoặt đưa em đến với lĩnh vực này bắt đầu từ cuối năm lớp 9, khi tự mày mò chế tạo bộ máy dự báo thời tiết nhỏ tại nhà."
+    },
+    {
+     "t": "p",
+     "text": "\"Dự án tuy nhỏ nhưng mang lại cho em rất nhiều niềm vui và kiến thức, giúp em nhận ra AI chính là hướng đi phù hợp nhất với mình\", Lâm chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Khi chuẩn bị dự thi sân chơi AI toàn quốc với quy định đội hình ba người, Lâm và Khoa lên các hội nhóm AI dành cho học sinh phổ thông trên Facebook tìm đồng đội và ấn tượng với sự năng nổ của Nguyễn Trần Gia Bảo."
+    },
+    {
+     "t": "p",
+     "text": "\"Nhận thấy lập trình truyền thống chưa thỏa mãn hết đam mê, em bắt đầu tự học AI và tích cực trao đổi trên các diễn đàn. Tình cờ gặp Lâm và Khoa, cả ba lập tức bắt tay vào hiện thực hóa ý tưởng\", Gia Bảo nhớ lại."
+    },
+    {
+     "t": "h",
+     "text": "Phân tích cả nét chữ lẫn cử động tay trên máy tính thông thường"
+    },
+    {
+     "t": "p",
+     "text": "Theo báo cáo tại Việt Nam nhóm tìm hiểu, khoảng 7-15% trẻ dưới 6 tuổi xuất hiện biểu hiện của hội chứng khó viết. Tuy nhiên, ở bậc tiểu học, chứng rối loạn này thường bị bỏ qua. Nhiều học sinh vì viết chậm và chữ méo mó nên dễ bị đánh giá nhầm là thiếu cố gắng, dẫn đến tâm lý tự ti kéo dài."
+    },
+    {
+     "t": "p",
+     "text": "Để khắc phục, nhóm chọn hướng tiếp cận đa phương thức nhằm đánh giá đồng thời cả sản phẩm chữ viết lẫn quá trình vận động bàn tay, đồng thời phân chia nhiệm vụ rạch ròi theo thế mạnh từng thành viên."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Phan Xuân Khoa phụ trách nhánh phân tích hình ảnh chữ viết tay bằng mạng học sâu ResNet-50 nhằm nhận diện bất thường về cấu trúc, kích thước và bố cục nét chữ, Cao Tùng Lâm đảm nhiệm mảng thị giác máy tính theo dõi chuyển động bàn tay."
+    },
+    {
+     "t": "p",
+     "text": "Cụ thể, Lâm ứng dụng mô hình mã nguồn mở MediaPipe định vị 21 điểm mốc trên các đốt ngón tay, sau đó tự xây dựng mô hình Random Forest xử lý dữ liệu thời gian thực như tốc độ viết, góc gập ngón tay hay nhịp nhấc bút để trích xuất các dấu hiệu đặc trưng gồm độ giật, độ rung bàn tay và quỹ đạo di chuyển thiếu ổn định."
+    },
+    {
+     "t": "p",
+     "text": "Hoàn thiện mảnh ghép còn lại, Gia Bảo đảm nhận tìm kiếm, chuẩn hóa dữ liệu đầu vào cho cả hai luồng phân tích và hoàn thiện báo cáo khoa học."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Điểm sáng của giải pháp là khả năng tối ưu hóa phần cứng: hệ thống vận hành mượt mà trên CPU máy tính phổ thông mà không cần card đồ họa đắt tiền, xử lý mỗi mẫu chỉ trong 36,3 mili-giây, nhanh gấp 2,37 lần phiên bản đầu. Nhờ triển khai trên nền tảng web chi phí thấp, công cụ mở ra cơ hội ứng dụng tại các trường tiểu học, cơ sở y tế hoặc gia đình còn hạn chế về điều kiện kinh tế."
+    },
+    {
+     "t": "h",
+     "text": "6 tháng \"săn\" dữ liệu hiếm và khát vọng lan tỏa AI"
+    },
+    {
+     "t": "p",
+     "text": "Trở ngại lớn nhất của nhóm là sự khan hiếm dữ liệu thực tế tại Việt Nam. Nhóm phải mở rộng tìm kiếm sang các bộ dữ liệu nghiên cứu từ Malaysia, đồng thời xin phép gia đình một em nhỏ mắc hội chứng khó viết ở trong nước để ghi hình quá trình tập viết."
+    },
+    {
+     "t": "p",
+     "text": "\"Do chỉ tiếp cận được một trường hợp thực tế nên dữ liệu ban đầu rất mỏng. Nhóm phải quay nhiều góc độ, dùng kỹ thuật tăng cường dữ liệu và chủ động thêm nhiễu ánh sáng để mô hình không lúng túng khi chạy ngoài thực tế\", Lâm cho biết."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Suốt 6 tháng nghiên cứu, nhóm được thầy Phạm Đức Đạt - giáo viên Tin học Trường Phổ thông Năng khiếu cùng Tiến sĩ Lê Duy Tân hướng dẫn trực tiếp tại phòng thí nghiệm AIoT Lab Việt Nam. Nhận xét về học trò, thầy Đạt bày tỏ: \"Điều đáng quý nhất là các em luôn chủ động tự tìm tòi, học hỏi mỗi ngày để dùng công nghệ xây dựng giải pháp hỗ trợ cộng đồng và xã hội\"."
+    },
+    {
+     "t": "p",
+     "text": "Dù giành giải Ba toàn quốc, cả nhóm vẫn giữ tâm thế cầu thị. Gia Bảo nhìn nhận sản phẩm cần được các chuyên gia y tế, giáo dục kiểm định chặt chẽ hơn trước khi ứng dụng rộng rãi để đóng vai trò công cụ sàng lọc sớm, hỗ trợ chứ không thay thế chẩn đoán chuyên môn."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Rời cuộc thi, các nam sinh tiếp tục lan tỏa đam mê công nghệ. Cao Tùng Lâm làm người hướng dẫn cho khóa học AI miễn phí Road to VOAI của câu lạc bộ The Noders AI Club, còn Gia Bảo sáng lập cộng đồng The High School AI Quest Project với phương châm \"cùng học, cùng sai và cùng phát triển\", giúp bạn bè đồng trang lứa rèn tư duy phản biện bước vào kỷ nguyên AI."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "p",
+     "text": "Rời cuộc thi, các nam sinh tiếp tục lan tỏa đam mê công nghệ qua các cộng đồng, câu lạc bộ công nghệ thông tin do 3 thành viên sáng lập - Ảnh: QUỲNH TRÂM"
+    }
+   ]
+  },
+  {
+   "id": "a1e5fb6d87c4",
+   "order": 2,
+   "slug": "nu-tien-si-roi-australia-ve-viet-nam-theo-duoi-dam-me-dac-bi",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Nữ tiến sĩ rời Australia về Việt Nam theo đuổi đam mê đặc biệt",
+   "sapo": "(Dân trí) - Tốt nghiệp tiến sĩ tại Australia, chị Như Lan quyết định trở về Việt Nam để giảng dạy, tiếp tục phát triển các hướng nghiên cứu về dệt may thông",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/giao-duc/nu-tien-si-roi-australia-ve-viet-nam-theo-duoi-dam-me-dac-biet-20261115104025802.htm",
+   "published": "2026-12-06T00:00:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 1025,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/a1e5fb6d87c4-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/a1e5fb6d87c4-0.jpg",
+     "caption": "Tiến sĩ Nguyễn Thị Như Lan nhận bằng tiến sĩ tại UTS, Australia (Ảnh: nhân vật cung cấp).",
+     "w": 1161,
+     "h": 774
+    },
+    {
+     "src": "img/2026-12-07/a1e5fb6d87c4-1.jpg",
+     "caption": "Một thí nghiệm đo tín hiệu y sinh của cơ thể dưới tác động trang phục trong vận động do Tiến sĩ Nguyễn Thị Như Lan thực hiện (Ảnh: Nhân vật cung cấp).",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/a1e5fb6d87c4-2.jpg",
+     "caption": "Tiến sĩ Nguyễn Thị Như Lan muốn lan tỏa tinh thần nghiên cứu khoa học, khơi dậy niềm đam mê khám phá và đổi mới sáng tạo trong sinh viên (Ảnh: HUIT).",
+     "w": 1200,
+     "h": 800
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Tốt nghiệp tiến sĩ tại Australia, chị Như Lan quyết định trở về Việt Nam để giảng dạy, tiếp tục phát triển các hướng nghiên cứu về dệt may thông minh và khơi dậy đam mê sáng tạo cho sinh viên."
+    },
+    {
+     "t": "p",
+     "text": "Từ lý do đơn giản “mặc là nhu cầu thiết yếu của con người”, chị Nguyễn Thị Như Lan đã chọn ngành Công nghệ dệt may để học đại học, nhưng chưa từng nghĩ mình sẽ trở thành một nhà nghiên cứu hay gắn bó lâu dài với nghề giảng dạy."
+    },
+    {
+     "t": "p",
+     "text": "Thế nhưng, càng đi sâu vào chuyên ngành, chị càng nhận ra phía sau một sản phẩm may mặc không đơn thuần là kiểu dáng hay đường kim mũi chỉ. Đó còn là hệ thống kiến thức về vật liệu, cấu trúc vải, công nghệ sản xuất, tính tiện nghi và sự tương tác giữa trang phục với cơ thể người mặc."
+    },
+    {
+     "t": "p",
+     "text": "Chính vì vậy, sau khi tốt nghiệp, chị ở lại Trường Đại học Bách khoa, Đại học Quốc gia TPHCM để công tác và giảng dạy."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Năm 2019, chị hoàn thành chương trình tiến sĩ tại University of Technology Sydney (UTS), Australia, với luận án nghiên cứu việc tối ưu hóa hiệu quả sử dụng trang phục nén kết hợp cảm biến sinh học. Đây cũng là bước chuyển đáng chú ý trong hành trình chuyên môn, khi nền tảng công nghệ dệt may được mở rộng sang lĩnh vực giao thoa với kỹ thuật y sinh."
+    },
+    {
+     "t": "p",
+     "text": "Khi ấy, dù có nhiều cơ hội nghề nghiệp tại Australia, Tiến sĩ Như Lan vẫn quyết định về Việt Nam vì cho rằng ở quê hương ngành dệt may có quy mô lớn, lực lượng lao động đông và nhiều vấn đề thực tiễn cần được nghiên cứu, cải tiến. Chị tiếp tục phát triển và theo đuổi định hướng về dệt may thông minh."
+    },
+    {
+     "t": "p",
+     "text": "Theo nữ tiến sĩ, dệt may thông minh có thể được hiểu là những vật liệu hoặc sản phẩm dệt có khả năng cảm nhận, phản hồi hay thay đổi tính chất trước các tác động nhất định như nhiệt độ, độ ẩm, áp lực hoặc môi trường hóa học."
+    },
+    {
+     "t": "p",
+     "text": "Một trong những hướng nghiên cứu chị tâm đắc là sử dụng mannequin nhiệt để đánh giá ảnh hưởng của vật liệu đến đặc tính nhiệt của trang phục. Thông qua mô hình này, những yếu tố như chất liệu, cấu trúc vải và khả năng trao đổi nhiệt có thể được tiếp cận bằng phương pháp đo lường khoa học, tạo cơ sở cho việc lựa chọn vật liệu và thiết kế sản phẩm phù hợp hơn."
+    },
+    {
+     "t": "p",
+     "text": "Gần đây, chị cùng cộng sự tiếp tục quan tâm đến việc sử dụng chất màu tự nhiên nhạy pH để tạo họa tiết in có tính năng chỉ thị trên nền vải, hướng đến ứng dụng trong thời trang y sinh. Và một hướng nghiên cứu khác mà chị đang hướng dẫn sinh viên là in 3D trên vải dệt kim nhằm cải thiện độ bám dính và khả năng cách nhiệt."
+    },
+    {
+     "t": "p",
+     "text": "Những nghiên cứu này cho thấy ngành dệt may ngày nay đã vượt xa giới hạn của một lĩnh vực sản xuất trang phục phục vụ nhu cầu thẩm mỹ. Vật liệu có thể được phát triển để bổ sung chức năng, nâng cao tiện nghi, hỗ trợ sức khỏe và đáp ứng những yêu cầu mới về môi trường."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Hiện, khi giảng dạy tại Trường Đại học Công Thương TPHCM, Tiến sĩ Nguyễn Thị Như Lan thường khơi gợi sự tò mò của sinh viên từ những câu hỏi gần gũi: Vì sao hai loại vải nhìn tương tự nhưng khi mặc lại có cảm giác khác nhau? Vì sao cùng một họa tiết in 3D nhưng độ bám trên hai nền vải lại không giống nhau? Màu nhuộm tự nhiên có thể làm được gì ngoài chức năng tạo màu?"
+    },
+    {
+     "t": "p",
+     "text": "Theo chị, khi câu hỏi gắn với một sản phẩm có thể nhìn thấy, chạm vào hoặc sử dụng, sinh viên sẽ dễ hình dung và chủ động tìm hiểu hơn. Từ đó, người học được hướng dẫn tìm tài liệu, xác định vấn đề, lựa chọn phương pháp và kiểm tra kết quả."
+    },
+    {
+     "t": "p",
+     "text": "Chị không kỳ vọng sinh viên ngay từ đầu phải có những đề tài thật nổi bật. Điều quan trọng là các em dám đặt câu hỏi, dám thử nghiệm, biết điều chỉnh khi kết quả chưa như mong muốn và từng bước tự tin với khả năng của mình."
+    },
+    {
+     "t": "p",
+     "text": "Quan điểm ấy được thể hiện qua quá trình hướng dẫn sinh viên nghiên cứu khoa học, thực hiện đồ án, khóa luận và phát triển sản phẩm. Các nhóm sinh viên do chị hướng dẫn đã liên tục đạt giải thưởng ở những cuộc thi về ý tưởng khởi nghiệp, nghiên cứu khoa học do trường tổ chức trong các năm gần đây."
+    },
+    {
+     "t": "p",
+     "text": "Qua đó, chị muốn lan tỏa tinh thần nghiên cứu khoa học, khơi dậy niềm đam mê khám phá và đổi mới sáng tạo trong sinh viên."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Với nữ tiến sĩ, giá trị của nghề giáo không chỉ nằm ở kiến thức truyền đạt hay những công trình nghiên cứu cá nhân, mà còn ở việc sinh viên có thể vận dụng điều đã học vào công việc, biết tự học và tiếp tục phát triển."
+    },
+    {
+     "t": "p",
+     "text": "Gửi gắm đến học sinh, sinh viên, Tiến sĩ Nguyễn Thị Như Lan chia sẻ: “Một khi đã lựa chọn, hãy dốc hết tâm sức cho điều mình theo đuổi. Thành quả và niềm đam mê sẽ dần hiện rõ khi chúng ta thực sự dành trọn tâm huyết và nỗ lực cho lựa chọn ấy”."
+    },
+    {
+     "t": "p",
+     "text": "Dẫu vậy, con đường nghiên cứu không phải lúc nào cũng thuận lợi. “Với nghiên cứu khoa học, một kết quả không đúng như dự đoán không đồng nghĩa với thất bại. Nếu biết phân tích vì sao kết quả khác dự kiến và cách kiểm tra lại, các em đã học được một điều rất quan trọng”, chị chia sẻ thêm."
+    }
+   ]
+  },
+  {
+   "id": "ad3c46000abd",
+   "order": 3,
+   "slug": "cuu-ceo-github-tuyen-mot-hoc-sinh-14-tuoi",
+   "section": "nguoi-va-viec",
+   "section_name": "Người và Việc",
+   "emoji": "💡",
+   "title": "Cựu CEO GitHub tuyển một học sinh 14 tuổi",
+   "sapo": "Cựu CEO GitHub Thomas Dohmke cho biết đã tuyển một nhân sự 14 tuổi khi nhận ra cần thay đổi tiêu chí, cách thức tuyển dụng trong thời đại AI.",
+   "author": "Bảo Lâm",
+   "source_name": "VnExpress",
+   "source_url": "https://vnexpress.net/cuu-ceo-github-tuyen-mot-hoc-sinh-14-tuoi-5152906.html",
+   "published": "2026-12-06T09:00:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 974,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/ad3c46000abd-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "src": "img/2026-12-07/ad3c46000abd-0.jpg",
+     "caption": "Cựu CEO GitHub Thomas Dohmke. Ảnh: Geekwire",
+     "w": 1020,
+     "h": 681
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Cựu CEO GitHub Thomas Dohmke cho biết đã tuyển một nhân sự 14 tuổi khi nhận ra cần thay đổi tiêu chí, cách thức tuyển dụng trong thời đại AI."
+    },
+    {
+     "t": "p",
+     "text": "Tại sự kiện AI Insider do Business Insider tổ chức tuần này, cựu CEO nền tảng lưu trữ mã nguồn lớn nhất thế giới GitHub Thomas Dohmke cho biết đang xây dựng phương pháp tạo và quản lý phần mềm mới trong kỷ nguyên AI thông qua công ty mới thành lập năm ngoái Entire. Trong số những nhân viên được tuyển dụng đợt đầu, có một học sinh trung học tên Suhan."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Suhan gia nhập Entire năm 2025 khi mới 14 tuổi. Dohmke cho biết ông gặp cậu sau một buổi trao đổi trực tuyến. Suhan thậm chí không chủ động tìm việc, mà chỉ muốn tham gia làm cùng đội ngũ kỹ sư Entire."
+    },
+    {
+     "t": "p",
+     "text": "Dohmke sau đó giao Suhan một số bài toán. Tốc độ xử lý và chất lượng công việc của cậu khiến cựu CEO GitHub bất ngờ, thôi thúc ông tuyển dụng Suhan trước khi một công ty khác làm điều đó."
+    },
+    {
+     "t": "p",
+     "text": "Ở độ tuổi 15, Dohmke cho biết Suhan có đóng góp lớn vào kho phần mềm Entire. Tuy nhiên, do còn trong thời gian đi học, cậu chỉ có thể làm 18 giờ một tuần. Tại Mỹ, luật liên bang cho phép người từ 14 tuổi làm một số việc ngoài giờ học, không nguy hiểm và có giới hạn thời gian."
+    },
+    {
+     "t": "p",
+     "text": "Theo Dohmke, sự phát triển của các công cụ AI giúp một thiếu niên giờ đây có thể đạt năng suất tương đương kỹ sư phần mềm lâu năm, dù vẫn cần thời gian trau dồi chuyên môn và tích lũy kinh nghiệm. Trong đó, ông đánh giá những thanh thiếu niên quen với việc sử dụng đồng thời TikTok, FaceTime, YouTube và trò chơi điện tử \"đặc biệt phù hợp\" để quản lý nhiều trợ lý AI cùng một lúc. Đây cũng là yếu tố khiến ông thay đổi cách thức tuyển dụng."
+    },
+    {
+     "t": "p",
+     "text": "\"Hãy tưởng tượng bạn dành bốn năm học khoa học máy tính và thêm 20 năm nữa để thành thạo lập trình, chỉ để rồi thấy mình phải cạnh tranh với một đứa trẻ thậm chí còn chưa đủ tuổi lái xe\", Dohmke ví von."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, ông nhấn mạnh sản lượng không đồng nghĩa với năng lực chuyên môn. Kỹ sư vẫn cần học cách thiết kế kiến trúc hệ thống, đưa ra quyết định kỹ thuật và xử lý những vấn đề phức tạp."
+    },
+    {
+     "t": "p",
+     "text": "Nhà sáng lập Entire dự đoán, trong vòng 5-7 năm nữa, một thế hệ nhà phát triển am hiểu về trí tuệ nhân tạo sẽ xuất hiện từ các trường đại học và khiến tất cả thế hệ kỹ sư hiện tại \"trông già đi nhanh hơn\". \"Chúng ta sẽ phải tìm cách để cạnh tranh với thế hệ đó\", ông nói."
+    },
+    {
+     "t": "p",
+     "text": "Sự thay đổi cũng đặt ra yêu cầu mới với quy trình phát triển phần mềm. Theo ông, thách thức không còn nằm ở tốc độ AI tạo mã nguồn, mà ở khả năng đọc, kiểm tra, đánh giá và sửa lỗi của con người. Khi tác nhân AI tham gia sâu vào quá trình lập trình, doanh nghiệp cần lưu lại ý định của kỹ sư và ngữ cảnh câu lệnh để truy vết, kiểm soát những thay đổi trong mã nguồn."
+    },
+    {
+     "t": "p",
+     "text": "Theo Fortune , trong bối cảnh AI bùng nổ, một số doanh nghiệp bắt đầu tuyển người chưa đủ 18 tuổi vào các vị trí liên quan đến lập trình, nghiên cứu AI hoặc phát triển sản phẩm. Trường hợp nổi tiếng nhất là Kairan Quazi, sinh năm 2009, người Mỹ gốc Bangladesh, từng gây sốt vì trở thành kỹ sư SpaceX khi 14 tuổi, và năm ngoái đã từ chối lời mời từ Big Tech và một số phòng thí nghiệm AI hàng đầu để chuyển sang công ty giao dịch hệ thống Citadel Securities (Mỹ)."
+    },
+    {
+     "t": "p",
+     "text": "Một số thậm chí thành lập công ty AI riêng, như Raul John Aju với công ty Arm Technologies (Ấn Độ) hay Toby Brown với Beem (Anh). Theo BusinessToday , ở tuổi 16, Raul điều hành doanh nghiệp với 15 nhân viên và phát triển hơn 15 công cụ AI, trong khi Brown với độ tuổi tương tự cũng nhận khoản đầu tư 1 triệu USD từ quỹ South Park Commons cho Beem năm ngoái."
+    },
+    {
+     "t": "p",
+     "text": "Thomas Dohmke sinh năm 1979 tại Đức, là doanh nhân công nghệ, gia nhập GitHub năm 2018 sau khi Microsoft mua lại nền tảng và từng giữ chức CEO giai đoạn 2021-2025 trước khi từ chức và thành lập Entire. Trong thời gian lãnh đạo, ông thúc đẩy chiến lược tích hợp AI vào quy trình phát triển phần mềm, nổi bật với GitHub Copilot. Ông cũng nổi tiếng với quan điểm ủng hộ AI. Nói với Business Insider năm ngoái, ông thậm chí thẳng thắn cho rằng các nhà phát triển \"hãy đón nhận AI hoặc rời bỏ ngành\"."
+    },
+    {
+     "t": "p",
+     "text": "Bảo Lâm tổng hợp"
+    },
+    {
+     "t": "li",
+     "text": "Startup bỏ kiểm tra tuyển dụng tại nhà vì ứng viên lạm dụng AI"
+    },
+    {
+     "t": "li",
+     "text": "Dân công nghệ Việt xoay xở đổi nghề trong 'bão' AI"
+    },
+    {
+     "t": "li",
+     "text": "Kỹ sư Anthropic đứng sau tham vọng 'lập trình viên không cần viết code'"
+    },
+    {
+     "t": "li",
+     "text": "Nghề lập trình đảo lộn thời AI"
+    },
+    {
+     "t": "li",
+     "text": "Kỹ sư gây sốt khi nói lập trình AI biến con người thành 'kẻ bấm nút'"
+    },
+    {
+     "t": "li",
+     "text": "Startup bỏ kiểm tra tuyển dụng tại nhà vì ứng viên lạm dụng AI"
+    },
+    {
+     "t": "li",
+     "text": "Dân công nghệ Việt xoay xở đổi nghề trong 'bão' AI"
+    },
+    {
+     "t": "li",
+     "text": "Kỹ sư Anthropic đứng sau tham vọng 'lập trình viên không cần viết code'"
+    },
+    {
+     "t": "li",
+     "text": "Nghề lập trình đảo lộn thời AI"
+    },
+    {
+     "t": "li",
+     "text": "Kỹ sư gây sốt khi nói lập trình AI biến con người thành 'kẻ bấm nút'"
+    }
+   ]
+  },
+  {
+   "id": "578480a90370",
+   "order": 4,
+   "slug": "vuon-chim-lon-nhat-mien-bac-nam-o-dau",
+   "section": "cuoi-tuan-di-dau",
+   "section_name": "Cuối tuần đi đâu",
+   "emoji": "🎡",
+   "title": "Vườn chim lớn nhất miền Bắc nằm ở đâu?",
+   "sapo": "Ẩn mình giữa thung lũng núi đá vôi hùng vĩ tại Ninh Bình, vườn chim Thung Nham được ví như ‘ngôi nhà chung’ bình yên của khoảng 50.000 cá thể chim trời.",
+   "author": "THÀNH NAM",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/vuon-chim-lon-nhat-mien-bac-nam-o-dau-100261206120306263.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 190,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/578480a90370-0.jpg",
+     "caption": "Khách du lịch thích thú khám phá vườn chim - nơi có hàng ngàn con chim trong sách đỏ hiện có ở vườn chim Thung Nham (Ninh Bình) - Ảnh: THÀNH NAM",
+     "w": 1280,
+     "h": 764
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-1.jpg",
+     "caption": "Khu du lịch sinh thái vườn chim Thung Nham (hay còn gọi là Thung Chim, thuộc phường Nam Hoa Lư, tỉnh Ninh Bình) nằm trọn trong một thung lũng bình yên, bao bọc bởi những dãy núi đá vôi hùng vĩ và cánh rừng xanh mướt - Ảnh: THUNG NHAM",
+     "w": 1200,
+     "h": 749
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-2.jpg",
+     "caption": "Nhờ địa hình kín gió cùng hệ sinh thái trù phú, nơi đây trở thành \"ngôi nhà\" trú ngụ an toàn lý tưởng cho các đàn chim hoang dã và chim di cư tìm về sinh sống, làm tổ - Ảnh: THÀNH NAM",
+     "w": 1280,
+     "h": 810
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-3.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 829
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-4.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 790
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-5.jpg",
+     "caption": "Những năm gần đây, Thung Nham trở thành điểm đến nổi tiếng khi được biết đến là khu bảo tồn chim tự nhiên lớn nhất miền Bắc - Ảnh: THÀNH NAM",
+     "w": 1280,
+     "h": 796
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-6.jpg",
+     "caption": "Khoảng 20 năm trở lại đây, các loài chim trời như cò, vạc, le le, mòng két, bói cá... tìm về cư ngụ ngày một đông đúc, nâng tổng số lượng cá thể lên tới khoảng 50.000 con - Ảnh: THUNG NHAM",
+     "w": 1174,
+     "h": 674
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-7.jpg",
+     "caption": "Hình ảnh chim hoang dã bay rợp trời ở Thung Nham mỗi khi chiều về - Ảnh: THUNG NHAM",
+     "w": 1280,
+     "h": 798
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-8.jpg",
+     "caption": "Trong \"vương quốc\" đa loài tại Thung Nham, cò là loài chiếm số lượng áp đảo với những đàn lớn trắng xóa cả một góc rừng - Ảnh: THÀNH NAM",
+     "w": 990,
+     "h": 594
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-9.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 753
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-10.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 849
+    },
+    {
+     "src": "img/2026-12-07/578480a90370-11.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 781
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 0
+    },
+    {
+     "t": "p",
+     "text": "Đến Ninh Bình, ngoài tham quan những điểm du lịch nổi tiếng như Tràng An, cố đô Hoa Lư, Bái Đính, Tam Cốc - Bích Động... vườn chim Thung Nham (phường Nam Hoa Lư, tỉnh Ninh Bình) cũng là một điểm đến không thể bỏ qua."
+    },
+    {
+     "t": "p",
+     "text": "Vườn chim Thung Nham hiện có trên 40 loài chim cư ngụ, là \"ngôi nhà\" an toàn cho khoảng 50.000 con chim."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi độ chiều tà, du khách về đây ngỡ ngàng trước khung cảnh hàng vạn cánh chim bay rợp trời, đậu kín vách đá, cành cây, trong đó có loài chim quý hiếm ghi tên trong Sách đỏ Việt Nam ."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Với tổng diện tích khoảng 334,2ha (trong đó có 19ha rừng nguyên sinh), Thung Nham hiện là mái nhà chung của hơn 40 loài chim, 109 loài thực vật cùng 150 loài động vật đa dạng - Ảnh: THÀNH NAM"
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "img",
+     "i": 10
+    },
+    {
+     "t": "img",
+     "i": 11
+    },
+    {
+     "t": "p",
+     "text": "Đặc biệt, vườn chim hiện đang bảo tồn hai loài chim cực kỳ quý hiếm được ghi tên trong Sách đỏ Việt Nam là hằng hạc (cò nhạn) và hồng hoàng. Trong ảnh là chim hằng hạc - Ảnh: THÀNH NAM"
+    }
+   ]
+  },
+  {
+   "id": "f937552f75bd",
+   "order": 5,
+   "slug": "quoc-gia-nao-o-dong-nam-a-thuong-tien-cho-nguoi-dan-doc-sach",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Quốc gia nào ở Đông Nam Á thưởng tiền cho người dân đọc sách?",
+   "sapo": "Ngoài chương trình khuyến khích người dân đọc sách bằng điểm thưởng, quốc gia này còn sở hữu nhiều đặc điểm thú vị về văn hóa, giáo dục và kinh tế",
+   "author": "Hoàng Linh",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/quoc-gia-nao-o-dong-nam-a-thuong-tien-cho-nguoi-dan-doc-sach-2582150.html",
+   "published": "2026-12-06T22:05:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 739,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/f937552f75bd-lead.jpg",
+     "caption": "",
+     "w": 960,
+     "h": 503
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Quốc gia nào ở Đông Nam Á đã thưởng tiền cho người dân đọc sách?"
+    },
+    {
+     "t": "li",
+     "text": "Malaysia 0% Singapore 0% Thái Lan 0% Indonesia 0% Chính xác Tháng 9/2026, Singapore triển khai chương trình ReadSG nhằm khuyến khích người dân hình thành thói quen đọc sách. Theo chương trình, mỗi phiên đọc sách kéo dài ít nhất 15 phút được ghi nhận sẽ giúp người tham gia nhận 20 xu thưởng ảo. Khi tích lũy đủ 1.000 xu, tương đương 50 phiên đọc, người tham gia có thể đổi lấy 1 đô la Singapore. Chương trình do Hội đồng Thư viện Quốc gia Singapore triển khai. Mục tiêu không phải giúp người dân kiếm tiền từ việc đọc mà là khuyến khích họ dành thời gian cho những nội dung dài, tăng khả năng tập trung và tư duy phản biện. 2. Đặc điểm địa lý nào sau đây mô tả chính xác nhất về Singapore? Quốc đảo nằm ở phía nam bán đảo Mã Lai, gồm một đảo chính và nhiều đảo nhỏ xung quanh 0% Quốc gia nằm sâu trong đất liền Đông Nam Á, không có đường bờ biển và giáp nhiều nước láng giềng 0% Quốc gia quần đảo nằm ở phía đông bán đảo Đông Dương, gồm hàng nghìn hòn đảo lớn nhỏ 0% Quốc gia nằm trên bán đảo Mã Lai, có lãnh thổ kéo dài từ phía bắc xuống phía nam bán đảo 0% Chính xác Singapore là một quốc đảo ở Đông Nam Á, nằm ngoài khơi phía nam bán đảo Mã Lai, được ngăn cách với Malaysia bởi eo biển Johor. Lãnh thổ nước này gồm đảo chính Singapore và nhiều đảo nhỏ xung quanh. Singapore cũng là một quốc gia thành phố (city-state). 3. Singapore có bao nhiêu ngôn ngữ chính thức? Hai ngôn ngữ: tiếng Anh, tiếng Quan thoại 0% Ba ngôn ngữ: tiếng Anh, tiếng Quan thoại và tiếng Mã Lai 0% Bốn ngôn ngữ: tiếng Anh, tiếng Quan thoại, tiếng Mã Lai và tiếng Tamil 0% Năm ngôn ngữ: tiếng Anh, tiếng Quan thoại, tiếng Mã Lai, tiếng Tamil và tiếng Hindi 0% Chính xác Theo Hiến pháp Singapore, bốn ngôn ngữ chính thức của quốc gia này là tiếng Anh, tiếng Hoa phổ thông (Mandarin), tiếng Mã Lai và tiếng Tamil. Trong đó, tiếng Mã Lai là ngôn ngữ quốc gia. Sự đa dạng ngôn ngữ phản ánh đặc điểm xã hội đa sắc tộc của Singapore, với các cộng đồng người Hoa, người Mã Lai, người Ấn Độ và những nhóm dân cư khác cùng sinh sống. Tiếng Anh được sử dụng rộng rãi trong giáo dục, kinh doanh và hành chính, đóng vai trò kết nối các cộng đồng. 4. Học sinh Singapore đứng thứ mấy Đông Nam Á về điểm đọc hiểu trong PISA 2025? Thứ nhất 0% Thứ hai 0% Thứ ba 0% Thứ tư 0% Chính xác Học sinh Singapore đạt điểm đọc hiểu trung bình cao nhất trong số các quốc gia và nền kinh tế tham gia PISA 2025, với 535 điểm. Đứng thứ hai ở Đông Nam Á là Brunei - 426 điểm, các quốc gia còn lại đều có điểm trung bình dưới 400. PISA là Chương trình đánh giá học sinh quốc tế do Tổ chức Hợp tác và Phát triển Kinh tế (OECD) tổ chức, nhằm đánh giá năng lực của học sinh 15 tuổi trong các lĩnh vực khoa học, đọc hiểu, toán học và giải quyết vấn đề bằng máy tính. Kỳ đánh giá năm 2025 có hơn 760.000 học sinh đến từ 91 quốc gia và nền kinh tế tham gia. Điểm đọc hiểu trung bình của các nước OECD là 461. 5. Singapore cùng với nước nào ở Đông Nam Á thuộc nhóm có mức thu nhập cao? Brunei 0% Malaysia 0% Thái Lan 0% Indonesia 0% Chính xác Ngân hàng Thế giới phân loại các nền kinh tế thành bốn nhóm thu nhập dựa trên tổng thu nhập quốc dân (GNI) bình quân đầu người, tính theo phương pháp Atlas. Theo phân loại áp dụng từ ngày 1/7/2026, dựa trên dữ liệu năm 2025, các nền kinh tế có GNI bình quân đầu người trên 14.375 USD thuộc nhóm thu nhập cao. Tại Đông Nam Á, Singapore đạt 81.760 USD và Brunei đạt 34.790 USD, là hai nền kinh tế thuộc nhóm này. Tin cùng chuyên mục Tin mới"
+    }
+   ]
+  },
+  {
+   "id": "aa715e6f4851",
+   "order": 6,
+   "slug": "cong-than-mieu-o-vinh-long-tho-ca-rai-ca",
+   "section": "kham-pha-the-gioi",
+   "section_name": "Khám phá thế giới",
+   "emoji": "🌏",
+   "title": "Công Thần Miếu ở Vĩnh Long thờ cả… rái cá",
+   "sapo": "Rái cá vốn là loài mò tôm bắt cá, nhưng tại Công Thần Miếu ở Vĩnh Long lại mang danh \"nhị đại tướng quân\", có đến hai sắc phong của triều Nguyễn. Vì sao?",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/cong-than-mieu-o-vinh-long-tho-ca-rai-ca-185261205195817104.htm",
+   "published": "2026-12-06T00:45:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 444,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/aa715e6f4851-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/aa715e6f4851-0.jpg",
+     "caption": "Công Thần Miếu thờ cả nhân thần và nhiên thần",
+     "w": 1280,
+     "h": 1791
+    },
+    {
+     "src": "img/2026-12-07/aa715e6f4851-1.jpg",
+     "caption": "Miếu có kiến trúc kiểu đình làng Nam bộ, kèo cột đều bằng gỗ quý",
+     "w": 960,
+     "h": 692
+    },
+    {
+     "src": "img/2026-12-07/aa715e6f4851-2.jpg",
+     "caption": "Công Thần Miếu ở Vĩnh Long, nằm bên dòng sông Cổ Chiên",
+     "w": 1280,
+     "h": 905
+    },
+    {
+     "src": "img/2026-12-07/aa715e6f4851-3.jpg",
+     "caption": "Khung cảnh khuôn viên Miếu, đặc trưng kiến trúc đình làng Nam bộ",
+     "w": 1280,
+     "h": 1618
+    },
+    {
+     "src": "img/2026-12-07/aa715e6f4851-4.jpg",
+     "caption": "Tên “Công Thần Miếu” chỉ có từ năm 1918, khi miếu được dựng lại dưới thời Pháp. Miếu Hội Đồng đã bị phá năm 1867",
+     "w": 1280,
+     "h": 932
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Trong số các vị thần được thờ tại Công Thần Miếu ở Vĩnh Long (P.Thanh Đức), có một danh xưng nghe rất oai: \"Đông nam sát hải Nhị đại tướng quân chi thần\". Thế nhưng, đây không phải hai vị tướng cầm quân đánh giặc mà là hai… thần rái cá."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Theo tín ngưỡng dân gian miền Trung và Nam bộ, thần rái cá còn được gọi là Lang Lại, Lang Thát đại tướng quân. Giai thoại kể, khi Nguyễn Ánh bị quân Tây Sơn truy đuổi, hai con rái cá đã dẫn đường hoặc quẫy đuôi xóa dấu chân trên bãi cát, khiến quân truy đuổi mất dấu. Sau khi trở thành vua Gia Long, ông đã phong thần cho hai con vật cứu mạng mình."
+    },
+    {
+     "t": "p",
+     "text": "Trong tín ngưỡng cư dân sông nước, rái cá còn được thờ như một vị thủy thần che chở ngư dân. Công Thần Miếu hiện lưu giữ hai sắc phong dành cho thần rái cá."
+    },
+    {
+     "t": "p",
+     "text": "Điều thú vị là thần rái cá được thờ cùng những nhân vật nổi tiếng có công mở đất phương Nam như Nguyễn Hữu Cảnh , Trần Thượng Xuyên, Nguyễn Cư Trinh…, và các vị thần khác như Thiên Y A Na, Long Vương, Hà Bá, Bạch Mã."
+    },
+    {
+     "t": "p",
+     "text": "Từng có chuyện truyền rằng miếu thờ 85 vị công thần. Ngay trong miếu còn có câu đối năm 1918 nhắc \"bát thập ngũ nguyên huân\". Thực ra, 85 là số tờ sắc, dành cho 34 thần hiệu, gồm 21 nhân thần (người có công được thờ làm thần) và 13 nhiên thần (thần gắn với thiên nhiên, sông núi…)."
+    },
+    {
+     "t": "p",
+     "text": "Sắc phong là văn bản có ấn vua, ban danh hiệu cho thần. Bốn đời ông Từ gồm Thìn, Sổ, Ky, Hiếu từng ăn ngủ tại miếu để canh giữ 85 tờ sắc phong này. Theo Báo Lao Động , năm 2000, một khách tham quan ngỏ ý mua một đạo sắc với giá 10.000 USD nhưng ông Tám Khải, cố vấn Ban quản lý Công Thần Miếu, từ chối."
+    },
+    {
+     "t": "p",
+     "text": "Tiền thân miếu là Miếu Hội Đồng, dựng khoảng năm 1836 để quan tỉnh tế lễ. Năm 1867, sau khi Pháp chiếm Vĩnh Long, miếu bị tháo dỡ, 85 sắc được đưa về đình Thiềng Đức cất giữ. Năm 1918, chính quyền thuộc địa cho phép lập lại miếu và mang tên mới Công Thần Linh Miếu."
+    },
+    {
+     "t": "p",
+     "text": "Miếu mang dáng dấp đình Nam bộ: mái ngói âm dương, chánh điện khung gỗ tứ trụ, hoành phi, câu đối sơn son thếp vàng. Võ ca phía trước có sân khấu hát bội. Bộ sắc gốc nay được giữ trong khung thép, có camera giám sát."
+    }
+   ]
+  },
+  {
+   "id": "9656b3137c35",
+   "order": 7,
+   "slug": "pham-van-mach-lap-ky-tich-vo-dich-the-gioi-o-tuoi-50",
+   "section": "the-thao-dep",
+   "section_name": "Thể thao đẹp",
+   "emoji": "⚽",
+   "title": "Phạm Văn Mách lập kỳ tích vô địch thế giới ở tuổi 50",
+   "sapo": "(Dân trí) - Lực sĩ Phạm Văn Mách giành Huy chương vàng (HCV) hạng 55kg nam tại Giải vô địch thể hình và fitness thế giới 2026 ở Vientiane (Lào).",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/the-thao/pham-van-mach-lap-ky-tich-vo-dich-the-gioi-o-tuoi-50-20261206163838689.htm",
+   "published": "2026-12-06T09:44:14+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 396,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/9656b3137c35-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/9656b3137c35-0.jpg",
+     "caption": "Phạm Văn Mách ăn mừng chức vô địch thế giới lần thứ 8 tại Vientiane (Lào) vào ngày 6/12 (Ảnh: WBPF Vietnam).",
+     "w": 640,
+     "h": 376
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Lực sĩ Phạm Văn Mách giành Huy chương vàng (HCV) hạng 55kg nam tại Giải vô địch thể hình và fitness thế giới 2026 ở Vientiane (Lào)."
+    },
+    {
+     "t": "p",
+     "text": "Ở hạng cân 55kg nam tại giải đấu lần thứ 17 này, đoàn thể thao Việt Nam có hai đại diện tranh tài là Phạm Văn Mách và Lê Hồng Phong."
+    },
+    {
+     "t": "p",
+     "text": "Dù bước sang tuổi 50 nhưng Phạm Văn Mách vẫn xuất sắc giành HCV ở hạng cân này. Trong khi đó, lực sĩ Lê Hồng Phong giành Huy chương đồng (HCĐ)."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Đây là lần thứ 8 Phạm Văn Mách vô địch thế giới trong sự nghiệp và là lần thứ ba liên tiếp anh đăng quang tại hệ thống giải đấu này. Đáng chú ý, dù đã bước sang tuổi 50, anh vẫn tranh tài ở hạng cân thông thường dành cho nam trưởng thành, thay vì nội dung Masters dành cho các vận động viên lớn tuổi."
+    },
+    {
+     "t": "p",
+     "text": "Phạm Văn Mách lần đầu vô địch thế giới vào năm 2001 tại Myanmar, khi mới 25 tuổi. Sau đó, anh tiếp tục đăng quang vào các năm 2009 (UAE), 2010 (Ấn Độ), 2014 (Ấn Độ), 2017 (Mông Cổ), 2023 (Hàn Quốc), 2025 (Indonesia) và 2026 (Lào).."
+    },
+    {
+     "t": "p",
+     "text": "Tấm HCV này càng có ý nghĩa hơn khi vào hôm 22/11 vừa qua, Phạm Văn Mách chỉ giành Huy chương bạc (HCB) hạng cân sở trường tại Đại hội Thể thao toàn quốc lần thứ 10, khi thua lực sĩ Phạm Văn Phước."
+    },
+    {
+     "t": "p",
+     "text": "Phạm Văn Mách đã dành gần nửa năm chuẩn bị cho hai giải đấu quan trọng trong năm nay. Anh phải duy trì chế độ tập luyện và siết cơ nghiêm ngặt để đạt trạng thái hình thể tốt nhất."
+    },
+    {
+     "t": "p",
+     "text": "Tính đến ngày 6/12, đoàn thể thao Việt Nam giành 4 HCV, 1 HCB và 3 HCĐ. Ngoài Phạm Văn Mách, Nguyễn Công Danh và Hoàng Ngọc Định lần lượt vô địch nội dung thể hình nam trẻ trên 75kg và đến 75kg. Nguyễn Thị Kim Dung giành HCV nội dung fitness nữ đến 1,65m."
+    },
+    {
+     "t": "p",
+     "text": "Hồ Huy Bình giành HCB hạng 70kg nam, trong khi Lê Hồng Phong, Nguyễn Anh Thông và Tô Lan Nhi mang về ba HCĐ cho đội tuyển Việt Nam."
+    },
+    {
+     "t": "p",
+     "text": "Theo lịch công bố của ban tổ chức, giải lần thứ 17 diễn ra từ ngày 3/12 đến 9/12 tại Vientiane (Lào)."
+    }
+   ]
+  },
+  {
+   "id": "f8cf112ee57c",
+   "order": 8,
+   "slug": "cac-nha-khoa-hoc-che-tao-robot-an-duoc-va-no-ky-la-dung-nhu",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Các nhà khoa học chế tạo robot ăn được, và nó kỳ lạ đúng như tên gọi",
+   "sapo": "Một trong những cách robot có thể giúp ích nhiều nhất cho con người chúng ta là đến được những nơi con người khó tiếp cận – chẳng hạn những khu vực bị thiên tai tàn phá, hoặc những vùng xa xôi cách biệt với thế giới văn minh, có khí hậu khắc nghiệt.",
+   "author": "David Nield",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds",
+   "published": "2026-12-06T11:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 992,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "Scientists Built an Edible Robot, And It's Just as Weird as It Sounds",
+   "images": [
+    {
+     "src": "img/2026-12-07/f8cf112ee57c-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-07/f8cf112ee57c-0.jpg",
+     "caption": "Thiết kế của chú robot nhỏ. (Yu và cộng sự, Nat. Commun., 2026)",
+     "w": 600,
+     "h": 319
+    },
+    {
+     "src": "img/2026-12-07/f8cf112ee57c-1.jpg",
+     "caption": "Robot này có thể được dùng ở vùng thiên tai hoặc để tiêm vắc-xin cho động vật hoang dã. (Yu và cộng sự, Nat. Commun., 2026)",
+     "w": 600,
+     "h": 272
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Một trong những cách robot có thể giúp ích nhiều nhất cho con người chúng ta là đến được những nơi con người khó tiếp cận – chẳng hạn những khu vực bị thiên tai tàn phá, hoặc những vùng xa xôi cách biệt với thế giới văn minh, có khí hậu khắc nghiệt."
+    },
+    {
+     "t": "p",
+     "text": "Thử thách khi đưa robot đến những nơi này, nơi chúng có thể mang theo thực phẩm, nước uống và thuốc men, là làm sao trang bị cho chúng đủ năng lượng và máy móc di động để có thể thực hiện chuyến đi."
+    },
+    {
+     "t": "p",
+     "text": "Giờ đây, các nhà nghiên cứu từ Trung Quốc và Nhật Bản đã nghĩ ra một giải pháp khá sáng tạo: một con robot được làm từ vật liệu ăn được."
+    },
+    {
+     "t": "p",
+     "text": "Con robot này có thể tự cung cấp năng lượng bằng nhiên liệu dễ phân hủy sinh học, không để lại rác điện tử nào trên mặt đất, và có thể được chính những người nó đến giúp ăn luôn – một giải pháp vừa sạch vừa thông minh. Chi tiết về thiết kế của nó đã được công bố trên tạp chí Nature Communications."
+    },
+    {
+     "t": "p",
+     "text": "\"Phương pháp được đề xuất mang lại giải pháp bền vững, ít tác động đến môi trường cho các ứng dụng như tiêm vắc-xin cho động vật hoang dã và cung cấp lương thực cứu trợ khẩn cấp, từ đó giảm thiểu dấu chân sinh thái của việc triển khai robot trong những môi trường nhạy cảm,\" các nhà nghiên cứu viết trong bài báo công bố."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Loại máy này được gọi là robot tensegrity (tensegrity robot), nơi các bộ phận cứng và mềm được lắp ghép lại với nhau để tạo ra một thứ vừa nhẹ vừa chắc chắn – một con robot không dễ bị vỡ vụn."
+    },
+    {
+     "t": "p",
+     "text": "Các thanh cứng được làm từ bánh quy dạng thanh ăn được, còn các tấm liên kết chúng lại với nhau được làm từ hỗn hợp gelatin và glycerol. Kết quả cuối cùng là một chú robot nhỏ, có nhiều mặt hình học, có thể lăn qua các loại địa hình."
+    },
+    {
+     "t": "p",
+     "text": "Đối với \"động cơ\" bên trong, các nhà nghiên cứu đã kết hợp axit citric và baking soda (muối nở). Khi có áp lực từ bên ngoài tác động để kích hoạt robot, nước sẽ được giải phóng: nước này trộn với axit citric và baking soda tạo ra những luồng khí carbon dioxide."
+    },
+    {
+     "t": "p",
+     "text": "Những luồng khí phun ra ngắt quãng này đẩy robot tiến về phía trước, và một van thỉnh thoảng sẽ xả hết lượng khí carbon dioxide đã tích tụ để áp lực có thể dồn lại từ đầu."
+    },
+    {
+     "t": "p",
+     "text": "\"Hệ thống này là sự kết hợp giữa hóa học thực phẩm, robot mềm (soft robotics) và cơ học tensegrity, giúp chuyển đổi từ những robot truyền thống chỉ đơn thuần vận chuyển thực phẩm sang các hệ thống robot tích hợp, nơi chính bản thân chiếc máy cũng là nguồn dinh dưỡng,\" các nhà nghiên cứu viết."
+    },
+    {
+     "t": "p",
+     "text": "Có thể bạn đã nhận ra một hạn chế của thiết bị này: nó không thể điều khiển hướng đi. Robot có thể được cài đặt để di chuyển theo một hướng nhất định, nhưng khi đã bắt đầu hành trình, hướng đi đó sẽ không thể thay đổi."
+    },
+    {
+     "t": "p",
+     "text": "Về lâu dài, các nhà nghiên cứu đề xuất có thể thêm các cảm biến ăn được (edible sensors), giúp robot cảm nhận được vật cản và đổi hướng khi cần."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Hơn nữa, cách thiết kế của robot ăn được này khiến hình dạng của nó không cố định. Tùy vào việc máy cần làm, nó có thể được làm đơn giản hơn hoặc phức tạp hơn để phù hợp với từng tình huống cụ thể."
+    },
+    {
+     "t": "p",
+     "text": "\"Ngoài hiệu quả sử dụng khối lượng ăn được, thiết kế của chúng tôi còn có khả năng mở rộng về cấu trúc,\" các nhà nghiên cứu viết. \"Khung thiết kế không bị bó buộc vào một cấu hình cố định mà có thể được tổng quát hóa thành các khung chịu lực căng (tensegrity) với 3, 4 hoặc 6 thanh chịu nén, tùy theo độ phức tạp của nhiệm vụ.\""
+    },
+    {
+     "t": "p",
+     "text": "Hãy tưởng tượng một người sống sót sau động đất bị kẹt dưới đống đổ nát, và được robot như thế này mang thức ăn cần thiết đến. Hoặc những con vật sống trong hoang dã được nhận vắc xin và thuốc nhờ một chú robot ăn được biết lăn đi."
+    },
+    {
+     "t": "p",
+     "text": "Trong các thí nghiệm trên chuột, các nhà nghiên cứu không thấy có tác hại nào khi chuột ăn robot này. Ở phiên bản mẫu (prototype) được tạo ra cho nghiên cứu, robot chứa khoảng 1.075 calo, tương đương khoảng 11-12 quả táo."
+    },
+    {
+     "t": "p",
+     "text": "Bên cạnh việc phát triển hệ thống tự tránh vật cản và phản hồi tích hợp sẵn (về mặt kỹ thuật gọi là hệ thống vòng kín - closed-loop), các nhà nghiên cứu còn muốn tìm cách chứng minh robot này an toàn để con người ăn được (hiện tại nó chỉ mới được thử nghiệm trên chuột)."
+    },
+    {
+     "t": "p",
+     "text": "\"Nghiên cứu này giới thiệu một robot khung chịu lực căng (tensegrity) ăn được, tự cấp năng lượng, vận hành bằng màng, có khả năng di chuyển bằng cách lăn trên mặt đất,\" các nhà nghiên cứu viết."
+    },
+    {
+     "t": "p",
+     "text": "\"Trước khi những phát hiện này có thể được áp dụng cho các môi trường hoạt động rộng hơn, cần có thêm nghiên cứu để tích hợp các cảm biến ăn được và kiến trúc điều khiển vòng kín, điều này sẽ cho phép kích hoạt theo chương trình tại các vị trí cụ thể trên màng.\""
+    },
+    {
+     "t": "p",
+     "text": "Bài viết này đã được Peter Dockrill kiểm chứng và biên tập. Tuy chúng tôi luôn tự hào về quy trình làm việc của mình, nhưng chúng tôi vẫn chỉ là con người. Nếu bạn phát hiện sai sót, xin hãy cho chúng tôi biết."
+    }
+   ]
+  },
+  {
+   "id": "634bd12363d6",
+   "order": 9,
+   "slug": "long-bo-cap-da-truyen-cam-hung-cho-thiet-bi-phat-hien-benh-h",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Lông bọ cạp đã truyền cảm hứng cho thiết bị phát hiện bệnh hô hấp",
+   "sapo": "Bằng cách bắt chước những chiếc lông siêu nhạy giúp bọ cạp săn mồi trong bóng tối, cảm biến này có thể phát hiện dấu hiệu bệnh phổi chỉ từ một hơi thở.",
+   "author": "Larissa G. Capella",
+   "source_name": "Science News Explores",
+   "source_url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+   "published": "2026-12-04T11:30:00+07:00",
+   "lang": "vi-dich",
+   "score": 8,
+   "words": 1537,
+   "translated": true,
+   "translated_from": "Science News Explores",
+   "title_original": "Scorpion hairs inspired a device that detects breathing problems",
+   "images": [
+    {
+     "src": "img/2026-12-07/634bd12363d6-lead.jpg",
+     "caption": "",
+     "w": 1030,
+     "h": 580
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Hãy thử tưởng tượng việc săn mồi trong bóng tối hoàn toàn. Bạn không có đèn pin hay kính nhìn đêm. Bạn cũng không thể đánh hơi con mồi hay nghe tiếng bước chân của nó. Vậy làm sao để tìm ra nó? Nếu bạn là một con bọ cạp, bạn sẽ dùng những chiếc lông đặc biệt để phát hiện những thay đổi rất nhỏ trong luồng không khí, báo hiệu có sự chuyển động. Lấy cảm hứng từ những chiếc lông đó, các kỹ sư đã thiết kế ra một thiết bị siêu nhạy, có thể một ngày nào đó sẽ giúp phát hiện sớm dấu hiệu bệnh phổi."
+    },
+    {
+     "t": "p",
+     "text": "Bọ cạp có hai phần phụ lớn ở phía trước, giống như gọng kìm. Được gọi là pedipalps (PEH-dih-palps), chúng được bao phủ bởi hàng chục chiếc lông nhỏ. Những chiếc lông này có tên riêng: trichobothria (Try-koh-BOTH-ree-uh). Mỗi chiếc lông nằm trong một ổ hình chiếc cốc và chỉ có thể uốn theo một hướng duy nhất. Khi có một sinh vật nào đó ở gần — chẳng hạn như một con bướm đêm — di chuyển, nó sẽ tạo ra một luồng không khí nhỏ thoảng qua. Những chiếc lông của bọ cạp uốn lại để phản ứng, giúp nó cảm nhận được sự di chuyển đó."
+    },
+    {
+     "t": "p",
+     "text": "\"Nếu bạn thổi một thứ gì đó từ một hướng, một số lông sẽ bị uốn nhiều nhất, trong khi những lông khác uốn ít hơn,\" ông Douglas Gaffin, tại Đại học Oklahoma ở thành phố Oklahoma, giải thích. \"Nếu bạn nhìn qua kính hiển vi, bạn chỉ cần thở ra là có thể thấy những chiếc lông đó di chuyển.\" Là một nhà sinh học, ông không tham gia vào nghiên cứu mới này. Nhưng ông là chuyên gia về cách bọ cạp cảm nhận thế giới xung quanh."
+    },
+    {
+     "t": "p",
+     "text": "Nhờ có những chiếc lông uốn theo nhiều hướng khác nhau, \"bạn có thể biết khá chính xác con bướm đêm đang ở đâu,\" ông Gaffin giải thích. Và lông của bọ cạp rất nhạy."
+    },
+    {
+     "t": "p",
+     "text": "Thiết bị mới này là một phiên bản nhân tạo của những chiếc lông đó. \"Cảm biến của chúng tôi hoạt động như một chiếc lông sinh học (bionic hair) có thể 'cảm nhận' được những luồng không khí và chuyển động nhỏ nhất,\" ông Bo Li cho biết. Ông là kỹ sư thiết kế cảm biến tại Đại học Jilin ở Trung Quốc. \"Chúng tôi bị cuốn hút bởi cách thiên nhiên tối ưu hóa những cấu trúc lông này để 'nhìn thấy' thế giới qua gió.\" Một lợi ích khác: chúng hầu như không tiêu tốn năng lượng."
+    },
+    {
+     "t": "h",
+     "text": "Một chiếc lông đi lệch hướng"
+    },
+    {
+     "t": "p",
+     "text": "Nhóm của ông Li gọi thiết bị này là BNAS, viết tắt của cảm biến luồng khí mô phỏng thần kinh sinh học (biomimetic neuromorphic airflow sensor). Biomimetic (BY-oh-mih-MET-ik) có nghĩa là nó bắt chước một sinh vật sống. Neuromorphic (Noo-roh-MOR-fik) có nghĩa là nó hoạt động giống như một tế bào thần kinh (neuron). Đó là loại tế bào mang tín hiệu đi qua hệ thần kinh."
+    },
+    {
+     "t": "p",
+     "text": "Các cảm biến truyền thống — như máy đo nhịp tim hay bộ điều chỉnh nhiệt độ — luôn luôn quan sát hoặc lắng nghe. Chúng kiểm tra tín hiệu liên tục, hàng ngàn lần mỗi giây. Cách làm này tiêu tốn nhiều năng lượng. Cảm biến mới hoạt động khác hẳn. Giống như một tế bào thần kinh thật, nó ở trạng thái nghỉ cho đến khi phát hiện ra điều gì đó. Chỉ khi đó, nó mới gửi đi một xung điện nhanh — cũng giống như cách một tế bào thần kinh gửi tín hiệu đến não."
+    },
+    {
+     "t": "p",
+     "text": "Trong một hệ thần kinh thật, các tế bào thần kinh chỉ gửi tín hiệu đến não khi chúng nhận được một kích thích cảm giác mạnh hơn một ngưỡng nhất định, ông Yiran Chen giải thích. Kỹ sư này thiết kế cảm biến tại Đại học Duke ở Durham, bang North Carolina. Hãy nghĩ về tế bào thần kinh giống như một cái công tắc đèn. Không có gì xảy ra cho đến khi bạn bấm đủ mạnh để bật nó lên."
+    },
+    {
+     "t": "p",
+     "text": "Nhờ hoạt động theo cách này, cảm biến mới nhanh hơn, hiệu quả hơn và nhạy hơn nhiều so với các cảm biến luồng khí khác (như dây đai đo ngực hay máy theo dõi âm thanh mà các bệnh viện hiện đang dùng). Cảm biến này có kích cỡ khoảng bằng một cục tẩy bút chì. Một trục giống như lông tóc nối với một đế mềm dẻo được chứa đầy gel. Lớp gel đó có khả năng dẫn điện."
+    },
+    {
+     "t": "p",
+     "text": "Nhóm nghiên cứu của Li đã xếp 12 cảm biến cỡ cục tẩy này thành một lưới. Khi một luồng không khí làm uốn một chiếc lông từ bất kỳ hướng nào, phần gốc của nó sẽ ép vào lớp gel. Điều này làm các ion — những hạt mang điện tích — bị nén lại gần nhau bên trong gel. Điều đó tạo ra một xung điện ngắn, rồi truyền tới bảng mạch dẻo nơi cảm biến được gắn vào. Từ đó, tín hiệu được đưa vào một thuật toán trí tuệ nhân tạo (AI) chạy trên một máy tính kết nối với nó."
+    },
+    {
+     "t": "h",
+     "text": "Thở hắt, thở gấp"
+    },
+    {
+     "t": "p",
+     "text": "Để kiểm tra khả năng của cảm biến trong việc phát hiện các vấn đề về hô hấp, nhóm của Li đã gắn nó vào một chiếc khẩu trang. Cảm biến được đặt rất gần mũi và miệng của người đeo."
+    },
+    {
+     "t": "p",
+     "text": "Sáu người đã thở vào đó. Ba người trong số họ được chẩn đoán mắc bệnh COPD, viết tắt của bệnh phổi tắc nghẽn mạn tính (chronic obstructive pulmonary disease). Căn bệnh này làm hẹp đường thở trong phổi. Ba người tình nguyện còn lại là người khỏe mạnh. Nhóm ba người này đã thở vào cảm biến cả khi nghỉ ngơi và khi chạy bộ trên máy chạy bộ."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi tình trạng để lại một dấu hiệu hơi khác nhau trong luồng không khí. Người mắc COPD thở khó khăn và hỗn loạn hơn so với hơi thở khỏe mạnh lúc nghỉ ngơi. Người khỏe mạnh khi chạy lại tạo ra một kiểu hơi thở khác."
+    },
+    {
+     "t": "p",
+     "text": "Từ sáu người tham gia, cảm biến đã thu thập được tổng cộng 105 mẫu hơi thở. Các nhà nghiên cứu đã dùng những tín hiệu đó để huấn luyện một thuật toán AI. Nó đã học cách phân loại cả ba kiểu thở với độ chính xác 95,56%."
+    },
+    {
+     "t": "p",
+     "text": "Kết quả nghiên cứu được công bố ngày 20 tháng 8 trên tạp chí Proceedings of the National Academy of Sciences."
+    },
+    {
+     "t": "h",
+     "text": "Bạn có câu hỏi khoa học nào không? Chúng tôi có thể giúp bạn!"
+    },
+    {
+     "t": "h",
+     "text": "Một hơi thở trong lành"
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu chưa thử nghiệm xem cảm biến của họ có hoạt động tốt ở khoảng cách xa hơn không (ví dụ khi không có khẩu trang giữ nó sát mũi và miệng). Nhưng họ hy vọng một ngày nào đó công nghệ này có thể giúp mọi người theo dõi hơi thở của mình tại nhà."
+    },
+    {
+     "t": "p",
+     "text": "Hãy tưởng tượng bạn đang đeo một chiếc khẩu trang có thể gửi dữ liệu về hơi thở của bạn tới điện thoại qua kết nối không dây. Nó sẽ cảnh báo bạn hoặc bác sĩ khi có điều gì đó bất thường."
+    },
+    {
+     "t": "p",
+     "text": "Các thiết bị theo dõi hiện nay dựa vào những tín hiệu gián tiếp để nắm bắt hơi thở. Ví dụ, dây đai quanh ngực có thể nhận biết lồng ngực phồng lên xẹp xuống. Nhưng chúng thường bỏ lỡ sự xáo trộn ẩn giấu trong từng nhịp thở - những dấu hiệu có thể cảnh báo bệnh từ sớm."
+    },
+    {
+     "t": "p",
+     "text": "Khác với các thiết bị theo dõi khác, thiết bị mới này ghi lại được những kiểu luồng khí tinh tế, chuyển động chậm trong hơi thở, Li cho biết. Điều đó có thể mang lại một cách phát hiện sớm, không cần can thiệp vào cơ thể, đối với các bệnh như bệnh phổi tắc nghẽn mạn tính (COPD) và hen suyễn. Để biến một thiết bị y tế từ mẫu thử trong phòng thí nghiệm thành công cụ dùng được trong thực tế thường cần nhiều năm thử nghiệm."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu đã có kế hoạch thu nhỏ cảm biến của mình và tích hợp trực tiếp trí tuệ nhân tạo (AI) vào trong đó. Thay vì gửi dữ liệu tới điện thoại hay máy tính, thiết bị có thể tự phân tích hơi thở của bạn và đưa ra cảnh báo khi cần thiết."
+    },
+    {
+     "t": "p",
+     "text": "\"Tự nhiên là kỹ sư vĩ đại nhất trên Trái Đất,\" Li nói. \"Hàng triệu năm tiến hóa đã giải quyết những vấn đề phức tạp về vật lý và cảm nhận mà chúng ta chỉ mới bắt đầu giải mã. Nếu bạn luôn tò mò và quan sát kỹ thế giới sinh học - cho dù đó là một con bọ cạp đang săn mồi trong bóng tối hay một chiếc lá sen đẩy nước ra xa - bạn sẽ tìm thấy nguồn cảm hứng vô tận.\""
+    }
+   ]
+  },
+  {
+   "id": "47fddd3c842d",
+   "order": 10,
+   "slug": "nhung-vien-da-co-bi-an-nay-co-the-da-lam-thay-doi-qua-trinh",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Những viên đá cổ bí ẩn này có thể đã làm thay đổi quá trình tiến hóa của con người. Đây là lý do",
+   "sapo": "Trong một hang động ở Israel, một bộ sưu tập đá nhiều màu sắc kỳ lạ có thể quan trọng hơn chúng ta nghĩ.",
+   "author": "Michael Irving",
+   "source_name": "ScienceAlert",
+   "source_url": "https://www.sciencealert.com/these-mysterious-ancient-stones-may-have-altered-human-evolution-heres-why",
+   "published": "2026-12-06T13:00:00+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 1261,
+   "translated": true,
+   "translated_from": "ScienceAlert",
+   "title_original": "These Mysterious Ancient Stones May Have Altered Human Evolution. Here's Why.",
+   "images": [
+    {
+     "src": "img/2026-12-07/47fddd3c842d-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "img/2026-12-07/47fddd3c842d-0.jpg",
+     "caption": "Một số viên đá được tìm thấy trong hang Qesem. (Barkai và cộng sự, Evolutionary Anthropology, 2026)",
+     "w": 780,
+     "h": 773
+    },
+    {
+     "src": "img/2026-12-07/47fddd3c842d-1.jpg",
+     "caption": "Một công cụ bằng đá có đặc điểm địa chất bất thường gắn trong đó. (Barkai và cộng sự, Evolutionary Anthropology, 2026)",
+     "w": 469,
+     "h": 368
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Trong một hang động ở Israel, một bộ sưu tập đá nhiều màu sắc kỳ lạ có thể quan trọng hơn chúng ta nghĩ."
+    },
+    {
+     "t": "p",
+     "text": "Hàng trăm nghìn năm trước, những viên đá này có thể đã làm thay đổi tiến trình tiến hóa của con người."
+    },
+    {
+     "t": "p",
+     "text": "Chúng, cùng với những đồ vật tương tự khác, có thể đã đóng vai trò quan trọng trong việc con người phát triển trí nhớ về các sự kiện đã trải qua (episodic memory), ý thức về bản thân, và những trải nghiệm xã hội được chia sẻ cùng nhau."
+    },
+    {
+     "t": "p",
+     "text": "Đó là theo một giả thuyết mới được các nhà nghiên cứu tại Đại học Tel Aviv ở Israel và Đại học Oxford ở Vương quốc Anh đưa ra."
+    },
+    {
+     "t": "p",
+     "text": "Nhóm nghiên cứu cho rằng những viên đá này có thể là một ví dụ sớm của một hành vi mà con người ngày nay vẫn còn thực hiện: thu thập đồ lưu niệm để giúp ghi nhớ những trải nghiệm trong quá khứ."
+    },
+    {
+     "t": "p",
+     "text": "\"Con người thu thập và giữ lại các đồ vật để ghi nhớ. Chúng ta nhặt những viên đá từ một nơi có thể sẽ không bao giờ quay lại, vỏ sò từ một chuyến đi biển mà chúng ta muốn nhớ, hay những đồ vật được truyền lại từ người thân yêu,\" các nhà nghiên cứu viết."
+    },
+    {
+     "t": "p",
+     "text": "\"Chúng tôi cho rằng những tập quán lưu giữ đồ vật kỷ niệm như vậy đã có từ rất lâu, và khi chúng trở thành một phần quen thuộc trong đời sống của con người thời sơ khai, chúng đã tạo ra một môi trường văn hóa (cultural niche) làm thay đổi áp lực chọn lọc đối với trí nhớ về cuộc đời bản thân (autobiographical memory) và ý thức về bản thân.\""
+    },
+    {
+     "t": "p",
+     "text": "Dù rất thú vị, đây vẫn là một tuyên bố táo bạo, cần có những bằng chứng chặt chẽ để chứng minh. Mặc dù các nhà nghiên cứu cũng công nhận rằng có thể đây là một lập luận còn khá xa vời, họ vẫn đưa ra hai ví dụ từ chính công trình khảo cổ của mình tại vùng Levant."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Chẳng hạn, tại hang Qesem ở Israel, người ta đã tìm thấy 17 viên đá nhỏ có kích thước, màu sắc và hình dạng khác nhau, được thu thập trong khoảng từ 200.000 đến 400.000 năm trước."
+    },
+    {
+     "t": "p",
+     "text": "Sự đa dạng của chúng cho thấy chúng được mang về từ nhiều nơi khác nhau bên ngoài hang động – và khác với những công cụ được tìm thấy cùng chúng, những viên đá này dường như không có mục đích sử dụng thực tế nào."
+    },
+    {
+     "t": "p",
+     "text": "Tại các di chỉ khảo cổ khác ở Israel, người ta tìm thấy những công cụ đặc biệt. Một số có hóa thạch hoặc đá tinh thể (geode) ở chính giữa, giống như đồ trang trí. Những cái khác thực ra còn lâu đời hơn nhiều so với lớp đất nơi chúng được tìm thấy, có vẻ như đã bị thất lạc rồi được người đời sau tìm lại - và những người này không chỉ dùng lại chúng mà còn \"nâng niu, giữ gìn\" chúng như đồ cổ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Vậy vì sao người cổ xưa ở vùng đất này lại thu thập những vật này? Các nhà nghiên cứu đưa ra giả thuyết rằng lý do cũng giống như ngày nay người ta mang về nhà một con sò biển đẹp hay mua một miếng nam châm ở cửa hàng lưu niệm nào đó."
+    },
+    {
+     "t": "p",
+     "text": "Và dù ban đầu những vật này có thể được giữ lại chỉ vì chúng đẹp mắt, nhưng sau đó chúng có thể đã mang một vai trò quan trọng hơn."
+    },
+    {
+     "t": "p",
+     "text": "\"Khi người cổ xưa mang một hòn đá nhiều màu hay một công cụ cũ mà họ tìm được ngoài tự nhiên về hang của mình, vật đó có thể đã giúp họ nhớ về một sự kiện hay cuộc gặp gỡ quan trọng trong suốt cuộc đời,\" tác giả chính của nghiên cứu, ông Yoav Ram, nhà sinh học tại Đại học Tel Aviv, cho biết."
+    },
+    {
+     "t": "p",
+     "text": "\"Theo cách này, những vật lưu niệm có thể đã trở thành một loại 'thiết bị lưu trữ ký ức bên ngoài' (external memory device), giúp thúc đẩy sự phát triển của các cơ chế trong não bộ chịu trách nhiệm cho ký ức cá nhân - điều rất đặc trưng ở con người và rất quan trọng trong việc hình thành bản sắc của chúng ta.\""
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu cho rằng loại vật lưu niệm này có thể giúp trí nhớ của người cổ xưa theo nhiều cách khác nhau. Một là, kiểu \"du hành thời gian trong tâm trí\" cần có khi hồi tưởng lại ký ức có thể khiến não bộ mất nhiều công sức - nhưng một vật thể thật có thể đưa ra những gợi ý giúp việc này dễ dàng hơn."
+    },
+    {
+     "t": "p",
+     "text": "Chúng cũng có thể giúp xác thực ký ức, giúp một người phân biệt được điều gì đã thực sự xảy ra và điều gì chỉ là tưởng tượng. Việc xác thực này cũng áp dụng được với người khác - bạn có thể cho ai đó xem vật của mình như một bằng chứng rằng chuyện gì đó đã thực sự xảy ra."
+    },
+    {
+     "t": "p",
+     "text": "Và công sức bỏ ra một cách có chủ ý để giữ gìn, mang theo và bảo quản một vật lưu niệm có thể giúp củng cố một ký ức mà nếu không thì có thể đã phai nhạt dần."
+    },
+    {
+     "t": "p",
+     "text": "Nhóm nghiên cứu cho rằng, qua nhiều thế hệ, việc giữ lại những vật lưu niệm kiểu này có thể đã giúp người cổ xưa xây dựng nên ý thức về bản thân và ký ức cá nhân."
+    },
+    {
+     "t": "p",
+     "text": "\"Nếu việc dựa vào các vật làm dấu để gợi nhớ và kiểm tra nguồn gốc giúp cải thiện hiệu quả trong các việc xã hội cần đến sự tin cậy, thì việc thường xuyên sử dụng các vật lưu niệm, qua thời gian rất dài, có thể đã chọn lọc ra những cơ chế thần kinh gắn kết chi tiết của từng ký ức với các gợi ý từ bên ngoài và đánh giá nguồn gốc của chúng - điều này phù hợp với các bằng chứng về tính linh hoạt của não bộ và sự tương tác giữa gen và văn hóa,\" các nhà nghiên cứu viết."
+    },
+    {
+     "t": "p",
+     "text": "Vì nghiên cứu này còn mang tính suy đoán, nhóm nghiên cứu nhấn mạnh rằng đây vẫn chỉ là một giả thuyết cần được kiểm chứng thêm."
+    },
+    {
+     "t": "p",
+     "text": "Việc này có thể thực hiện bằng cách tìm thêm các khám phá khảo cổ, cũng như các nghiên cứu về hành vi và thần kinh học nhằm tìm hiểu xem những vật lưu giữ mang tính cá nhân có thực sự giúp cải thiện trí nhớ và khả năng thích ứng của hệ thần kinh (neural plasticity) hay không."
+    },
+    {
+     "t": "p",
+     "text": "Dù thế nào, đây cũng là một điều thú vị để suy ngẫm vào lần tới khi bạn cảm thấy cái cảm giác quen thuộc của con người: muốn mang về nhà một hòn đá đẹp nào đó."
+    },
+    {
+     "t": "p",
+     "text": "Nghiên cứu này được công bố trên tạp chí Evolutionary Anthropology."
+    },
+    {
+     "t": "p",
+     "text": "Bài viết này được kiểm chứng thông tin bởi Peter Dockrill và biên tập bởi Peter Dockrill. Mặc dù chúng tôi tự hào về quy trình làm việc của mình, chúng tôi cũng chỉ là con người. Nếu bạn phát hiện lỗi sai, xin hãy cho chúng tôi biết."
+    }
+   ]
+  },
+  {
+   "id": "ad8ab30bcfe6",
+   "order": 11,
+   "slug": "thang-tram-cua-am-thanh-robot",
+   "section": "kham-pha-khoa-hoc",
+   "section_name": "Khám phá khoa học",
+   "emoji": "🔬",
+   "title": "Thăng trầm của âm thanh robot",
+   "sapo": "Những âm thanh robot dễ thương đang làm thay đổi cách con người tin tưởng, đánh giá và cả đầu tư tiền cho robot ngoài đời thực, biến tiếng ồn công nghiệp chói tai thành âm thanh ấm áp, cuốn hút như một nhân vật.",
+   "author": "Naomi Fitter",
+   "source_name": "IEEE Spectrum",
+   "source_url": "https://spectrum.ieee.org/robot-sounds",
+   "published": "2026-12-05T14:00:01+07:00",
+   "lang": "vi-dich",
+   "score": 7,
+   "words": 1552,
+   "translated": true,
+   "translated_from": "IEEE Spectrum",
+   "title_original": "The Ups and Downs of Robot Sounds",
+   "images": [
+    {
+     "src": "img/2026-12-07/ad8ab30bcfe6-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 600
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Một số robot được yêu thích nhất trong phim khoa học viễn tưởng không dùng lời nói để giao tiếp. Thay vào đó, những robot như R2-D2, WALL-E và Iron Giant dựa vào âm thanh chức năng (tiếng bíp, tiếng rè rè), âm thanh biến đổi (phiên bản đã thay đổi của âm thanh khác), và âm thanh cảm xúc (những giai điệu báo hiệu cảm giác như vui hay buồn). Những tiếng bíp bốp, âm điệu và giai điệu này có thể dễ thương và đáng yêu, nhưng chúng cũng có những lợi ích thực tế, điều mà chúng tôi đang tìm hiểu tại Phòng thí nghiệm Social Haptics, Assistive Robotics, and Embodiment (SHARE) của tôi tại Đại học Oregon State."
+    },
+    {
+     "t": "h",
+     "text": "Những robot công nghiệp đáng yêu"
+    },
+    {
+     "t": "p",
+     "text": "Mẹo nhỏ chơi cờ caro: luôn bắt đầu bằng ô ở giữa. Naomi Fitter"
+    },
+    {
+     "t": "p",
+     "text": "Một trong những robot đầu tiên ở phòng thí nghiệm của tôi là một cánh tay robot giá rẻ có thể chơi cờ caro với người chơi, nhằm tìm hiểu cách con người phản ứng với robot trong lúc chơi đùa tinh nghịch. Với kiểu robot đơn giản như vậy, chúng tôi không muốn cho nó nói chuyện bằng lời trong lúc chơi, nên đã thiết kế các thí nghiệm để kiểm tra những cách giao tiếp bằng âm thanh khác của robot. Chúng tôi dự đoán việc thay đổi âm thanh tự nhiên của robot sẽ ảnh hưởng đến cảm giác về sự thân thiện của nó, nhưng lại bất ngờ khi thấy nó còn làm tăng điểm đánh giá về năng lực và sự thoải mái từ những người quan sát."
+    },
+    {
+     "t": "p",
+     "text": "Chúng tôi còn ngạc nhiên hơn ở vòng nghiên cứu tiếp theo, khi vô tình tạo ra có thể là con robot công nghiệp đáng yêu nhất thế giới. Chúng tôi đã thay đổi âm thanh của một robot UR5e, làm cho nó có âm vực ngày càng cao hơn qua từng vòng thử nghiệm. Càng làm chúng tôi ngạc nhiên hơn là chúng tôi không hề tìm được giới hạn cho sự dễ thương \"vô tình\" này, điều mà chúng tôi đo bằng cách để người dùng đánh giá mức năng lượng, sự vui vẻ và sự ấm áp của robot. Chúng tôi chắc chắn rằng đến một lúc nào đó, âm vực cao sẽ chuyển từ dễ thương sang khó chịu, nhưng có vẻ như nó chỉ càng lúc càng dễ thương hơn."
+    },
+    {
+     "t": "p",
+     "text": "Những kết quả ban đầu này khiến chúng tôi thắc mắc tại sao không có nhiều nhà nghiên cứu robot nghĩ đến âm thanh phi ngôn ngữ của robot, và đưa nó vào thiết kế robot theo cách phong phú và có ích hơn so với chỉ là tiếng chuông báo lùi hay cảnh báo trạng thái hoạt động."
+    },
+    {
+     "t": "p",
+     "text": "Vì quá hào hứng với phát hiện này, chúng tôi quyết định rằng dù việc thay đổi âm thanh tự nhiên của robot là một điểm khởi đầu tốt, mục tiêu của chúng tôi nên là biến mọi robot thành WALL-E. Hoặc có thể không phải mọi robot, nhưng ít nhất là nhiều loại robot cá nhân, robot dịch vụ và robot công nghiệp. Chúng tôi chọn các video về robot thuộc từng loại và hợp tác với các nhà thiết kế âm thanh để \"làm mới\" âm thanh của robot, đặt ra những câu hỏi quan trọng cho họ như: \"Bạn có thể biến âm thanh của robot này từ tiếng rít chói tai của mấy cái mô-tơ rẻ tiền khiến tai tôi muốn chảy máu, thành thứ gì đó làm tim tôi tràn đầy niềm vui không?\" Sau đó, chúng tôi đem những kết quả \"dễ chịu hơn\" này đi kiểm tra. Việc \"biến robot thành WALL-E\" này (hay nói cách trang trọng hơn, là đưa vào âm thanh \"giống nhân vật\" kết hợp âm thanh chức năng như tiếng \"ting\" của thang máy với âm thanh thể hiện cảm xúc) đã giúp tăng điểm đánh giá về sự vui vẻ, thân thiện và năng lực của robot ở tất cả các robot mà chúng tôi nghiên cứu."
+    },
+    {
+     "t": "h",
+     "text": "Từ âm thanh tốt hơn đến lợi nhuận"
+    },
+    {
+     "t": "p",
+     "text": "Bây giờ, nếu bạn là một nhà nghiên cứu robot chính hiệu đang thắc mắc điều này có ý nghĩa gì với tiếng ồn chói tai của con robot yêu thích của bạn, hoặc một người kinh doanh robot đang thắc mắc điều này có ảnh hưởng gì đến doanh thu sản phẩm của bạn không, thì đừng lo! Chúng tôi cũng có câu trả lời cho bạn. Một kiểu âm thanh mà chúng tôi đã thử thay đổi trong nghiên cứu là tiếng bánh xe của robot TurtleBot 2 lăn trên sàn bê tông - một âm thanh quen thuộc và khó chịu. Với sự giúp đỡ của một nhà thiết kế âm thanh, chúng tôi đã cho thấy việc thêm âm thanh dễ chịu, giống nhân vật vào những âm thanh khó chịu tự nhiên của robot có thể cải thiện cảm nhận về sự vui vẻ, mức năng lượng và sự thân thiện của nó. Không có nhà thiết kế âm thanh trong nhóm của bạn? Bạn vẫn có thể cải thiện robot TurtleBot của mình bằng mã nguồn mở từ bài báo RA-L năm 2022 của chúng tôi. Và với những người kinh doanh lo lắng về lợi nhuận đầu tư, chúng tôi còn phát hiện rằng việc bổ sung âm thanh cho robot có thể làm tăng giá trị tài chính của nó."
+    },
+    {
+     "t": "p",
+     "text": "Dù tốt hay xấu, giao tiếp bằng lời nói vẫn là điều phổ biến ở nhiều hệ thống robot, đặc biệt là robot hình người. Đây có phải là một ý tưởng tốt không? Hay là chúng ta mất đi điều gì khi dùng lời nói đầy đủ thay vì âm thanh phi ngôn ngữ giống nhân vật? Có thể người ta nghĩ rằng lời nói sẽ khiến con người kỳ vọng cao hơn, hoặc ngược lại, sự rõ ràng của lời nói mang lại lợi thế lớn. Nghiên cứu của chúng tôi thực sự ủng hộ cả hai giả thuyết này. Chúng tôi cho những người tham gia nghiên cứu xem video một robot Stretch RE2 nhặt đồ vật, kèm âm thanh giống nhân vật (phi ngôn ngữ) hoặc kèm lời nói. Kết quả cho thấy nếu chỉ nhìn vào ý kiến của mọi người ngay sau khi xem mỗi video, thì điểm đánh giá về năng lực và sự tin tưởng dành cho robot có lời nói là cao nhất. Nhưng nếu nhìn vào sự thay đổi trong cảm nhận về robot theo thời gian ở mỗi trường hợp âm thanh, chúng ta thấy ban đầu người xem đánh giá quá cao năng lực và độ tin cậy của robot có lời nói. Lời nói dễ hiểu đối với con người vì con người cũng dùng lời nói để giao tiếp, nhưng ở trường hợp âm thanh phi ngôn ngữ, mức độ thất vọng lại ít hơn, có thể vì ấn tượng về khả năng của robot đã được đánh giá đúng mức hơn ngay từ đầu."
+    },
+    {
+     "t": "p",
+     "text": "Chỉ cần một tiếng \"zboop\" nhỏ là đủ để con người không cảm thấy thất vọng với những robot tầm tầm. Naomi Fitter"
+    },
+    {
+     "t": "p",
+     "text": "Cho dù bạn là người làm trong ngành rô-bốt học hay chỉ đơn giản là tò mò về robot, những phát hiện về âm thanh robot này có thể giúp bạn nhìn nhận âm thanh tự nhiên và âm thanh được chỉnh sửa của robot theo một cách mới. Chỉ riêng âm thanh phi ngôn ngữ, dưới nhiều hình thức khác nhau, thực sự có thể cải thiện nhiều khía cạnh của hệ thống robot, từ sự ấm áp trong giao tiếp xã hội đến cảm giác về năng lực và giá trị của robot."
+    },
+    {
+     "t": "p",
+     "text": "Khi xem xét sự đánh đổi giữa âm thanh phi ngôn ngữ và âm thanh ngôn ngữ của robot, giao tiếp bằng lời nói có thể rất hữu ích trong các tương tác ngắn, đặc biệt khi cần truyền đạt nhiều thông tin thật nhanh. Nhưng âm thanh phi ngôn ngữ của robot lại giúp duy trì những ấn tượng tích cực và nhất quán hơn về robot theo thời gian. Chúng tôi hy vọng những phát hiện này sẽ giúp các nhà thiết kế robot cân nhắc kỹ hơn trước khi mặc định chọn giao tiếp bằng lời nói, điều rất phổ biến ở các robot xã hội, robot cá nhân và robot dịch vụ. Chúng tôi mong chờ một tương lai với sự đa dạng phong phú hơn về âm thanh trong thiết kế robot, có thể sẽ kết nối những ký ức về các robot đáng yêu trên màn ảnh với những trải nghiệm hàng ngày của chúng ta cùng những người bạn robot."
+    },
+    {
+     "t": "li",
+     "text": "Dự đoán tương lai bằng AI và âm thanh, bắt đầu từ robot ngoài không gian ›"
+    },
+    {
+     "t": "li",
+     "text": "AI và robot nên có âm thanh giống robot ›"
+    },
+    {
+     "t": "li",
+     "text": "Những gì robot Astro của Amazon đã dạy tôi về việc trao cho robot một \"tâm hồn\" ›"
+    },
+    {
+     "t": "li",
+     "text": "Naomi Fitter (@naughtybutnerdy) • Ảnh và video trên Instagram ›"
+    },
+    {
+     "t": "li",
+     "text": "Naomi T. Fitter, Tiến sĩ ›"
+    },
+    {
+     "t": "li",
+     "text": "Naomi Fitter | Khoa Kỹ thuật | Đại học Bang Oregon ›"
+    }
+   ]
+  },
+  {
+   "id": "27b7da8510dc",
+   "order": 12,
+   "slug": "nghien-cuu-moi-gau-nuoc-co-the-song-sot-hon-1-000-nam-tren-s",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Nghiên cứu mới: Gấu nước có thể sống sót hơn 1.000 năm trên sao Hỏa",
+   "sapo": "Nhờ khả năng ngủ đông và chịu đựng môi trường khắc nghiệt, gấu nước có thể tồn tại hơn 1.000 năm trên sao Hỏa.",
+   "author": "ANH THƯ",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/nghien-cuu-moi-gau-nuoc-co-the-song-sot-hon-1000-nam-tren-sao-hoa-100261204115116314.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 8,
+   "words": 427,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/27b7da8510dc-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/27b7da8510dc-0.jpg",
+     "caption": "Gấu nước nổi tiếng với khả năng chịu đựng môi trường khắc nghiệt - Ảnh: TECH EXPLORIST",
+     "w": 800,
+     "h": 446
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Nghiên cứu, công bố trên tạp chí Astrobiology , cho thấy gấu nước (tardigrade) có khả năng duy trì trạng thái ngủ đông trong thời gian rất dài dưới những điều kiện mô phỏng môi trường sao Hỏa."
+    },
+    {
+     "t": "p",
+     "text": "Khi môi trường thiếu nước, gấu nước cuộn tròn cơ thể thành dạng cầu, giúp giảm hoạt động sinh học và tăng khả năng chống chịu nhiệt độ cực đoan, bức xạ và tình trạng khô hạn, theo trang space.com ngày 4-12."
+    },
+    {
+     "t": "p",
+     "text": "Nhóm nghiên cứu tại Đại học bang Pennsylvania (Mỹ) thử nghiệm trên khoảng 6.000 con gấu nước đã mất nước, đặt chúng trong các môi trường mô phỏng điều kiện trên Trái đất và sao Hỏa trong 28 ngày."
+    },
+    {
+     "t": "p",
+     "text": "Sau đó, các cá thể được bổ sung nước trong 24 giờ để đánh giá khả năng sống sót. Kết quả cho thấy khí quyển mô phỏng sao Hỏa không gây ảnh hưởng đáng kể đến gấu nước."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, bức xạ và đất bề mặt sao Hỏa lại là những thách thức lớn. Khi tiếp xúc đồng thời với đất mô phỏng và bức xạ, phần lớn gấu nước không thể sống sót."
+    },
+    {
+     "t": "p",
+     "text": "Việc rửa sạch đất trước khi thử nghiệm giúp cải thiện khả năng tồn tại, cho thấy một số thành phần trong đất có thể gây độc."
+    },
+    {
+     "t": "p",
+     "text": "Đáng chú ý, nhóm nghiên cứu sử dụng mức bức xạ lên tới 6.000 Gray, tương đương khoảng gấp đôi lượng bức xạ mà bề mặt sao Hỏa có thể tích lũy trong 39.000 năm. Mức này được lựa chọn vì đây là liều bức xạ gây chết cao nhất từng ghi nhận đối với gấu nước ở trạng thái ngủ đông."
+    },
+    {
+     "t": "p",
+     "text": "Từ dữ liệu thí nghiệm, các nhà khoa học xây dựng mô hình thống kê và ước tính gấu nước mất nước có thể duy trì trạng thái ngủ đông trên sao Hỏa hơn 1.000 năm nếu được che chắn đầy đủ khỏi tia cực tím."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, chúng vẫn khó sống sót khi được bổ sung nước trong môi trường đất sao Hỏa chưa qua xử lý."
+    },
+    {
+     "t": "p",
+     "text": "Các nhà nghiên cứu lưu ý đất mô phỏng chưa hoàn toàn giống đất thật trên sao Hỏa và thí nghiệm chưa bao quát mọi điều kiện trên hành tinh này."
+    },
+    {
+     "t": "p",
+     "text": "Dù vậy, kết quả giúp làm rõ khả năng sinh tồn của sinh vật Trái đất trong môi trường ngoài hành tinh, đồng thời cung cấp thêm dữ liệu quan trọng cho nghiên cứu bảo vệ sự sống trong các sứ mệnh thám hiểm không gian."
+    }
+   ]
+  },
+  {
+   "id": "5015ae90e9af",
+   "order": 13,
+   "slug": "noi-bat-tuan-qua-khoanh-khac-gau-nau-bat-ngo-tan-cong-va-an",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Nổi bật tuần qua: Khoảnh khắc gấu nâu bất ngờ tấn công và ăn thịt đồng loại",
+   "sapo": "(Dân trí) - Hệ thống bẫy ảnh đã ghi lại được khoảnh khắc hiếm gặp khi một con gấu nâu bất ngờ tấn công và ăn thịt đồng loại nhỏ hơn. Đoạn video là một trong",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/khoa-hoc/noi-bat-tuan-qua-khoanh-khac-gau-nau-bat-ngo-tan-cong-va-an-thit-dong-loai-20261206055053985.htm",
+   "published": "2026-12-06T09:17:56+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1466,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/5015ae90e9af-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Hệ thống bẫy ảnh đã ghi lại được khoảnh khắc hiếm gặp khi một con gấu nâu bất ngờ tấn công và ăn thịt đồng loại nhỏ hơn. Đoạn video là một trong những khoảnh khắc về động vật nổi bật tuần qua."
+    },
+    {
+     "t": "p",
+     "text": "Khoảnh khắc gấu nâu tấn công và ăn thịt đồng loại"
+    },
+    {
+     "t": "p",
+     "text": "Đoạn video do bẫy ảnh ghi lại cho thấy khoảnh khắc một con gấu nâu bất ngờ tấn công và ăn thịt đồng loại nhỏ hơn."
+    },
+    {
+     "t": "p",
+     "text": "Tấn công và ăn thịt đồng loại không phải là hành vi phổ biến của loài gấu nâu. Gấu trưởng thành thường tấn công gấu nhỏ hơn để cướp thức ăn, hoặc trong trường hợp mật độ gấu tăng cao khiến nguồn thức ăn khan hiếm, gấu nâu cũng sẽ tấn công và ăn thịt đồng loại có kích thước nhỏ hơn. Tuy nhiên, điều này không thường xuyên xảy ra."
+    },
+    {
+     "t": "p",
+     "text": "Phổ biến hơn là trường hợp gấu nâu giết và ăn thịt gấu non không phải con của chúng để buộc gấu cái phải giao phối trở lại."
+    },
+    {
+     "t": "p",
+     "text": "Hổ âm thầm tiếp cận linh dương và cái kết"
+    },
+    {
+     "t": "p",
+     "text": "Hổ đã thể hiện được kỹ năng săn mồi thượng thừa của mình khi âm thầm áp sát một con linh dương bò lam. Mỗi khi con linh dương bò lam nhấc đầu lên để cảnh giác và quan sát xung quanh, hổ lập tức nằm ép mình xuống sát đất để lẩn trốn. Con hổ cứ tiếp tục di chuyển như vậy cho đến khi đến gần con mồi."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên, khi khoảng cách giữa 2 bên đã được rút ngắn lại, linh dương bò lam đã phát hiện ra kẻ săn mồi và lập tức bỏ chạy, khiến chuyến đi săn của hổ thất bại."
+    },
+    {
+     "t": "p",
+     "text": "Người đàn ông cố gắng chống cự khi bị cá sấu tấn công"
+    },
+    {
+     "t": "p",
+     "text": "Một người đàn ông khi đang bơi ở bãi biển trên đảo Cozumel (Mexico) đã bất ngờ bị một con cá sấu tấn công và kéo xuống nước."
+    },
+    {
+     "t": "p",
+     "text": "Video do nhân chứng ghi lại cho thấy người đàn ông cố gắng chống cự, trong khi những người khác có mặt trên bãi biển ném giày dép, ghế và các đồ vật vào con cá sấu cho đến khi nó nhả người đàn ông ra."
+    },
+    {
+     "t": "p",
+     "text": "Truyền thông địa phương cho biết người đàn ông đã bị con cá sấu cắn đứt 2 ngón tay."
+    },
+    {
+     "t": "p",
+     "text": "Vụ tai nạn một lần nữa làm dấy lên lo ngại về việc cá sấu xuất hiện gần các bãi biển du lịch ở Mexico. Tháng trước, một vận động viên Ironman bị cá sấu cắn gần một khách sạn trên cùng đảo."
+    },
+    {
+     "t": "p",
+     "text": "Trâu rừng xuất hiện làm gián đoạn bữa ăn của bầy sư tử"
+    },
+    {
+     "t": "p",
+     "text": "Trong khi bầy sư tử đang thưởng thức bữa ăn sau chuyến đi săn, một con trâu rừng cỡ lớn đã bất ngờ tiến đến với thái độ đầy đe dọa."
+    },
+    {
+     "t": "p",
+     "text": "Sau chuyến đi săn thành công, dường như bầy sư tử không muốn tiếp tục mất quá nhiều sức để đối đầu với trâu rừng nên chấp nhận rời đi, tạm thời bỏ dở bữa ăn của mình."
+    },
+    {
+     "t": "p",
+     "text": "Trăn vùng vẫy tìm cách thoát khỏi hàm cá sấu"
+    },
+    {
+     "t": "p",
+     "text": "Trăn đá châu Phi là loài vật săn mồi to lớn và hung dữ tại châu Phi. Tuy nhiên, khi nó vô tình đi vào khu vực đầm lầy, trăn đá lại trở thành con mồi của cá sấu."
+    },
+    {
+     "t": "p",
+     "text": "Đoạn video cho thấy con trăn đã cố gắng vùng vẫy để tìm cách thoát khỏi hàm cá sấu. Nhưng với một kẻ đi săn đáng sợ như cá sấu, việc để con mồi trốn thoát khi đã nằm trong miệng của mình là điều hiếm khi xảy ra."
+    },
+    {
+     "t": "p",
+     "text": "Chó nhà được đồng loại giải cứu khi bị báo hoa mai tấn công"
+    },
+    {
+     "t": "p",
+     "text": "Đoạn video do camera giám sát ghi lại tại một khu dân cư ở thành phố Haridwar (Ấn Độ), cho thấy một con báo hoa mai âm thầm tiếp cận và tấn công chó nhà trong đêm."
+    },
+    {
+     "t": "p",
+     "text": "Con báo di chuyển lặng lẽ đến mức chó, vốn là loài động vật nổi tiếng thính tai, cũng không thể phát hiện ra. Khi bị báo tấn công, con chó đã cố gắng vùng vẫy để tìm cách giải thoát."
+    },
+    {
+     "t": "p",
+     "text": "Những con chó nhà ở xung quanh khi nghe thấy tiếng động lớn đã chạy đến để hỗ trợ cho đồng loại. Bị đàn chó nhà bao vây và chống trả, báo hoa mai đã buộc phải bỏ lại con mồi để rời đi."
+    },
+    {
+     "t": "p",
+     "text": "Trâu rừng đáp trả sau khi bị voi đá vào đầu"
+    },
+    {
+     "t": "p",
+     "text": "Con voi tìm cách đuổi đàn trâu rừng ra khỏi lãnh thổ của mình bằng cách đá vào đầu của trâu và rời đi. Tuy nhiên, trâu lập tức đáp trả khi lao đến húc mạnh vào voi, khiến voi rú lên đau đớn."
+    },
+    {
+     "t": "p",
+     "text": "Con voi trong tình huống này chỉ là một cá thể chưa trưởng thành, nên sức mạnh và ngoại hình vẫn chưa vượt trội hoàn toàn so với trâu rừng."
+    },
+    {
+     "t": "p",
+     "text": "Trận chiến giữa thú ăn kiến khổng lồ và báo đốm"
+    },
+    {
+     "t": "p",
+     "text": "Thú ăn kiến khổng lồ là loài động vật có vú kích thước lớn, chuyên ăn côn trùng, phân bố tại Trung và Nam Mỹ."
+    },
+    {
+     "t": "p",
+     "text": "Thú ăn kiến ​​khổng lồ là loài thú ăn kiến lớn nhất trong phân bộ thú ăn kiến, thân dài 182-217cm và nặng 33-41 kg. Chúng có mõm thon dài, đuôi rậm, vuốt trước dài."
+    },
+    {
+     "t": "p",
+     "text": "Dù không có răng và thị lực kém, thú ăn kiến khổng lồ lại sở hữu móng vuốt sắc nhọn để chống lại những loài săn mồi, chẳng hạn như báo đốm. Đoạn video do bẫy ảnh ghi lại cuộc đụng độ giữa thú ăn kiến khổng lồ và báo đốm, cho thấy thú ăn kiến khổng lồ không phải là con mồi dễ săn."
+    },
+    {
+     "t": "p",
+     "text": "Phản ứng của voi hoang dã khi nhìn thấy bức tượng voi bên đường"
+    },
+    {
+     "t": "p",
+     "text": "Khi bắt gặp một bức tượng voi ven đường, con voi hoang dã đã đứng lại, dùng vòi sờ vào đầu bức tượng như hành động gửi lời chào đến “đồng loại” bé nhỏ."
+    },
+    {
+     "t": "p",
+     "text": "Người đàn ông liều mạng can ngăn hai con trâu đang húc nhau"
+    },
+    {
+     "t": "p",
+     "text": "Bất chấp việc hai con trâu húc nhau dữ dội, người đàn ông vẫn cố gắng tìm cách can ngăn hai con vật đang rất hung hăng. Hành động liều lĩnh của người đàn ông hoàn toàn có thể phải trả giá đắt nếu bị trâu húc trúng."
+    },
+    {
+     "t": "p",
+     "text": "Cuộc chạm trán chớp nhoáng giữa báo săn và linh miêu đồng cỏ"
+    },
+    {
+     "t": "p",
+     "text": "Dù thua kém hoàn toàn về kích thước lẫn sức mạnh, linh miêu đồng cỏ lại cho thấy sự chủ động và sẵn sàng cho một cuộc chiến sống còn khi đối mặt với báo săn. Có lẽ linh miêu đồng cỏ hiểu rằng chạy trốn khỏi báo săn - loài động vật chạy nhanh nhất thế giới - là điều bất khả thi."
+    },
+    {
+     "t": "p",
+     "text": "Sự hung dữ của linh miêu đồng cỏ đã khiến báo săn từ bỏ ý định tấn công nên không xảy ra cuộc đụng độ nào giữa hai con vật."
+    },
+    {
+     "t": "p",
+     "text": "Linh dương mất mạng vì không nhận ra bầy sư tử đang âm thầm tiếp cận"
+    },
+    {
+     "t": "p",
+     "text": "Bầy sư tử âm thầm tiếp cận linh dương đầu bò và lao ra tấn công bất ngờ khi khoảng cách đủ gần. Linh dương cố gắng chống cự, nhưng sự chênh lệch về sức mạnh và số lượng khiến linh dương không có cơ hội nào để sống sót."
+    },
+    {
+     "t": "p",
+     "text": "Hà mã bất lực khi bị voi xâm phạm lãnh thổ"
+    },
+    {
+     "t": "p",
+     "text": "Hà mã là loài động vật hung dữ và có tính lãnh thổ rất cao, sẵn sàng tấn công bất kỳ loài động vật nào xâm phạm lãnh thổ của chúng, cho dù đó là cá sấu sông Nile hay sư tử. Tuy nhiên, voi lại là trường hợp ngoại lệ, khi hà mã không đủ sức mạnh để xua đuổi những con voi to lớn, buộc chúng phải chấp nhận chia sẻ lãnh thổ của mình với voi."
+    },
+    {
+     "t": "p",
+     "text": "Mẹ con ngựa vằn lần lượt mất mạng bởi bầy sư tử"
+    },
+    {
+     "t": "p",
+     "text": "Không lâu sau khi ngựa vằn mẹ bị bầy sư tử giết chết, ngựa vằn con cũng đã phải chịu chung số phận khi không thể tự mình tìm đường thoát thân."
+    },
+    {
+     "t": "p",
+     "text": "Sư tử đơn độc tìm cách hạ gục trâu rừng cỡ lớn"
+    },
+    {
+     "t": "p",
+     "text": "Trâu rừng là một trong những con mồi yêu thích của sư tử. Tuy nhiên, để hạ gục một con trâu rừng trưởng thành đòi hỏi sự phối hợp ăn ý của cả bầy sư tử. Việc sư tử đơn độc có thể hạ gục trâu rừng là điều hiếm khi xảy ra."
+    }
+   ]
+  },
+  {
+   "id": "a2b7fae94203",
+   "order": 14,
+   "slug": "phat-hien-loai-thu-bi-an-quy-hiem-o-day-truong-son",
+   "section": "the-gioi-dong-vat",
+   "section_name": "Thế giới động vật",
+   "emoji": "🦈",
+   "title": "Phát hiện loài thú bí ẩn, quý hiếm ở dãy Trường Sơn",
+   "sapo": "(Dân trí) - Thỏ vằn Trường Sơn, loài thú ít khi xuất hiện, vừa được phát hiện trong tình trạng bị thương ở Hà Tĩnh. Con vật này đã được đưa đến cơ sở chuyên",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/khoa-hoc/phat-hien-loai-thu-bi-an-quy-hiem-o-day-truong-son-20261203180505001.htm",
+   "published": "2026-12-04T02:47:39+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 324,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/a2b7fae94203-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/a2b7fae94203-0.jpg",
+     "caption": "Thỏ vằn Trường Sơn được phát hiện trong tình trạng bị thương ở chân sau (Ảnh: Văn Nguyễn).",
+     "w": 825,
+     "h": 825
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "(Dân trí) - Thỏ vằn Trường Sơn, loài thú ít khi xuất hiện, vừa được phát hiện trong tình trạng bị thương ở Hà Tĩnh. Con vật này đã được đưa đến cơ sở chuyên môn để cứu hộ, chăm sóc."
+    },
+    {
+     "t": "p",
+     "text": "Ngày 3/12, đại diện Ban Quản lý rừng phòng hộ sông Ngàn Phố, tỉnh Hà Tĩnh cho biết trong quá trình tuần tra bảo vệ rừng, nhân viên thuộc đơn vị đã phát hiện một cá thể thỏ vằn Trường Sơn bị thương ở chân sau."
+    },
+    {
+     "t": "p",
+     "text": "Nhận thấy đây là loài động vật hoang dã quý hiếm, các nhân viên đã sơ cứu ban đầu và thông báo cho lực lượng chức năng."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Cá thể thỏ này sau đó được bàn giao cho Trạm Cứu hộ và Phát triển sinh vật thuộc Vườn quốc gia Vũ Quang, tỉnh Hà Tĩnh để điều trị, chăm sóc và bảo tồn. Việc bàn giao có sự chứng kiến của chính quyền địa phương và lực lượng kiểm lâm."
+    },
+    {
+     "t": "p",
+     "text": "Thỏ vằn Trường Sơn (tên khoa học Nesolagus timminsi) có bộ lông màu xám, với những sọc nâu sẫm chạy ngang lưng và hai bên thân. Đây là loài thú có vùng phân bố hẹp, chủ yếu được ghi nhận tại các khu rừng thuộc dãy Trường Sơn ở Việt Nam và Lào."
+    },
+    {
+     "t": "p",
+     "text": "Do có tập tính sống kín đáo, thường ẩn mình trong rừng rậm, loài này rất khó bắt gặp. Phần lớn ghi nhận về thỏ vằn Trường Sơn được thực hiện thông qua hệ thống bẫy ảnh. Vì thế, đời sống của loài này trong môi trường tự nhiên vẫn còn nhiều điều bí ẩn."
+    },
+    {
+     "t": "p",
+     "text": "Thỏ vằn Trường Sơn thuộc nhóm IB, danh mục động vật rừng nguy cấp, quý, hiếm được ưu tiên bảo vệ, nghiêm cấm khai thác, sử dụng vì mục đích thương mại. Loài này cũng được Liên minh Bảo tồn thiên nhiên quốc tế (IUCN) xếp vào nhóm nguy cấp."
+    }
+   ]
+  },
+  {
+   "id": "763097e64f9b",
+   "order": 15,
+   "slug": "ben-trong-lang-duy-nhat-quay-mat-huong-tay-bac-cua-vi-vua-tr",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn",
+   "sapo": "(Dân trí) - Nơi an nghỉ của vua Thiệu Trị là công trình duy nhất quay mặt về hướng Tây - Bắc, vốn ít được dùng trong kiến trúc cung điện và lăng tẩm thời",
+   "author": "Dân trí",
+   "source_name": "Dân Trí",
+   "source_url": "https://dantri.com.vn/du-lich/ben-trong-lang-duy-nhat-quay-mat-huong-tay-bac-cua-vi-vua-trieu-nguyen-20261204164407232.htm",
+   "published": "2026-12-06T05:37:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 793,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/763097e64f9b-0.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 1",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-1.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 2",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-2.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 3",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-3.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 4",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-4.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 5",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-5.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 6",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-6.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 7",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-7.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 8",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-8.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 9",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-9.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 10",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-10.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 11",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "src": "img/2026-12-07/763097e64f9b-11.jpg",
+     "caption": "Bên trong lăng duy nhất quay mặt hướng Tây - Bắc của vị vua triều Nguyễn - 12",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 0
+    },
+    {
+     "t": "p",
+     "text": "Nằm tại làng Cư Chánh, phường Thủy Xuân, thành phố Huế, Xương lăng – nơi an nghỉ của vua Thiệu Trị – đang là tâm điểm của dự án bảo tồn và trùng tu quy mô lớn. Theo nhà nghiên cứu Nguyễn Xuân Hoa, nguyên Giám đốc Sở Văn hóa - Thông tin tỉnh Thừa Thiên Huế cũ, công trình này sở hữu một chi tiết kiến trúc độc đáo khi là lăng tẩm duy nhất dưới thời Nguyễn quay mặt về hướng Tây - Bắc, phương hướng vốn hiếm khi được sử dụng trong kiến trúc cung điện và lăng miếu thời bấy giờ."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Quần thể lăng có tổng diện tích hơn 29ha, phân chia thành hai khu vực chính gồm nơi thờ cúng, tưởng niệm và khu vực mộ phần, cách nhau khoảng 100m theo hai trục gần như song song. Về phía Tây Nam của tổng thể còn hiện hữu lăng Hoàng thái hậu Từ Dũ (vợ vua Thiệu Trị), được xây dựng từ đầu thế kỷ XX."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Thông tin từ Trung tâm Bảo tồn Di tích Cố đô Huế cho biết, từ năm 2008 đến nay, khu vực thờ cúng và lăng Hoàng thái hậu Từ Dũ đã lần lượt được đầu tư bài bản, dần hoàn thiện diện mạo khang trang."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Bên trong điện Biểu Đức – nơi đặt bài vị thờ vua Thiệu Trị và hoàng hậu, nội thất được sơn son thếp vàng tinh xảo. Các bức hoành phi, câu đối tại đây được trang trí theo lối \"nhất thi, nhất họa\" (một bài thơ, một hình vẽ) hoặc \"nhất tự, nhất họa\" (một chữ, một hình), đậm dấu ấn nghệ thuật cung đình."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Tiếp nối các bước bảo tồn trước đó, từ tháng 12/2024, Trung tâm Bảo tồn Di tích Cố đô Huế chính thức triển khai giai đoạn 3 của dự án bảo tồn, tu bổ và phát huy giá trị tổng thể di tích lăng vua Thiệu Trị với tổng kinh phí hơn 60 tỷ đồng, dự kiến về đích vào cuối năm nay."
+    },
+    {
+     "t": "img",
+     "i": 6
+    },
+    {
+     "t": "p",
+     "text": "Trong giai đoạn này, các đơn vị thi công tập trung phục hồi và tôn tạo những hạng mục quan trọng như lầu Đức Hinh, Bi đình (nhà bia), cùng hệ thống sân vườn, hạ tầng kỹ thuật điện, nước và phòng cháy chữa cháy."
+    },
+    {
+     "t": "img",
+     "i": 7
+    },
+    {
+     "t": "p",
+     "text": "Đặc biệt, lầu Đức Hinh – công trình từng vùi lấp theo thời gian và chỉ còn lại dấu vết nền móng – nay đã được tái dựng kỳ công. Đội ngũ nghệ nhân đang gấp rút hoàn thiện từng chi tiết trang trí tinh xảo tại tầng 2 của công trình cũng như tại khu vực Bi đình."
+    },
+    {
+     "t": "img",
+     "i": 8
+    },
+    {
+     "t": "p",
+     "text": "Dù gặp không ít trở ngại từ điều kiện thời tiết bất lợi, quá trình trùng tu vẫn được duy trì khẩn trương nhằm đảm bảo tiến độ và gìn giữ tối đa nguyên bản của di tích."
+    },
+    {
+     "t": "img",
+     "i": 9
+    },
+    {
+     "t": "p",
+     "text": "Về kiến trúc tổng thể, khu vực huyệt mộ của vua Thiệu Trị mang nhiều nét tương đồng với lăng vua cha Minh Mạng. Các công trình được bố trí dọc theo trục thần đạo, từ trong ra ngoài lần lượt bao gồm Bửu Thành, hồ Ngưng Thúy (với ba chiếc cầu bắc qua là Chánh Trung, Đông Hòa, Tây Định), cùng hai cổng phường môn bằng đồng uy nghiêm ở hai đầu cầu Chánh Trung."
+    },
+    {
+     "t": "img",
+     "i": 10
+    },
+    {
+     "t": "p",
+     "text": "Trung tâm Bảo tồn Di tích Cố đô Huế ghi nhận, trong suốt chiều dài lịch sử, khu vực lăng mộ vua Thiệu Trị gần như giữ nguyên vẹn cấu trúc ban đầu, không chịu nhiều sự thay đổi hay chồng lấp kiến trúc từ các giai đoạn sau."
+    },
+    {
+     "t": "img",
+     "i": 11
+    },
+    {
+     "t": "p",
+     "text": "Vị trí Lăng vua Thiệu Trị tại phường Thủy Xuân, thành phố Huế (Ảnh: GoogleMaps)."
+    },
+    {
+     "t": "p",
+     "text": "Vua Thiệu Trị (tên thật là Nguyễn Phúc Miên Tông) là con trai trưởng của vua Minh Mạng. Lên ngôi ở tuổi 34 và trị vì trong 7 năm (1841-1847), ông băng hà khi mới 41 tuổi. Do thời gian trị vì ngắn, nhà vua chưa kịp chuẩn bị nơi an nghỉ cho mình trước khi qua đời."
+    },
+    {
+     "t": "p",
+     "text": "Sinh thời nổi tiếng là vị quân vương thương dân, khi lâm bệnh nặng, ông từng dặn dò người kế vị chọn vị trí xây lăng gần Kinh thành Huế, thiết kế đơn giản, tránh xây dựng đền đài quá lớn gây tổn hao tài lực của nhân dân và binh lính."
+    },
+    {
+     "t": "p",
+     "text": "Theo chỉ dụ đó, các thầy địa lý dưới triều vua Tự Đức đã chọn vùng đất tại chân dãy núi Thuận Đạo thuộc làng Cư Chánh. Xương lăng được khởi công vào tháng 2/1848, huy động lượng lớn binh lính và thợ thuyền, và chỉ hoàn thành toàn bộ sau 10 tháng thi công miệt mài."
+    }
+   ]
+  },
+  {
+   "id": "31b2655a8ee5",
+   "order": 16,
+   "slug": "hexe-the-gioi-phep-thuat",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "“Hexe - Thế giới phép thuật”",
+   "sapo": "Sau những siêu phẩm hoạt hình đình đám, “thế giới phép thuật” của nhà Walt Disney đã chính thức đổ bộ màn ảnh rộng Việt Nam với bộ phim hoạt hình dài thứ 65 của hãng có tựa đề “Hexe - Thế giới phép thuật” (tựa tiếng Anh: “Hexed”). Bộ phim mở ra chuyến phi",
+   "author": "Báo Hànộimới",
+   "source_name": "Hà Nội Mới",
+   "source_url": "https://hanoimoi.vn/hexe-the-gioi-phep-thuat-1769202.html",
+   "published": "2026-12-05T23:49:01+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 325,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/31b2655a8ee5-lead.jpg",
+     "caption": "",
+     "w": 600,
+     "h": 315
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Bộ phim mở ra chuyến phiêu lưu kỳ thú với những phép màu bất ngờ, tình huống hài hước và không ít thử thách."
+    },
+    {
+     "t": "p",
+     "text": "Nhân vật trung tâm của phim là Billie - cô thiếu nữ tuổi teen cá tính, bốc đồng và luôn cảm thấy mình khác biệt. Cuộc sống của Billie bất ngờ đảo lộn khi cô phát hiện bản thân sở hữu những năng lực phép thuật bí ẩn."
+    },
+    {
+     "t": "p",
+     "text": "Nguồn sức mạnh tưởng chừng chỉ mang đến những điều kỳ diệu lại đẩy Billie vào hàng loạt tình huống dở khóc dở cười, đồng thời mở ra cánh cửa dẫn Billie rời khỏi vùng ngoại ô quen thuộc để bước vào thế giới phù thủy rộng lớn với vô vàn điều kỳ bí mang tên Hexe."
+    },
+    {
+     "t": "p",
+     "text": "Trong hành trình đặc biệt này, mẹ của Billie buộc phải đồng hành cùng con. Trái ngược với cô con gái luôn tò mò và thích khám phá, Alice là người phụ nữ thận trọng, luôn muốn kiểm soát mọi thứ và bảo vệ con khỏi những điều nằm ngoài tầm mắt."
+    },
+    {
+     "t": "p",
+     "text": "Càng dấn sâu vào Hexe, hai mẹ con càng khám phá những bí mật gia tộc có thể làm thay đổi cả vương quốc phù thủy, đồng thời, cả hai dần học cách thấu hiểu và tin tưởng lẫn nhau. Đôi khi, tình yêu thương của mẹ không nằm ở việc giữ cô con gái tuổi teen mãi trong vùng an toàn, mà quan trọng hơn là biết đồng hành để con tự tin bước ra thế giới."
+    },
+    {
+     "t": "p",
+     "text": "Với trí tưởng tượng phong phú, hệ thống nhân vật nhiều màu sắc, thế giới phép thuật đầy bất ngờ và thông điệp ấm áp về tình cảm gia đình, “Hexe - Thế giới phép thuật” là lựa chọn giải trí hấp dẫn dành cho khán giả ở nhiều lứa tuổi, đặc biệt là các gia đình. Phim đang chiếu tại các rạp trên toàn quốc."
+    }
+   ]
+  },
+  {
+   "id": "cd7826723915",
+   "order": 17,
+   "slug": "nguoi-tre-hue-dua-nghe-thuat-kham-sanh-su-vao-qua-luu-niem-d",
+   "section": "sang-tao-kien-truc",
+   "section_name": "Sáng tạo & Kiến trúc",
+   "emoji": "🎨",
+   "title": "Người trẻ Huế đưa nghệ thuật khảm sành sứ vào quà lưu niệm du lịch",
+   "sapo": "Từ niềm đam mê di sản, nhóm bạn trẻ ở Huế đang tìm cách đưa nghệ thuật khảm sành sứ ra khỏi cung điện, lăng tẩm, đến gần hơn với khách du lịch qua những sản phẩm lưu niệm sáng tạo.",
+   "author": "BẢO PHÚ",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/nguoi-tre-hue-dua-nghe-thuat-kham-sanh-su-vao-qua-luu-niem-du-lich-100261205112203858.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 720,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/cd7826723915-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/cd7826723915-0.jpg",
+     "caption": "Những họa tiết di sản của nghệ thuật khảm sành sứ được nhóm dự án Ô! Nghệ Huế tái hiện thành món quà lưu niệm mang đậm chất văn hóa Huế - Ảnh: NVCC",
+     "w": 1280,
+     "h": 806
+    },
+    {
+     "src": "img/2026-12-07/cd7826723915-1.jpg",
+     "caption": "Sản phẩm quà lưu niệm phục vụ du lịch mang tên “Ô Hộc” kết hợp chất liệu sành sứ với một số vật liệu khác, lấy cảm hứng từ những họa tiết trang trí đặc trưng trong kiến trúc truyền thống Huế - Ảnh: NVCC",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Trong hành trình phát huy giá trị di sản gắn với phát triển du lịch và công nghiệp văn hóa, nhiều người trẻ ở Huế đang tìm cách kể câu chuyện văn hóa cố đô bằng ngôn ngữ sáng tạo của riêng mình."
+    },
+    {
+     "t": "p",
+     "text": "Từ những họa tiết cổ đến sản phẩm lưu niệm hiện đại, di sản đang được tiếp cận theo những cách gần gũi hơn với đời sống."
+    },
+    {
+     "t": "h",
+     "text": "Đưa nghệ thuật khảm sành sứ thành sản phẩm du lịch"
+    },
+    {
+     "t": "p",
+     "text": "Nghệ thuật khảm sành sứ là loại hình trang trí đặc sắc trong kiến trúc cung đình và kiến trúc truyền thống Huế. Bằng kỹ thuật ghép những mảnh sành, sứ, thủy tinh... thành các hình tượng, hoa văn nhiều màu sắc, các nghệ nhân đã tạo nên những tác phẩm có giá trị thẩm mỹ cao."
+    },
+    {
+     "t": "p",
+     "text": "Không chỉ làm nên vẻ đẹp cho các công trình kiến trúc, nghệ thuật khảm sành sứ còn phản ánh quan niệm thẩm mỹ cung đình, tư tưởng phương Đông và những giá trị văn hóa Việt Nam qua hình tượng rồng, phượng, hoa lá, chim thú, phong cảnh và điển tích."
+    },
+    {
+     "t": "p",
+     "text": "Trong quá trình tìm hiểu về nghệ thuật này, anh Văn Phước Quang Nhật - Trưởng nhóm dự án Ô! Nghệ Huế - nhớ lại cuộc gặp gỡ với các sinh viên ngành kiến trúc đến từ miền Trung và miền Nam."
+    },
+    {
+     "t": "p",
+     "text": "Tại đây, một người bạn đến từ miền Nam đặt câu hỏi: \"Ở Huế đã có sản phẩm lưu niệm nào ứng dụng nghệ thuật khảm sành sứ để mua về làm quà chưa?\"."
+    },
+    {
+     "t": "p",
+     "text": "Câu hỏi tưởng chừng đơn giản ấy khiến Nhật suy nghĩ về cách đưa loại hình nghệ thuật đặc sắc này đến gần hơn với công chúng."
+    },
+    {
+     "t": "p",
+     "text": "Theo anh Nhật, những họa tiết khảm sành sứ trên các công trình kiến trúc ở Huế được tạo tác vô cùng công phu, tỉ mỉ, thể hiện kỹ thuật điêu luyện của các nghệ nhân."
+    },
+    {
+     "t": "p",
+     "text": "Tuy nhiên vẻ đẹp và giá trị của nghệ thuật này vẫn chưa được nhiều người biết đến, cũng như chưa có nhiều cơ hội tiếp cận thông qua những sản phẩm gần gũi với đời sống."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Từ trăn trở đó, Nhật cùng các thành viên nhóm Ô! Nghệ Huế ấp ủ ý tưởng đưa họa tiết di sản ra khỏi không gian đình, cung điện, lăng tẩm để hiện diện trên những sản phẩm lưu niệm, qua đó tiếp cận gần hơn với người trẻ và du khách trong, ngoài nước."
+    },
+    {
+     "t": "p",
+     "text": "\"Mong muốn lớn nhất khi thực hiện dự án là giúp du khách trong và ngoài nước không chỉ trải nghiệm một sản phẩm lưu niệm độc đáo, mà còn hiểu sâu hơn về những câu chuyện văn hóa sống động ẩn sau từng họa tiết được tạo nên từ chất liệu sành sứ\", anh Nhật chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Sau quá trình nghiên cứu và thử nghiệm, nhóm Ô! Nghệ Huế phát triển sản phẩm lưu niệm mang tên \"Ô Hộc\". Sản phẩm kết hợp chất liệu sành sứ với một số vật liệu khác, lấy cảm hứng từ những họa tiết trang trí đặc trưng trong kiến trúc truyền thống Huế."
+    },
+    {
+     "t": "h",
+     "text": "Khi di sản trở thành chất liệu sáng tạo"
+    },
+    {
+     "t": "p",
+     "text": "Theo ThS.KTS Phạm Đăng Nhật Thái - giảng viên khoa kiến trúc, Trường đại học Khoa học (Đại học Huế), những sản phẩm sáng tạo của người trẻ đang góp phần đưa di sản Huế đến gần hơn với đời sống hiện đại."
+    },
+    {
+     "t": "p",
+     "text": "\"Văn hóa Huế vừa là nền tảng sáng tạo, vừa là niềm tự hào của chúng tôi - những người con sinh ra và lớn lên trên mảnh đất này. Tôi luôn sẵn sàng đồng hành, hỗ trợ các nhóm dự án và sinh viên có đam mê sáng tạo những sản phẩm ứng dụng từ nền tảng văn hóa, nghệ thuật Huế\", ông Thái chia sẻ."
+    },
+    {
+     "t": "p",
+     "text": "Từ câu chuyện của nhóm Ô! Nghệ Huế, có thể thấy di sản không chỉ được gìn giữ trong những công trình kiến trúc hay không gian trưng bày."
+    },
+    {
+     "t": "p",
+     "text": "Khi được tiếp cận bằng tư duy mới, những giá trị truyền thống còn có thể trở thành chất liệu cho các sản phẩm sáng tạo, góp phần kể câu chuyện văn hóa cố đô đến với nhiều người hơn."
+    }
+   ]
+  },
+  {
+   "id": "f3fa1a9ce4df",
+   "order": 18,
+   "slug": "nu-sinh-me-giai-ma-nhung-van-de-lich-su-gianh-giai-nhat-quoc",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Nữ sinh mê 'giải mã' những vấn đề lịch sử, giành giải Nhất quốc gia từ lớp 11",
+   "sapo": "Từ niềm say mê khám phá những câu chuyện lịch sử, Lầu Khánh Huyền từng bước chinh phục môn học này và giành giải Nhất học sinh giỏi quốc gia ngay từ năm lớp 11.",
+   "author": "Thúy Nga",
+   "source_name": "VietnamNet",
+   "source_url": "https://vietnamnet.vn/nu-sinh-me-lich-su-gianh-giai-nhat-quoc-gia-tu-lop-11-2581573.html",
+   "published": "2026-12-06T22:36:00+07:00",
+   "lang": "vi",
+   "score": 8,
+   "words": 810,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/f3fa1a9ce4df-lead.jpg",
+     "caption": "",
+     "w": 1280,
+     "h": 670
+    },
+    {
+     "src": "img/2026-12-07/f3fa1a9ce4df-0.jpg",
+     "caption": "Lầu Khánh Huyền, học sinh lớp 12 ở Trường THPT Chuyên Bắc Giang. Ảnh: NVCC",
+     "w": 1280,
+     "h": 851
+    },
+    {
+     "src": "img/2026-12-07/f3fa1a9ce4df-1.jpg",
+     "caption": "Huyền đạt nhiều thành tích đáng nể khi tham gia các cuộc thi liên quan tới lịch sử. Ảnh: NVCC",
+     "w": 1280,
+     "h": 897
+    },
+    {
+     "src": "img/2026-12-07/f3fa1a9ce4df-2.jpg",
+     "caption": "Nữ sinh dân tộc Sán Dìu làm sản phẩm tắm trị rôm từ lá vườn nhà",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Từ những bản làng vùng cao đến giảng đường đại học, nhiều học sinh, sinh viên, thanh niên dân tộc thiểu số đang nỗ lực khẳng định bản thân, nuôi dưỡng ước mơ và đóng góp cho cộng đồng. VietNamNet giới thiệu những câu chuyện về nghị lực, ý chí vươn lên và khát vọng cống hiến."
+    },
+    {
+     "t": "h",
+     "text": "Từ những câu chuyện của ông ngoại đến tình yêu môn Lịch sử"
+    },
+    {
+     "t": "p",
+     "text": "Lầu Khánh Huyền, học sinh lớp 12 ở Trường THPT Chuyên Bắc Giang (Bắc Ninh), bắt đầu yêu thích môn Lịch sử thông qua những trang sách đọc được về các vị anh hùng dân tộc và cả những câu chuyện ông ngoại kể thời kháng chiến chống Mỹ."
+    },
+    {
+     "t": "p",
+     "text": "Những câu chuyện ấy khiến Huyền luôn háo hức mỗi khi được học môn Lịch sử trên trường. Càng học, Huyền càng bị cuốn hút bởi những sự kiện từng diễn ra."
+    },
+    {
+     "t": "p",
+     "text": "Huyền nhớ mãi khi được học về chiến thắng trên sông Bạch Đằng năm 938 của Ngô Quyền với trận địa dùng cọc. Nữ sinh không khỏi tò mò: “Người xưa đã làm thế nào để đặt hàng nghìn cọc gỗ xuống đáy sông chỉ với những phương tiện thô sơ?”."
+    },
+    {
+     "t": "p",
+     "text": "Nhưng câu hỏi đó khiến Huyền nhận ra lịch sử còn nhiều điều thú vị nằm phía sau những dòng sự kiện trong sách giáo khoa. “Em muốn hiểu không chỉ chuyện gì đã xảy ra mà còn cả nguyên nhân, cách thức và bối cảnh dẫn đến những sự kiện ấy”, Huyền nói."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Với mong muốn được tiếp tục theo đuổi môn Lịch sử, Huyền quyết định thi vào Trường THPT Chuyên Bắc Giang. Học tập ở lớp chuyên đã thay đổi hoàn toàn cách Huyền tiếp cận môn học này."
+    },
+    {
+     "t": "p",
+     "text": "“Thay vì học thuộc từng mốc thời gian, em được rèn luyện tư duy hệ thống, phân tích và so sánh các sự kiện”, Huyền nói."
+    },
+    {
+     "t": "p",
+     "text": "Để ghi nhớ lượng kiến thức lớn, Huyền thường xây dựng khung kiến thức cho từng chuyên đề, đi từ tổng quát đến chi tiết, đặt sự kiện trong bối cảnh lịch sử cụ thể và tìm hiểu những tác động của nó. Nữ sinh không chép lại từng dòng tài liệu mà tự tóm tắt bằng ngôn ngữ của mình, lập bảng đối chiếu giữa các giai đoạn để nhận ra điểm kế thừa và những bước ngoặt."
+    },
+    {
+     "t": "p",
+     "text": "Theo Huyền, cách học này giúp mình ghi nhớ kiến thức lâu hơn, đồng thời hiểu được mối liên hệ giữa các sự kiện thay vì xem chúng như những thông tin riêng lẻ."
+    },
+    {
+     "t": "p",
+     "text": "“Muốn học tốt môn Lịch sử cần có khả năng ghi nhớ, tư duy phân tích và niềm đam mê. Khi thực sự yêu thích, chúng ta sẽ muốn tìm hiểu sâu hơn, không chỉ học để hoàn thành bài kiểm tra mà còn để hiểu những điều đã diễn ra”, Huyền chia sẻ."
+    },
+    {
+     "t": "h",
+     "text": "Mong muốn trở thành cô giáo"
+    },
+    {
+     "t": "p",
+     "text": "Niềm say mê môn Lịch sử cũng đưa Huyền đến với các kỳ thi học sinh giỏi cấp tỉnh, học sinh giỏi Duyên hải và Đồng bằng Bắc Bộ, Trại hè Hùng Vương, sau đó giành giải Nhất kỳ thi học sinh giỏi quốc gia ngay từ năm lớp 11."
+    },
+    {
+     "t": "p",
+     "text": "Thành tích ấy không chỉ là sự ghi nhận cho quá trình nỗ lực mà còn giúp Huyền thêm tự tin với lựa chọn của mình."
+    },
+    {
+     "t": "p",
+     "text": "Với Huyền, học lịch sử không chỉ để nhìn lại những gì đã diễn ra trong quá khứ, mà còn giúp người trẻ hình thành tư duy phản biện, biết đặt sự việc vào bối cảnh và nhìn nhận vấn đề từ nhiều góc độ. Quan trọng hơn, lịch sử giúp mỗi người hiểu giá trị của hòa bình, trân trọng thành quả của các thế hệ đi trước và ý thức về trách nhiệm với tương lai đất nước."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Cũng nhờ thành tích này, mới đây, Huyền được lựa chọn là một trong gần 130 học sinh, sinh viên, thanh niên dân tộc thiểu số xuất sắc, tiêu biểu được Bộ Dân tộc và Tôn giáo tuyên dương năm nay."
+    },
+    {
+     "t": "p",
+     "text": "“Em cảm thấy vinh dự và xúc động. Em hy vọng câu chuyện của mình có thể tiếp thêm động lực để các bạn trẻ dân tộc thiểu số tự tin vào giá trị của bản thân, nuôi dưỡng khát vọng lớn và bền bỉ nỗ lực”, Huyền nói."
+    },
+    {
+     "t": "p",
+     "text": "Trong tương lai, Huyền mong muốn tiếp tục gắn bó với lĩnh vực lịch sử như trở thành giáo viên hoặc có cơ hội nghiên cứu chuyên sâu. Song dù theo đuổi hướng đi nào, nữ sinh đều mong muốn có thể dùng tri thức của mình để góp phần bảo tồn, lan tỏa những giá trị lịch sử, văn hóa tốt đẹp của cộng đồng các dân tộc Việt Nam."
+    },
+    {
+     "t": "img",
+     "i": 3
+    }
+   ]
+  },
+  {
+   "id": "a40b0e46f8c7",
+   "order": 19,
+   "slug": "vuot-qua-noi-so-hoc-tieng-anh-co-gai-mot-minh-di-du-lich-20",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Vượt qua nỗi sợ học tiếng Anh, cô gái một mình đi du lịch 20 nước",
+   "sapo": "Nhận thấy bản thân không có khiếu học ngoại ngữ, Hồ Bảo Ngọc (27 tuổi, quê Cần Thơ) từng mang trong mình nỗi sợ lớn nhất là nói tiếng Anh. Từ chuyến du học trao đổi tại Đại học Quốc gia Singapore, Bảo Ngọc dần bước ra khỏi rào cản ngôn ngữ, một mình du lịch qua 20 quốc gia để giao lưu và giới thiệu hình ảnh người Việt Nam đến bạn bè quốc tế.",
+   "author": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "source_url": "https://thanhnien.vn/vuot-qua-noi-so-hoc-tieng-anh-co-gai-mot-minh-di-du-lich-20-nuoc-185261205174210208.htm",
+   "published": "2026-12-06T00:00:00+07:00",
+   "lang": "vi",
+   "score": 7,
+   "words": 1107,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/a40b0e46f8c7-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/a40b0e46f8c7-0.jpg",
+     "caption": "Từng mang trong mình nỗi sợ lớn nhất là nói tiếng Anh, Bảo Ngọc một mình du lịch qua 20 quốc gia để giao lưu và giới thiệu hình ảnh người Việt Nam đến bạn bè quốc tế",
+     "w": 1280,
+     "h": 1276
+    },
+    {
+     "src": "img/2026-12-07/a40b0e46f8c7-1.jpg",
+     "caption": "Bảo Ngọc thướt tha trong tà áo dài Việt Nam vào mùa đông ở Đan Mạch đầu năm 2026",
+     "w": 1280,
+     "h": 1706
+    },
+    {
+     "src": "img/2026-12-07/a40b0e46f8c7-2.jpg",
+     "caption": "Bảo Ngọc (bên trái) tham quan Thổ Nhĩ Kỳ cùng cô bạn người Ma-rốc",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Thích xê dịch và những lần rẽ hướng bất ngờ"
+    },
+    {
+     "t": "p",
+     "text": "Là người yêu thích phiêu lưu và dịch chuyển, Bảo Ngọc không cho phép bản thân luôn ở yên một chỗ. Năm 18 tuổi, không biết chính xác mình thích gì, Bảo Ngọc chọn theo học ngành kinh doanh quốc tế tại Đại học Cần Thơ. Vừa học vừa làm thêm, Bảo Ngọc dần nhận ra bản thân thích tiếp xúc với con người chứ không phù hợp với công việc khô khan, máy móc."
+    },
+    {
+     "t": "p",
+     "text": "Bước ngoặt đến vào năm 3 đại học, Bảo Ngọc có cơ hội sang Đại học Quốc gia Singapore học tập 1 tuần nhờ chương trình du học trao đổi ngắn hạn. \"Lúc đầu, mình muốn bỏ cuộc vì nói tiếng Anh còn kém, nhưng lại thấy bản thân chưa có đóng góp gì. Đến ngày cuối, sợ không còn cơ hội, mình đánh liều xin được thuyết trình. Thật may, mình đã làm được. Có lẽ, rào cản lớn nhất chưa bao giờ là ngôn ngữ, mà là sự thiếu can đảm bên trong mình\", Bảo Ngọc nhớ lại."
+    },
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Trở về từ chuyến đi, Bảo Ngọc chủ động tự học và tìm kiếm mọi cơ hội để trò chuyện với người nước ngoài, nâng cao phản xạ giao tiếp. Tuy nhiên, chặng đường sau tốt nghiệp của cô gái trẻ cũng không bằng phẳng. Rơi vào trạng thái mất định hướng, Bảo Ngọc lên TP.HCM tìm hướng đi mới. Ngọc thử sức với vị trí nhân viên tiếp thị cho một công ty thời trang, nhưng sau 1 năm, Ngọc nhận ra không khí gò bó của văn phòng không dành cho mình."
+    },
+    {
+     "t": "p",
+     "text": "Sang năm tiếp theo, Ngọc bén duyên tham gia một dự án kết hợp giữa cà phê Việt với bia Bỉ thủ công. Môi trường làm việc mang tính quốc tế giúp Ngọc vừa nâng cao phản xạ ngôn ngữ, vừa đánh thức hai đam mê lớn nhất là giao tiếp và ngoại ngữ. Sau đó, Ngọc chuyển sang làm giáo viên tiếng Anh cho trẻ em trong vòng 5 tháng. Dù công việc ổn định, khao khát xê dịch vẫn luôn cháy bỏng, Ngọc quyết định sang nước ngoài, viết tiếp đam mê ngoại ngữ và giao tiếp với con người."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Cuối năm 2024, Ngọc rẽ hướng sang lĩnh vực nhà hàng - khách sạn, chọn Đan Mạch làm nơi sống mới. Chia sẻ về quyết định này, Ngọc bộc bạch: \"Trước đó, mình trúng tuyển vị trí nhân viên tiếp thị cho một công ty ở Malaysia. Tuy nhiên, mình đã từ chối vì nhận ra bản thân không quá hào hứng với công việc này. Vốn yêu thiên nhiên và lối kiến trúc Bắc Âu, mình quyết định đến Đan Mạch để tìm nguồn sống mới\"."
+    },
+    {
+     "t": "h",
+     "text": "Đi để trải nghiệm và trưởng thành hơn"
+    },
+    {
+     "t": "p",
+     "text": "Là một cô gái cởi mở, Bảo Ngọc không mất quá nhiều thời gian để làm quen với nhịp sống ở Đan Mạch. Một mình nơi đất khách quê người, Ngọc dần có thêm nhiều trải nghiệm và vốn sống. Nhờ đam mê giao tiếp, Ngọc dễ dàng biến những người lạ trở thành người quen, bạn bè thân thiết. \"Từ khi qua Đan Mạch, mình làm quen được nhiều bạn mới. Không chỉ dừng lại ở việc chia sẻ văn hóa, các bạn còn giúp đỡ mình khi gặp rắc rối về giấy tờ hay khó khăn trong cuộc sống\", Ngọc kể."
+    },
+    {
+     "t": "p",
+     "text": "Khi được hỏi về chuyến đi để lại nhiều cảm xúc nhất, Ngọc không ngần ngại nhắc đến Thổ Nhĩ Kỳ - một hành trình dài nằm ngoài dự kiến. Vì nhầm lẫn thông tin thẻ tạm trú, Ngọc bị từ chối lên máy bay về Đan Mạch và phải lang thang 2 ngày ở sân bay chỉ với 3 bộ quần áo để tìm người hỗ trợ. Từ một chuyến đi 7 ngày kéo dài lên 1 tháng, tài chính eo hẹp, Ngọc bèn bắt chuyện với chủ khách sạn, nhận quay video quảng bá trên mạng xã hội để xin giảm giá tiền phòng. Không những thế, Bảo Ngọc còn được tặng các bữa ăn sáng miễn phí."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "Không chôn chân mình trong sự lo lắng, Ngọc quyết định khám phá Thổ Nhĩ Kỳ sâu hơn, tận hưởng khoảng thời gian ở đất nước này bằng việc kết bạn. Có lần, vì tiết kiệm tiền đi taxi, Ngọc đi bộ gần 40km cả đi lẫn về để ngắm nhìn khu núi đá Cappadocia rộng lớn. Ngọc nói vui: \"Sau Việt Nam thì chắc Thổ Nhĩ Kỳ là nơi mình nắm rõ mọi con ngõ và đường đi nước bước nhất. Nếu không có sự cố xảy ra, mình đã không có cơ hội thăm thú nhiều đến vậy\"."
+    },
+    {
+     "t": "p",
+     "text": "Đối với Bảo Ngọc, chuyến đi đáng nhớ nhất chưa bao giờ là một hành trình được lên kế hoạch sẵn, mà là chuyến đi để lại cho Ngọc nhiều cảm xúc và sự trưởng thành nhất. \"Chuyến đi Thổ Nhĩ Kỳ đã cho mình biết khả năng của mình tới đâu khi đối mặt với các tình huống bất lợi. Mình kiên nhẫn, mạnh mẽ, có trách nhiệm hơn, và quan trọng nhất là biết đón nhận những điều không như ý với tâm thế nhẹ nhàng, tích cực\", Ngọc bày tỏ."
+    },
+    {
+     "t": "p",
+     "text": "Khi nói về việc đi du lịch một mình, Bảo Ngọc không xem đó là sự cô đơn, mà là cơ hội quý giá để bản thân chiêm nghiệm và ngày một trưởng thành. Đối với Ngọc, mỗi chuyến đi không đơn thuần chỉ để giải trí, mà còn để tích lũy hành trang sống. Thay vì chọn bay thẳng từ Đan Mạch sang Ý, Ngọc dành nhiều giờ đi tàu qua khắp các vùng đất để ngắm trọn cảnh sắc thiên nhiên."
+    },
+    {
+     "t": "p",
+     "text": "\"Tất cả đều do mình lựa chọn, dù khó khăn thì mình vẫn vui với điều đó. Mình sợ cảm giác hối hận nhiều hơn, tiền có thể kiếm lại được, nhưng có những trải nghiệm thời trẻ mà trôi qua rồi sẽ không còn cách nào làm lại. Mình không muốn về già phải hối tiếc và đặt muôn vàn câu hỏi vì sao tuổi trẻ đã không làm…\", Ngọc tâm sự."
+    },
+    {
+     "t": "p",
+     "text": "Dù ẩn sau những chuyến đi là sự cố gắng và nhiều khó khăn, Ngọc vẫn lựa chọn bước ra khỏi vùng an toàn. Với Ngọc, vùng an toàn một khi ở quá lâu, sẽ trở nên không an toàn. Việc mở lòng đón nhận sự mới mẻ sẽ dần biến những điều xa lạ trở nên quen thuộc."
+    }
+   ]
+  },
+  {
+   "id": "2e6c0d3c809f",
+   "order": 20,
+   "slug": "nhung-y-tuong-stem-doc-dao-cua-hoc-sinh-tieu-hoc",
+   "section": "guong-sang",
+   "section_name": "Gương sáng & Tài năng trẻ",
+   "emoji": "🌟",
+   "title": "Những ý tưởng STEM độc đáo của học sinh tiểu học",
+   "sapo": "58 sản phẩm STEM của học sinh thuộc Trường Tiểu học Trần Văn Ơn và Trường tiểu học - THCS Tài năng trẻ Châu Á (phường Đông Hưng Thuận, TP.HCM) đã khiến nhiều người bất ngờ.",
+   "author": "HOÀNG HƯƠNG",
+   "source_name": "Tuổi Trẻ",
+   "source_url": "https://tuoitre.vn/nhung-y-tuong-stem-doc-dao-cua-hoc-sinh-tieu-hoc-100261205195603625.htm",
+   "published": null,
+   "lang": "vi",
+   "score": 7,
+   "words": 735,
+   "translated": false,
+   "translated_from": "",
+   "title_original": "",
+   "images": [
+    {
+     "src": "img/2026-12-07/2e6c0d3c809f-lead.jpg",
+     "caption": "",
+     "w": 1200,
+     "h": 630
+    },
+    {
+     "src": "img/2026-12-07/2e6c0d3c809f-0.jpg",
+     "caption": "Đình Phong, học sinh lớp 2/9 Trường Tiểu học Trần Văn Ơn, giới thiệu \"Ngôi nhà chống lũ\" với cô Nguyễn Vĩnh Bảo Châu, Hiệu trưởng nhà trường - Ảnh: H.H",
+     "w": 1280,
+     "h": 747
+    },
+    {
+     "src": "img/2026-12-07/2e6c0d3c809f-1.jpg",
+     "caption": "Bảo Nam và Minh Quân, học sinh lớp 3/5 Trường Tiểu học Trần Văn Ơn, với \"thùng rác thông minh\" - Ảnh: H.H",
+     "w": 1280,
+     "h": 923
+    },
+    {
+     "src": "img/2026-12-07/2e6c0d3c809f-2.jpg",
+     "caption": "Nhóm học sinh lớp 5 trường tiểu học - THCS Tài năng trẻ Châu Á bao gồm: Tú Anh, Phương Như, Song Thư, Gia Hưng giới thiệu dự án \"Sự thật về vị ngọt\" - Ảnh: H.H",
+     "w": 1280,
+     "h": 703
+    },
+    {
+     "src": "img/2026-12-07/2e6c0d3c809f-3.jpg",
+     "caption": "Học sinh lớp 3/3 Trường tiểu học Trần Văn Ơn giới thiệu về mô hình tưới nước tự động cho cây - Ảnh: H.H",
+     "w": 1280,
+     "h": 791
+    },
+    {
+     "src": "img/2026-12-07/2e6c0d3c809f-4.jpg",
+     "caption": "Hoài An, học sinh lớp 2/7 Trường Tiểu học Trần Văn Ơn, nói về sản phẩm máy bán kẹo của mình - Ảnh: H.H",
+     "w": 1280,
+     "h": 1005
+    }
+   ],
+   "lead": 0,
+   "blocks": [
+    {
+     "t": "img",
+     "i": 1
+    },
+    {
+     "t": "p",
+     "text": "Ngày 5-12, Trường tiểu học Trần Văn Ơn và Trường Tiểu học - THCS Tài năng trẻ Châu Á (cùng ở phường Đông Hưng Thuận, TP.HCM) đã phối hợp tổ chức Ngày hội STEM với sự tham gia của gần 400 học sinh từ lớp 1 đến lớp 5 của hai trường."
+    },
+    {
+     "t": "p",
+     "text": "Với chủ đề \"Em sáng tạo vì cuộc sống\", ngày hội đã trưng bày 58 sản phẩm STEM của học sinh, để cho các em thoải mái trình bày về ý tưởng của mình với ban giám khảo."
+    },
+    {
+     "t": "p",
+     "text": "Cứ tưởng ngày hội chủ yếu để học sinh của hai trường giao lưu, nhưng nhiều giám khảo cho hay rất bất ngờ với những ý tưởng độc đáo của học sinh tiểu học ."
+    },
+    {
+     "t": "img",
+     "i": 2
+    },
+    {
+     "t": "p",
+     "text": "Bắt nguồn từ nhu cầu không muốn quét nhà, Bảo Nam và Minh Quân, học sinh lớp 3/5 Trường tiểu học Trần Văn Ơn, đã chế tạo \" thùng rác thông minh\". Thùng rác được làm đơn giản nhưng điểm nhấn là có dụng cụ chổi quét và cuốn rác vào thùng theo chuyển động như bánh xe. Hai nam sinh cứ đẩy thùng rác đi đến đâu thì nó sẽ tự động làm sạch mặt sàn đến đó."
+    },
+    {
+     "t": "p",
+     "text": "\"Sự thật về vị ngọt\" là dự án của nhóm học sinh lớp 5 trường tiểu học - THCS Tài năng trẻ Châu Á bao gồm: Tú Anh, Phương Như, Song Thư, Gia Hưng. Từ việc tra cứu dữ liệu trên mạng kết hợp với kỹ năng tính toán, so sánh và trình bày số liệu, 4 học sinh đã đưa ra lời giải thích dễ hiểu và dễ nhớ nhất về lượng đường trên những sản phẩm chế biến ăn liền hoặc uống liền."
+    },
+    {
+     "t": "img",
+     "i": 3
+    },
+    {
+     "t": "p",
+     "text": "\"Học sinh ở lứa tuổi chúng em thường rất thích uống các loại nước đóng chai, đóng hộp có đường. Chúng em chỉ muốn biến những con số về hàm lượng dinh dưỡng trên nhãn các sản phẩm ăn liền, uống liền thành thông tin trực quan, dễ hiểu."
+    },
+    {
+     "t": "p",
+     "text": "Dự án của chúng em không đặt mục tiêu \"nói không với mọi đồ ngọt\" mà chỉ mong hướng dẫn mọi người hình thành thói quen đọc nhãn dinh dưỡng trước khi sử dụng sản phẩm chế biến sẵn mà thôi\" - Tú Anh cho biết."
+    },
+    {
+     "t": "p",
+     "text": "Khu vực đặc biệt nhất và cũng ngộ nghĩnh nhất chính là khu vực trưng bày các ý tưởng về STEM của học sinh lớp 1 và lớp 2."
+    },
+    {
+     "t": "p",
+     "text": "\"Máy bán kẹo tự động của em làm bằng bìa các tông. Khi xoay một cái là một viên kẹo tự rơi xuống, xoay 2 cái là 2 viên kẹo rơi xuống\" - Hoài An, học sinh lớp 2/7 Trường tiểu học Trần Văn Ơn, nói về sản phẩm của mình."
+    },
+    {
+     "t": "p",
+     "text": "Cô bé giải thích: \"Vì kẹo rất ngon, bạn nào cũng thích ăn kẹo. Có máy bán kẹo rất tiện lợi\"."
+    },
+    {
+     "t": "p",
+     "text": "Tương tự, Đình Phong, học sinh lớp 2/9 Trường tiểu học Trần Văn Ơn, làm đồ chơi \"Ngôi nhà chống lũ\" với các chai nhựa và bìa các tông: \"Ngôi nhà của em nếu gặp nước sẽ không bị chìm mà nhờ các chai nhựa này, nhà sẽ tự động nổi lên. Nếu không tin, cô cứ thả nó trên mặt nước cô sẽ thấy\" - Đình Phong giới thiệu về sản phẩm của mình."
+    },
+    {
+     "t": "img",
+     "i": 4
+    },
+    {
+     "t": "p",
+     "text": "Theo cô Nguyễn Vĩnh Bảo Châu, Hiệu trưởng Trường Tiểu học Trần Văn Ơn, khi phát động phong trào ứng dụng STEM với chủ đề \"Em sáng tạo vì cuộc sống\", nhà trường đã ghi nhận 150 sản phẩm do học sinh thực hiện. Dù phần lớn sản phẩm vẫn dừng ở những ý tưởng ban đầu, chưa quá phức tạp, nhưng đây chính là những bước khởi đầu để khơi dậy niềm đam mê khám phá, nuôi dưỡng ước mơ nghiên cứu khoa học của các em trong tương lai."
+    },
+    {
+     "t": "img",
+     "i": 5
+    },
+    {
+     "t": "p",
+     "text": "Có lẽ vì trân trọng từng ý tưởng và nỗ lực ấy, bên cạnh các giải thưởng xuất sắc, nhất, nhì, ba, ban tổ chức ngày hội STEM của hai trường còn dành tặng phần quà cho tất cả học sinh tham gia. Đó không chỉ là sự ghi nhận mà còn là lời động viên để các em tiếp tục nuôi dưỡng đam mê, mạnh dạn sáng tạo và biến những ý tưởng của mình thành sản phẩm hữu ích cho cuộc sống."
+    }
+   ]
+  }
+ ]
+}
